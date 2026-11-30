@@ -26,9 +26,28 @@ author:
 date-modified: last-modified
 citation: true
 appendix-cite-as: display
+tbl-cap-location: bottom
 ---
 
 Metadaten für die auf der [Forschungsdatenplattform](/products/coding/plattform/index.qmd) vorgestellten Elemente werden gemäss einem Datenmodell bereitgestellt, das vom Team für Forschungdatenmanagement der Stadt.Geschichte.Basel entwickelt wurde, um den Anforderungen der vielfältigen im Projekt verwendeten Quellen gerecht zu werden. Das Datenmodell (und der anschliessende Annotationsprozess) folgen dem [Handbuch für Diskriminierungssensible Metadatenpraxis](/products/publications/handbuch/index.qmd), das ebenfalls von Stadt.Geschichte.Basel entwickelt wurde.
+
+Zusätzlich zu den Daten aus den neun Büchern sind auf der Forschungsdatenplattform auch Inhalte aus weiteren im Projekt entstandenen Veröffentlichungen verfügbar, darunter statische Versionen der interaktiven Data Stories inklusive der verwendeten Medienobjekte. Metadaten für diese Objekte, die nicht Teil der neun Bände der Stadt.Geschichte.Basel sind, wurden mit KI-Unterstützung erstellt.
+
+## Identifikatoren
+
+Der Identifikator eines Objekts steht im Metadatenfeld `identifier`. Er ist Teil der öffentlichen URL auf der Forschungsdatenplattform, zum Beispiel `items/abb01313.html`. Der Identifikator eines Medienobjekts beginnt immer mit `m`. Es gibt vier Schemata:
+
+| Inhalt | Metadatenobjekt | Medienobjekt | Beispiel |
+|----------------|----------------|-------------------------|-----------------|
+| Quellen aus Büchern | `abb` + Nummer | `m` + Nummer, bei mehreren Medien `m` + Nummer + `_n` | `abb01313`, `m01313`, `m01313_1` |
+| Data Story | `ds-` + Story | `m-` + Story | `ds-seide`, `m-seide` |
+| Quelle einer Data Story | `ds-` + Story + `-` + Nummer | `m-` + Story + `-` + Nummer + `_n` | `ds-seide-13`, `m-seide-13_1` |
+| Datensatz | `dataset` + Nummer | `m` + Nummer + `_raw_csv` oder `_refined_csv` | `dataset100359`, `m100359_raw_csv` |
+: Schemata für Identifikatoren {#tbl-schemata}
+
+Die Annotation der Forschungsdaten, die Teil der Buchpublikationen sind, ist so konzipiert, dass jedes Metadatenobjekt eine fünfstellige Zahl zugewiesen bekommt, die mit dem Präfix `abb` als Identifikator fungiert, z.B. `abb01313`. Dieses Metadatenobjekt enthält ein oder mehrere untergeordnete Medienobjekte mit eigenen Identifikatoren, jeweils mit dem Präfix `m`. Dabei verwenden beide Objekttypen dieselbe fünfstellige Zahl nach dem Präfix, also z.B. `m01313` für `abb01313`. Wenn ein Metadatenobjekt mehr als ein untergeordnetes Medienobjekt hat, werden die Identifkatoren der untergeordneten Objekte um eine fortlaufende Nummerierung ergänzt: `m01313_1`, `m01313_2` usw.
+
+Für die nicht aus den neun Bänden stammenden Datensätze wurden abweichende Identifikatoren vergeben, dies betrifft hauptsächlich die Data Stories und mit ihnen verbundende Inhalte (@tbl-schemata). Das Metadatenobjekt einer Data Story (`ds-seide`) enthält die PDF-Version der Story. Ihre Quellen sind eigene Metadatenobjekte (`ds-seide-13`). Sie verweisen mit `isPartOf` auf die Story. Das Datenmodell unten gilt für alle Schemata.
 
 ## Metadatenfelder
 
