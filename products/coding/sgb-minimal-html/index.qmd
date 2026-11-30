@@ -25,7 +25,7 @@ appendix-cite-as: display
 
 ## SGB Minimal HTML
 
-[sgb-minimal-html](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html) wandelt die Kapitel-PDFs der neunbändigen Buchreihe Stadt.Geschichte.Basel (Christoph Merian Verlag) in minimale, rein textbasierte HTML-Ausgaben um – ohne Bilder und Styling, aber mit semantisch strukturiertem Text und verlinkten Endnoten – und publiziert sie als HTML-Publikationsformate auf der Open-Monograph-Press-Instanz [emono.unibas.ch](https://emono.unibas.ch/stadtgeschichtebasel/).
+[sgb-minimal-html](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html) wandelt die Kapitel-PDFs der neunbändigen Buchreihe Stadt.Geschichte.Basel (Christoph Merian Verlag) in minimale, rein textbasierte HTML-Ausgaben um – ohne Bilder und Styling, aber mit semantisch strukturiertem Text und verlinkten Endnoten – und publiziert sie als HTML-Publikationsformate auf der Open-Monograph-Press-Instanz [emono.unibas.ch](https://emono.unibas.ch/stadtgeschichtebasel/). Derselbe Text steht in den Beschreibungen der Kapiteldatensätze auf [Zenodo](https://zenodo.org/communities/stadt-geschichte-basel/) und auf den [Kapitelseiten dieser Website](/volumes/index.qmd).
 
 Die textbasierten Ausgaben ergänzen die [Open-Access-Ausgabe](/products/interna/open-access-ausgabe/index.qmd) der Buchreihe: Sie verbessern die Zugänglichkeit der Inhalte (Screenreader, Volltextsuche, maschinelle Nachnutzung) gegenüber den layoutgebundenen PDFs. Das Erscheinungsbild der OMP-Instanz selbst ist im Beitrag zum [OMP-Styling](/products/interna/omp-styling/index.qmd) dokumentiert.
 
@@ -37,8 +37,11 @@ Die textbasierten Ausgaben ergänzen die [Open-Access-Ausgabe](/products/interna
 - **Anhang-Modus** für Bibliografien, Bildnachweise, Register und Autor:innenverzeichnisse mit hängenden Einzügen
 - **Bereinigter Text**: Silbentrennungen werden aufgelöst, Absätze fliessen über Seitenumbrüche und um Textboxen hinweg
 - **Metadaten aus der OMP-API**: `citation_*`-Meta-Tags, DOI, Seitenzahlen, Autor:innen und Lizenz werden in jede Datei eingebettet
-- **Qualitätsprüfungen**: Wortzahl-Verhältnisse gegen den PDF-Rohtext sowie Konsistenzprüfungen der Endnotenmarker pro Kapitel
+- **Reihenfolge der Autor:innen wie im gedruckten Buch**: Autorenzeile des Kapitels, Bandvorspann, gedrucktes Inhaltsverzeichnis, sonst alphabetisch
+- **Qualitätsprüfungen**: Wortzahl-Verhältnisse gegen den PDF-Rohtext sowie Konsistenzprüfungen der Endnotenmarker pro Kapitel; Review-Pakete pro Kapitel (Abgleich, Lint, Seitenbilder) sowie eine Prüfung der OMP-Galley-Genres auf Abweichungen von der Bandnorm
 - **Idempotente Publikation** nach Open Monograph Press über dessen REST-API
+
+Das Quell-Repository ist archiviert. Details zu Extraktionsregeln, Autor:innenreihenfolge und Publikation stehen in der [technischen Dokumentation](https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/methodology.html).
 
 ## Lizenz
 
