@@ -16,6 +16,8 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/'
     text: GitHub Repository
     icon: github
+# TODO: after v1.0.0, add the Concept DOI (Zenodo) here as `doi: 10.5281/zenodo.XXXXXXX`
+# and an other-links entry 'https://doi.org/10.5281/zenodo.XXXXXXX' (see pdf-metadata-enhancer#12).
 citation: true
 appendix-cite-as: display
 ---
