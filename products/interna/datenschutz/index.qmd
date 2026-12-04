@@ -124,6 +124,11 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * URL: [https://vimeo.com/](https://vimeo.com/)
 * Datenschutzerklärung: [https://vimeo.com/privacy](https://vimeo.com/privacy)
 
+#### YouTube (youtube-nocookie.com)
+* Zweck: Einbindung von Multimediainhalten (Videodateien) über den erweiterten Datenschutzmodus (youtube-nocookie.com)
+* URL: [https://www.youtube.com/](https://www.youtube.com/)
+* Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+
 ### Sind Ihre Daten sicher?
 
 Die Stiftung Stadt.Geschichte.Basel setzt technische und organisatorische Sicherheitsmassnahmen ein, damit die Daten, die sie über die Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/) erhebt und weiterbearbeitet,
@@ -165,11 +170,6 @@ Hirschgässlein 21<br/>
 Schweiz
 
 Wenn Sie Fragen zur Bearbeitung Ihrer persönlichen Daten auf den Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/) haben, können Sie sich an folgende Kontaktadresse wenden: Moritz Mähr, [moritz.maehr@gmail.com](mailto:moritz.maehr@gmail.com)
-
-#### YouTube (youtube-nocookie.com)
-* Zweck: Einbindung von Multimediainhalten (Videodateien) über den erweiterten Datenschutzmodus (youtube-nocookie.com)
-* URL: [https://www.youtube.com/](https://www.youtube.com/)
-* Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
 #### Datenschutzbeauftragter der Stiftung Stadt.Geschichte.Basel
 
