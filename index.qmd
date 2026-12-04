@@ -39,4 +39,4 @@ Von unserem Team erarbeitete Lösungen bieten wir als Good-Practice-Beispiele zu
 
 ## Stadt.Geschichte.Basel
 
-Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Über 70 Forscher\*innen und Mitarbeiter\*innen aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis heute. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen.
+Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Über 70 Forscher\*innen und Mitarbeiter\*innen aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis zur Gegenwart. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen.

@@ -4,7 +4,7 @@ date-modified: last-modified
 lang: de
 ---
 
-Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](https://stadtgeschichtebasel.ch/projekt) zur Geschichte Basels. Die Initiative ging auf die 1980er Jahre zurück. 2011 griffen der [Verein Basler Geschichte](https://stadtgeschichtebasel.ch/verein) und das Departement Geschichte der Universität Basel sie auf. 2016 genehmigte der Grosse Rat des Kantons Basel-Stadt das Projekt.
+Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](https://stadtgeschichtebasel.ch/projekt) zur Geschichte Basels. Die Initiative ging auf die 1980er Jahre zurück. 2011 griffen der Verein Basler Geschichte und das Departement Geschichte der Universität Basel sie auf. 2016 genehmigte der Grosse Rat des Kantons Basel-Stadt das Projekt.
 
 An Stadt.Geschichte.Basel wirkten Forschende und Mitarbeitende aus verschiedenen Disziplinen mit. Gemeinsam erforschten, dokumentierten und vermittelten sie die Geschichte Basels. Ihre Arbeit bildet die Grundlage der Buchpublikationen, Forschungsdaten und digitalen Angebote des Projekts. Mehr als fünfzig Forschende und Mitarbeitende aus verschiedenen Ländern waren beteiligt.
 
