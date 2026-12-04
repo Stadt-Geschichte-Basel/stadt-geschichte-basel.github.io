@@ -48,7 +48,7 @@ Details zu Extraktionsregeln, Autor:innenreihenfolge und Publikation stehen in d
 
 ## Archivierung
 
-Der Quellcode ist auf Zenodo archiviert. Der finale Release `v1.0.0` ist die zitierbare Endfassung der Software. Die Concept-DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) verweist auf die jeweils neueste Version. Zum Zitieren eines genauen Stands dient die Versions-DOI des Releases auf der Zenodo-Seite. Die Kapitel- und Bandeinträge auf Zenodo sind davon getrennt und bleiben bestehen.
+Der Quellcode ist auf Zenodo archiviert. Der finale Release `v1.0.0` ist die zitierbare Endfassung der Software. Die Concept-DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) verweist auf die jeweils neueste Version. Die Versions-DOI des finalen Releases ist [10.5281/zenodo.24834194](https://doi.org/10.5281/zenodo.24834194). Die Kapitel- und Bandeinträge auf Zenodo sind davon getrennt und bleiben bestehen.
 
 ## Lizenz
 
