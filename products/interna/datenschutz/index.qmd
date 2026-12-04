@@ -57,7 +57,7 @@ Cookies sind kleine Textdateien, die von unserem Server oder dem Server Dritter 
 Aus Sicherheitsgründen, um z. B. Missbrauchsfälle aufklären zu können und unsere Netzinfrastruktur sicherzustellen, werden sog. Zugriffsdaten, die beim Aufrufen der Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch) und [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch) automatisch erhoben werden, gespeichert. Details entnehmen Sie den Datenschutzbestimmungen von Cloudflare wie sie unter [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/) angegeben sind.
 
 ### Verwendet die Website Web-Analyse-Tools?
-Auf dieser Dokumentationsplattform werden keine Web-Analyse-Tools eingesetzt. Bis Dezember 2026 wurde Umami Cloud eingesetzt; dieser Einsatz ist beendet. Beim Hosting auf GitHub Pages können technisch bedingt weiterhin Zugriffsdaten anfallen (siehe GitHub unten).
+Auf dieser Dokumentationsplattform werden keine Web-Analyse-Tools eingesetzt. Bis Dezember 2026 wurde Umami Cloud eingesetzt; dieser Einsatz ist beendet. Diese Dokumentationsplattform wird auf GitHub Pages gehostet; Cloudflare dient hier nur der DNS-Auflösung. Beim Hosting auf GitHub Pages können technisch bedingt weiterhin Zugriffsdaten anfallen (siehe GitHub unten).
 
 ### Welche Dienste von Dritten verwendet die Website?
 Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datenschutzes (insbesondere Zweckbindung, Datenminimierung und nach Möglichkeit ohne Datentransfer in unsichere Drittländer).
@@ -68,7 +68,7 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * Datenschutzerklärung: [https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement) und [https://www.esri.com/de-de/privacy/privacy-statements/privacy-supplement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-supplement)
 
 #### Cloudflare
-* Zweck: Hosting und Sicherheit
+* Zweck: Hosting und Sicherheit (Portal); für diese Dokumentationsplattform nur DNS
 * URL: [https://www.cloudflare.com/](https://www.cloudflare.com/)
 * Datenschutzerklärung: [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/)
 
