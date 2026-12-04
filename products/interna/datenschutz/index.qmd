@@ -57,7 +57,7 @@ Cookies sind kleine Textdateien, die von unserem Server oder dem Server Dritter 
 Aus Sicherheitsgründen, um z. B. Missbrauchsfälle aufklären zu können und unsere Netzinfrastruktur sicherzustellen, werden sog. Zugriffsdaten, die beim Aufrufen der Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch) und [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch) automatisch erhoben werden, gespeichert. Details entnehmen Sie den Datenschutzbestimmungen von Cloudflare wie sie unter [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/) angegeben sind.
 
 ### Verwendet die Website Web-Analyse-Tools?
-Auf dieser Dokumentationsplattform wird für die datenschutzfreundliche und Cookie-freie Web-Analyse Umami Cloud eingesetzt. Details entnehmen Sie den Datenschutzbestimmungen von Umami wie sie unter [https://umami.is/privacy](https://umami.is/privacy) einsehbar sind.
+Auf dieser Dokumentationsplattform werden keine Web-Analyse-Tools eingesetzt. Bis Dezember 2026 wurde Umami Cloud eingesetzt; dieser Einsatz ist beendet. Beim Hosting auf GitHub Pages können technisch bedingt weiterhin Zugriffsdaten anfallen (siehe GitHub unten).
 
 ### Welche Dienste von Dritten verwendet die Website?
 Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datenschutzes (insbesondere Zweckbindung, Datenminimierung und nach Möglichkeit ohne Datentransfer in unsichere Drittländer).
@@ -81,11 +81,6 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * Zweck: Hosting und Versionsverwaltung
 * URL: [https://github.com](https://github.com)
 * Datenschutzerklärung: [https://docs.github.com/en/github/site-policy/github-privacy-statement](https://docs.github.com/en/github/site-policy/github-privacy-statement)
-
-#### Umami Cloud
-* Zweck: Web-Analyse
-* URL: [https://umami.is/](https://umami.is/)
-* Datenschutzerklärung: [https://umami.is/privacy](https://umami.is/privacy)
 
 #### SwissTopo
 * Zweck: Darstellung einer interaktiven Karte
@@ -123,7 +118,7 @@ Nutzerinnen und Nutzer den Webseiten [https://stadtgeschichtebasel.ch](https://s
 Diesbezüglich können Sie sich jederzeit an unsere Kontaktadresse wenden: Moritz Mähr, [moritz.maehr\@unibas.ch](mailto:moritz.maehr@unibas.ch)
 
 ### Kann sich die Datenschutzerklärung ändern?
-Die Stiftung Stadt.Geschichte.Basel behält sich vor, diese Datenschutzerklärung jederzeit bei Bedarf anzupassen. Aktueller Stand der vorliegenden Datenschutzerklärung ist der 31. August 2023.
+Die Stiftung Stadt.Geschichte.Basel behält sich vor, diese Datenschutzerklärung jederzeit bei Bedarf anzupassen. Aktueller Stand der vorliegenden Datenschutzerklärung ist der 4. Dezember 2026 (Web-Analyse entfernt). Frühere Fassungen sind in der Git-Historie des Repositorys nachvollziehbar.
 
 ### Verantwortlich
 Stiftung Stadt.Geschichte.Basel<br/>
