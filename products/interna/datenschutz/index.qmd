@@ -42,6 +42,7 @@ Die Bearbeitung personenbezogener Daten erfolgt immer unter Beachtung des für d
 Die Nutzung bestimmter Angebote auf den Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/), unter anderem bei der Nutzung allfälliger Newsletter und Formulare, kann eine Erhebung, Bearbeitung und längerfristige Speicherung von Personendaten wie z.B. Name, Adresse, Telefonnummer, oder Mailadresse erfordern. Wir bearbeiten diese Daten gemäss Art. 9 Informations- und Datenschutzgesetz des Kantons Basel-Stadt (IDG).
 
 Sofern und soweit die Europäische Datenschutzgrundverordnung (DSGVO) zur Anwendung kommt, bearbeiten wir die Daten:
+
 * aufgrund gesetzlicher Vorgaben (Art. 6 Abs. 1 lit. c DSGVO) oder im öffentlichen Interesse (Art. 6 Abs. 1 lit. e DSGVO),
 * aufgrund Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO),
 * zur Erfüllung von vertraglichen Pflichten sowie zur Durchführung entsprechender vorvertraglicher Massnahmen (Art. 6 Abs. 1 lit. b DSGVO),
@@ -69,62 +70,74 @@ Auf den Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel
 Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datenschutzes (insbesondere Zweckbindung, Datenminimierung und nach Möglichkeit ohne Datentransfer in unsichere Drittländer).
 
 #### ArcGIS Storymaps
+
 * Zweck: Einbindung von Multimediainhalten
 * URL: [https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/overview](https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/overview)
 * Datenschutzerklärung: [https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement) und [https://www.esri.com/de-de/privacy/privacy-statements/privacy-supplement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-supplement)
 
 #### Cloudflare
+
 * Zweck: Domain-Namensdienst (DNS)
 * URL: [https://www.cloudflare.com/](https://www.cloudflare.com/)
 * Datenschutzerklärung: [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/)
 
 #### Esri (Kartenkacheln)
+
 * Zweck: Darstellung von Karten (Esri-Kartenkacheln als Standard-Basiskarte)
 * URL: [https://www.esri.com/](https://www.esri.com/)
 * Datenschutzerklärung: [https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement)
 
 #### Geovistory
+
 * Zweck: Einbindung von Multimediainhalten
 * URL: [https://www.geovistory.org/](https://www.geovistory.org/)
 * Datenschutzerklärung: [https://docs.geovistory.com/pricing-and-administration/terms-of-service-and-data-privacy](https://docs.geovistory.com/pricing-and-administration/terms-of-service-and-data-privacy)
 
 #### GitHub
+
 * Zweck: Hosting und Versionsverwaltung
 * URL: [https://github.com](https://github.com/)
 * Datenschutzerklärung: [https://docs.github.com/en/github/site-policy/github-privacy-statement](https://docs.github.com/en/github/site-policy/github-privacy-statement)
 
 #### Google (Bibliotheken über CDN)
+
 * Zweck: Laden von Programmbibliotheken über das Content Delivery Network (CDN) von Google
 * URL: [https://www.google.com/](https://www.google.com/)
 * Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
 #### jsDelivr
+
 * Zweck: Laden von Programmbibliotheken über das Content Delivery Network (CDN) jsDelivr
 * URL: [https://www.jsdelivr.com/](https://www.jsdelivr.com/)
 * Datenschutzerklärung: [https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net](https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net)
 
 #### Knight Lab (Bibliotheken über CDN)
+
 * Zweck: Laden von Programmbibliotheken über das CDN des Knight Lab (Northwestern University)
 * URL: [https://knightlab.northwestern.edu/](https://knightlab.northwestern.edu/)
 * Datenschutzerklärung: [https://knightlab.northwestern.edu/privacy/](https://knightlab.northwestern.edu/privacy/)
 
 #### OpenStreetMap
+
 * Zweck: Darstellung von Karten (OpenStreetMap-Kartenkacheln)
 * URL: [https://www.openstreetmap.org/](https://www.openstreetmap.org/)
 * Datenschutzerklärung: [https://osmfoundation.org/wiki/Privacy_Policy](https://osmfoundation.org/wiki/Privacy_Policy)
 
 #### SwissTopo
+
 * Zweck: Darstellung einer interaktiven Karte
 * URL: [https://www.swisstopo.admin.ch/](https://www.swisstopo.admin.ch/)
 * Datenschutzerklärung: [https://www.swisstopo.admin.ch/de/rechtliches](https://www.swisstopo.admin.ch/de/rechtliches)
 * Allgemeine Nutzungsbedingungen: [https://www.geo.admin.ch/de/allgemeine-nutzungsbedingungen-bgdi/](https://www.geo.admin.ch/de/allgemeine-nutzungsbedingungen-bgdi/)
 
 #### Vimeo
+
 * Zweck: Einbindung von Multimediainhalten (Videodateien)
 * URL: [https://vimeo.com/](https://vimeo.com/)
 * Datenschutzerklärung: [https://vimeo.com/privacy](https://vimeo.com/privacy)
 
 #### YouTube (youtube-nocookie.com)
+
 * Zweck: Einbindung von Multimediainhalten (Videodateien) über den erweiterten Datenschutzmodus (youtube-nocookie.com)
 * URL: [https://www.youtube.com/](https://www.youtube.com/)
 * Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
@@ -132,6 +145,7 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 ### Sind Ihre Daten sicher?
 
 Die Stiftung Stadt.Geschichte.Basel setzt technische und organisatorische Sicherheitsmassnahmen ein, damit die Daten, die sie über die Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/) erhebt und weiterbearbeitet,
+
 * vertraulich bleiben und vor zufälligen oder unrechtmässigen Zugriffen, Veränderungen oder Offenlegungen sowie vor Verlusten und Zerstörung geschützt werden; und
 * eine Zugriffsberechtigung auf die Daten ausschliesslich nach dem Grundsatz der Erforderlichkeit („Need-to- Know”) denjenigen Personen erteilt wird, die aufgrund ihrer Funktion und Aufgabe auf die Personendaten zugreifen müssen.
 
@@ -150,6 +164,7 @@ Die Stiftung Stadt.Geschichte.Basel hat Webseiten, die auf den Webseiten [https:
 ### Welche Rechte stehen Ihnen als betroffene Person zu?
 
 Nutzerinnen und Nutzer der Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/), über die wir personenbezogene Daten bearbeiten, haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht
+
 * auf unentgeltliche Bestätigung, ob personenbezogene Daten durch die Stiftung Stadt.Geschichte.Basel bearbeitet werden (§25 und §26 IDG),
 * auf Auskunft über allfällig gespeicherte Daten, auf Einschränkung der Bearbeitung der Daten,
 * auf Datenübertragung, sofern und soweit die DSGVO anwendbar ist, auf Berichtigung, Sperrung oder Löschung dieser Daten,
