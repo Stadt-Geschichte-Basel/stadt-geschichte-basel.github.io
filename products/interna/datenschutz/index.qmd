@@ -78,6 +78,11 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * URL: [https://www.cloudflare.com/](https://www.cloudflare.com/)
 * Datenschutzerklärung: [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/)
 
+#### Esri (Kartenkacheln)
+* Zweck: Darstellung von Karten (Esri-Kartenkacheln als Standard-Basiskarte)
+* URL: [https://www.esri.com/](https://www.esri.com/)
+* Datenschutzerklärung: [https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement)
+
 #### Geovistory
 * Zweck: Einbindung von Multimediainhalten
 * URL: [https://www.geovistory.org/](https://www.geovistory.org/)
@@ -87,6 +92,26 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * Zweck: Hosting und Versionsverwaltung
 * URL: [https://github.com](https://github.com/)
 * Datenschutzerklärung: [https://docs.github.com/en/github/site-policy/github-privacy-statement](https://docs.github.com/en/github/site-policy/github-privacy-statement)
+
+#### Google (Bibliotheken über CDN)
+* Zweck: Laden von Programmbibliotheken über das Content Delivery Network (CDN) von Google
+* URL: [https://www.google.com/](https://www.google.com/)
+* Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+
+#### jsDelivr
+* Zweck: Laden von Programmbibliotheken über das Content Delivery Network (CDN) jsDelivr
+* URL: [https://www.jsdelivr.com/](https://www.jsdelivr.com/)
+* Datenschutzerklärung: [https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net](https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net)
+
+#### Knight Lab (Bibliotheken über CDN)
+* Zweck: Laden von Programmbibliotheken über das CDN des Knight Lab (Northwestern University)
+* URL: [https://knightlab.northwestern.edu/](https://knightlab.northwestern.edu/)
+* Datenschutzerklärung: [https://knightlab.northwestern.edu/privacy/](https://knightlab.northwestern.edu/privacy/)
+
+#### OpenStreetMap
+* Zweck: Darstellung von Karten (OpenStreetMap-Kartenkacheln)
+* URL: [https://www.openstreetmap.org/](https://www.openstreetmap.org/)
+* Datenschutzerklärung: [https://osmfoundation.org/wiki/Privacy_Policy](https://osmfoundation.org/wiki/Privacy_Policy)
 
 #### SwissTopo
 * Zweck: Darstellung einer interaktiven Karte
@@ -140,6 +165,11 @@ Hirschgässlein 21<br/>
 Schweiz
 
 Wenn Sie Fragen zur Bearbeitung Ihrer persönlichen Daten auf den Webseiten [https://stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch/), [https://forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch/) und [https://dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch/) haben, können Sie sich an folgende Kontaktadresse wenden: Moritz Mähr, [moritz.maehr@gmail.com](mailto:moritz.maehr@gmail.com)
+
+#### YouTube (youtube-nocookie.com)
+* Zweck: Einbindung von Multimediainhalten (Videodateien) über den erweiterten Datenschutzmodus (youtube-nocookie.com)
+* URL: [https://www.youtube.com/](https://www.youtube.com/)
+* Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
 #### Datenschutzbeauftragter der Stiftung Stadt.Geschichte.Basel
 
