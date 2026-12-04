@@ -1,37 +1,35 @@
 ---
 title: Team
-subtitle: für Forschungsdatenmanagement und digitale Vermittlung
+subtitle: Forschungsdatenmanagement und digitale Vermittlung
 date-modified: last-modified
 lang: de
 author:
-- name: Cristina Münch
-  email: c.muench@unibas.ch
-  affiliation: Universität Basel
-  orcid: 0000-0003-3885-248X
-- name: Moritz Mähr
-  email: moritz.maehr@gmail.com
-  affiliations:
-        - University of Bern
-        - University of Basel
-  orcid: 0000-0002-1367-1618
-- name: Moritz Twente
-  email: mtwente@protonmail.com
-  affiliation: University of Basel
-  orcid: 0009-0005-7187-9774
-- name: Noëlle Schnegg
-  email: noelle.schnegg@unibas.ch
-  affiliation: Universität Basel
-  orcid: 0009-0008-5207-6652
-- name: Nico Görlich
-  affiliation: Universität Basel
-  orcid: 0000-0003-3860-1488
+  - name: Cristina Münch
+    affiliation: Universität Basel
+    orcid: 0000-0003-3885-248X
+  - name: Moritz Mähr
+    affiliation: University of Basel
+    orcid: 0000-0002-1367-1618
+  - name: Moritz Twente
+    affiliation: University of Basel
+    orcid: 0009-0005-7187-9774
+  - name: Noëlle Schnegg
+    affiliation: Universität Basel
+    orcid: 0009-0008-5207-6652
+  - name: Nico Görlich
+    affiliation: Universität Basel
+    orcid: 0000-0003-3860-1488
 ---
+
+Das Team für Forschungsdatenmanagement und digitale Vermittlung konzipierte und realisierte die digitalen Angebote von Stadt.Geschichte.Basel, unterstützte die Forschenden bei der Aufbereitung ihrer Daten und machte die Forschungsergebnisse für Wissenschaft und Öffentlichkeit zugänglich. Die folgenden Profile dokumentieren die Rollen und Beiträge der Mitarbeitenden im Projekt.
 
 :::: {.profile}
 ::: {.profile-text}
-### Cristina Münch, Koordination / Stv. Gesamtprojektleitung
 
-studierte Geschichte und Hispanistik an der Universität Basel. Mit einem besonderen Faible für Projektmanagement führte sie mehrere Bücher und Ausstellungen zur Geschichte der Stadt Basel von der Konzeption zur Vernissage. An der Seite der Gesamtprojektleitung der neuen Basler Stadtgeschichte plant und koordiniert sie die Projektaktivitäten und die Zusammenarbeit mit den Projektpartner\*innen. Als Bildredakteurin und Data Steward für Bilddaten und Literaturverwaltung ist sie Dreh- und Angelpunkt zwischen den Autor\*innen und dem Projektleitungsteam und sichert die Schnittstelle zum Verlag.
+### Cristina Münch, Koordination / Stv. Gesamtprojektleitung (bis Mitte 2026)
+
+Cristina Münch studierte Geschichte und Hispanistik an der Universität Basel. Sie begleitete Bücher und Ausstellungen zur Basler Geschichte von der Konzeption bis zur Vernissage. Als stellvertretende Gesamtprojektleiterin koordinierte sie die Projektarbeit und die Zusammenarbeit mit den Projektpartner\*innen. Sie betreute die Bildredaktion, die Bilddaten und die Literaturverwaltung und stimmte die Arbeit der Autor\*innen mit der Projektleitung und dem Verlag ab.
+
 :::
 ::: {.profile-image}
 
@@ -43,10 +41,9 @@ studierte Geschichte und Hispanistik an der Universität Basel. Mit einem besond
 :::: {.profile}
 ::: {.profile-text}
 
-### Moritz Mähr, Dr. sc., Leitung digital
+### Moritz Mähr, Dr. sc., Leitung digital (bis Ende 2025)
 
-studierte Geschichte und Philosophie des Wissens, Informatik und Ökonomie in Zürich und Berlin. Er kümmert sich um die Konzeption und Umsetzung des Online-Portals sowie um die Aufbereitung, Vermittlung und Sicherung der Forschungsdaten der neuen Basler Stadtgeschichte.\
-Sein Ziel ist es, Wissenschaftler\*innen neue Forschungsperspektiven zu eröffnen und einer breiten Öffentlichkeit den Zugang zur historischen Forschung zu erleichtern. Als Verfechter von Open Science und Public History sieht er sich als Brückenbauer zwischen neuen digitalen und traditionellen Wissenspraktiken, in denen die Vermittlung der Forschungsergebnisse bereits mitgedacht wird.
+Studierte Geschichte und Philosophie des Wissens, Informatik und Ökonomie in Zürich und Berlin. Er leitete den Digitalbereich von Stadt.Geschichte.Basel und verantwortete die Konzeption und Umsetzung des Online-Portals sowie die Aufbereitung, Vermittlung und Sicherung der Forschungsdaten. Seine Arbeit orientierte sich an den Prinzipien von Open Science und Public History.
 
 :::
 ::: {.profile-image}
@@ -55,14 +52,12 @@ Sein Ziel ist es, Wissenschaftler\*innen neue Forschungsperspektiven zu eröffne
 :::
 ::::
 
-### Ehemalige
-
 :::: {.profile}
 ::: {.profile-text}
 
-#### Nico Görlich, Data Steward
+### Nico Görlich, Data Steward (bis Ende 2024)
 
-unterstützte die Autor\*innen und das Projekt bis Ende 2024 beim Forschungsdatenmanagement. Als Data Steward für quantitative Daten und Geodaten kümmerte er sich insbesondere um Visualisierungen und die Kartenproduktion für Print und Web. Als Masterstudent in Geschichte und Digital Humanities an der Universität Basel interessiert er sich besonders für offene, interoperable Forschungsdaten nach dem FAIR- und Linked Open Data-Prinzip. Zuvor studierte er Kartographie und Geomatik an der Hochschule Karlsruhe sowie Geschichte und Politikwissenschaften an der Universität Basel.
+Nico Görlich studierte Kartographie und Geomatik in Karlsruhe sowie Geschichte und Politikwissenschaften in Basel. Er unterstützte die Autor\*innen beim Forschungsdatenmanagement. Für die Bücher und das Online-Portal visualisierte er quantitative Daten und Geodaten und erstellte Karten. Sein fachliches Interesse galt offenen, interoperablen Forschungsdaten nach den Prinzipien von FAIR und Linked Open Data.
 
 :::
 ::: {.profile-image}
@@ -74,10 +69,9 @@ unterstützte die Autor\*innen und das Projekt bis Ende 2024 beim Forschungsdate
 :::: {.profile}
 ::: {.profile-text}
 
-#### Moritz Twente, Data Steward
+### Moritz Twente, Data Steward (bis Oktober 2025)
 
-unterstützte die Autor\*innen und das Projekt beim Forschungsdatenmanagement sowie bei der Visualisierung von quantitativen Daten und Geodaten für Print und Web bis Oktober 2025. Er studiert Politikwissenschaften und Digital Humanities in Basel und interessiert sich besonders für Analysen verräumlichter Determinanten von Stadt, Politik und Gestaltung. Zuvor studierte er Urbanistik in Weimar und Nordeuropa-Studien in Berlin.
-
+Moritz Twente studierte Digital Humanities, Politikwissenschaft, Urbanistik und Nordeuropa-Studien in Basel, Weimar und Berlin. Im Projekt unterstützte er die Autor\*innen beim Forschungsdatenmanagement und visualisierte quantitative Daten und Geodaten für Print und Web. Sein fachliches Interesse galt räumlichen Zusammenhängen von Stadt, Politik und Gestaltung.
 :::
 ::: {.profile-image}
 ![](./assets/img/moritztwente.jpg)
@@ -87,9 +81,9 @@ unterstützte die Autor\*innen und das Projekt beim Forschungsdatenmanagement so
 :::: {.profile}
 ::: {.profile-text}
 
-#### Noëlle Schnegg, Hilfsassistentin
+### Noëlle Schnegg, Hilfsassistentin (bis Oktober 2025)
 
-unterstützte das Team in der Projektumsetzung in den Bereichen Vermittlung, Recherche und Forschungsdatenaufbereitung bis Oktober 2025. Sie studiert in Basel im Bachelor Geschichte und Nahoststudien. Aus einem journalistischen Kontext kommend interessiert sie sich besonders für die Vermittlung des Projekts an eine breite Öffentlichkeit.
+Noëlle Schnegg brachte journalistische Erfahrung in die Vermittlung der Basler Stadtgeschichte ein. Sie recherchierte für das Projekt, bereitete Forschungsdaten auf und unterstützte das Team dabei, die Ergebnisse einer breiten Öffentlichkeit zu vermitteln.
 
 :::
 ::: {.profile-image}
