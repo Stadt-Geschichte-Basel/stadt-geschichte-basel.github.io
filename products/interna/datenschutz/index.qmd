@@ -138,7 +138,7 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 
 #### YouTube
 
-* Zweck: Einbindung von Multimediainhalten (Videodateien) über YouTube (www.youtube.com/embed)
+* Zweck: Einbindung von Multimediainhalten (Videodateien) über YouTube ([www.youtube.com/embed](http://www.youtube.com/embed))
 * URL: [https://www.youtube.com/](https://www.youtube.com/)
 * Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
