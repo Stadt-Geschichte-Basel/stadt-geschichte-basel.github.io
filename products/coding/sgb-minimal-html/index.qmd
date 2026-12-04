@@ -8,6 +8,8 @@ author:
     affiliation: Universität Basel
 date-modified: last-modified
 lang: de
+doi: 10.5281/zenodo.24834194
+license: AGPL-3.0
 other-links:
   - href: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/'
     text: Dokumentation
@@ -22,7 +24,14 @@ code-links:
   - href: 'https://doi.org/10.5281/zenodo.24819828'
     text: Zenodo (Concept DOI)
     icon: archive
-citation: true
+citation:
+  type: software
+  title: 'SGB Minimal HTML'
+  version: 1.0.0
+  publisher: Zenodo
+  issued: 2026-12-04
+  doi: 10.5281/zenodo.24834194
+  url: https://doi.org/10.5281/zenodo.24834194
 appendix-cite-as: display
 ---
 
