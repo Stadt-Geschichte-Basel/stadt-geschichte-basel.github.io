@@ -21,9 +21,6 @@ contributes:
       title-block-categories: false
       canonical-url: true
 
-      # Analytics - Configure site-specific Umami Cloud tracking in
-      # your project _quarto.yml via format.sgb-theme-html.include-in-header.
-
       # Resources
       resources:
         - assets/fonts/EuclidCircularB-Medium-WebS.woff2
