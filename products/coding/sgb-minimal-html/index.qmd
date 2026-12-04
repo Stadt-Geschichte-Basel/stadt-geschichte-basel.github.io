@@ -8,6 +8,8 @@ author:
     affiliation: Universität Basel
 date-modified: last-modified
 lang: de
+doi: 10.5281/zenodo.24834194
+license: AGPL-3.0
 other-links:
   - href: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/'
     text: Dokumentation
@@ -19,7 +21,17 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/'
     text: GitHub Repository
     icon: github
-citation: true
+  - href: 'https://doi.org/10.5281/zenodo.24819828'
+    text: Zenodo (Concept DOI)
+    icon: archive
+citation:
+  type: software
+  title: 'SGB Minimal HTML'
+  version: 1.0.0
+  publisher: Zenodo
+  issued: 2026-12-04
+  doi: 10.5281/zenodo.24834194
+  url: https://doi.org/10.5281/zenodo.24834194
 appendix-cite-as: display
 ---
 
@@ -41,8 +53,12 @@ Die textbasierten Ausgaben ergänzen die [Open-Access-Ausgabe](/products/interna
 - **Qualitätsprüfungen**: Wortzahl-Verhältnisse gegen den PDF-Rohtext sowie Konsistenzprüfungen der Endnotenmarker pro Kapitel; Review-Pakete pro Kapitel (Abgleich, Lint, Seitenbilder) sowie eine Prüfung der OMP-Galley-Genres auf Abweichungen von der Bandnorm
 - **Idempotente Publikation** nach Open Monograph Press über dessen REST-API
 
-Das Quell-Repository ist archiviert. Details zu Extraktionsregeln, Autor:innenreihenfolge und Publikation stehen in der [technischen Dokumentation](https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/methodology.html).
+Details zu Extraktionsregeln, Autor:innenreihenfolge und Publikation stehen in der [technischen Dokumentation](https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/methodology.html).
+
+## Archivierung
+
+Der Quellcode ist auf Zenodo archiviert. Der finale Release `v1.0.0` ist die zitierbare Endfassung der Software. Die Concept-DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) verweist auf die jeweils neueste Version. Die Versions-DOI des finalen Releases ist [10.5281/zenodo.24834194](https://doi.org/10.5281/zenodo.24834194). Die Kapitel- und Bandeinträge auf Zenodo sind davon getrennt und bleiben bestehen.
 
 ## Lizenz
 
-Der Code steht unter der AGPL-3.0-Lizenz; die Buchinhalte sind © Stadt.Geschichte.Basel / Christoph Merian Verlag und unter [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) lizenziert.
+Der Code steht unter der AGPL-3.0-Lizenz. Die archivierte Softwareversion enthält auch die HTML-Ausgaben in `html/`. Die Buchinhalte sind © Stadt.Geschichte.Basel / Christoph Merian Verlag und unter [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) lizenziert.
