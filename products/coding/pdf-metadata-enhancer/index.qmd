@@ -16,6 +16,8 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/'
     text: GitHub Repository
     icon: github
+# TODO: after v1.0.0, add the Concept DOI (Zenodo) here as `doi: 10.5281/zenodo.XXXXXXX`
+# and an other-links entry 'https://doi.org/10.5281/zenodo.XXXXXXX' (see pdf-metadata-enhancer#12).
 citation: true
 appendix-cite-as: display
 ---
@@ -24,7 +26,7 @@ appendix-cite-as: display
 
 Der [pdf-metadata-enhancer](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer) ist ein Python-Kommandozeilenwerkzeug, das kanonische bibliografische Metadaten aus DOIs abruft und in PDF-Dateien einbettet. Die Metadaten werden per DOI Content Negotiation (CSL-JSON) bezogen und sowohl in das PDF-InfoDict als auch in XMP-Felder (Dublin Core) geschrieben.
 
-Damit tragen die PDFs der Projektpublikationen ihre bibliografischen Angaben – Titel, Autor:innen, DOI, Lizenz – dauerhaft in sich selbst. Das verbessert die Auffindbarkeit und maschinelle Nachnutzbarkeit und unterstützt die [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd) sowie die [Barrierefreiheit](/products/interna/barrierefreiheit/index.qmd) der digitalen Angebote von Stadt.Geschichte.Basel.
+Damit tragen die PDFs der Projektpublikationen ihre bibliografischen Angaben – Titel, Autor:innen, Schlagwörter, Herausgeber, DOI – dauerhaft in sich selbst. Das verbessert die Auffindbarkeit und maschinelle Nachnutzbarkeit und unterstützt die [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd) sowie die [Barrierefreiheit](/products/interna/barrierefreiheit/index.qmd) der digitalen Angebote von Stadt.Geschichte.Basel.
 
 ## Funktionen
 
@@ -46,4 +48,4 @@ uv run pdf-metadata-enhancer ingest --input mapping.csv --out-dir output/ --verb
 
 ## Lizenz
 
-Der Code steht unter der AGPL-3.0-Lizenz.
+Der Code steht unter der AGPL-3.0-Lizenz. Die Daten im Repository (Metadaten-Snapshot in `sgb/`) stehen unter der Lizenz CC BY 4.0.
