@@ -71,8 +71,7 @@ Nico Görlich studierte Kartographie und Geomatik in Karlsruhe sowie Geschichte 
 
 ### Moritz Twente, Data Steward (bis Oktober 2025)
 
-Moritz Twente studierte Urbanistik in Weimar und Nordeuropa-Studien in Berlin. Im Projekt unterstützte er die Autor\*innen beim Forschungsdatenmanagement und visualisierte quantitative Daten und Geodaten für Print und Web. Sein fachliches Interesse galt räumlichen Zusammenhängen von Stadt, Politik und Gestaltung.
-
+Moritz Twente studierte Digital Humanities, Politikwissenschaft, Urbanistik und Nordeuropa-Studien in Basel, Weimar und Berlin. Im Projekt unterstützte er die Autor\*innen beim Forschungsdatenmanagement und visualisierte quantitative Daten und Geodaten für Print und Web. Sein fachliches Interesse galt räumlichen Zusammenhängen von Stadt, Politik und Gestaltung.
 :::
 ::: {.profile-image}
 ![](./assets/img/moritztwente.jpg)
