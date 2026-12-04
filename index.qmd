@@ -1,7 +1,7 @@
 ---
 title: "Forschungsdatenmanagement & Public History der Stadt.Geschichte.Basel"
 subtitle: "Willkommen auf der Dokumentationsplattform von Stadt.Geschichte.Basel"
-description: "Startseite der Dokumentationsplattform des Teams Forschungsdatenmanagement (RDM) und Public History von Stadt.Geschichte.Basel. Wir dokumentieren unsere Arbeit mit Forschungsdaten, digitaler Präsentation und Vermittlung."
+description: "Startseite der Dokumentationsplattform des Teams Forschungsdatenmanagement (RDM) und Public History von Stadt.Geschichte.Basel. Das Team dokumentierte hier seine Arbeit mit Forschungsdaten, digitaler Präsentation und Vermittlung."
 keywords:
   - Stadt.Geschichte.Basel
   - RDM
@@ -28,15 +28,15 @@ date-modified: last-modified
 include-in-header: assets/js/random-listing-js.html
 ---
 
-Diese Webseite zeigt die Arbeit des Teams für Forschungsdatenmanagement und Public History von Stadt.Geschichte.Basel. Im Fokus steht neben unserer Arbeit mit Forschungsdaten (Erstellung, Annotation, Publikation, Weiterverwendung) die Aufbereitung der Projektinhalte für die digitale Präsentation und Vermittlung. Wir dokumentieren auch projektbezogene Vorträge, Poster und Workshops im Rahmen von wissenschaftlichen Konferenzen sowie unsere Beteiligung an Community Building im Bereich Digital History.
+Diese Webseite zeigt die Arbeit des Teams für Forschungsdatenmanagement und Public History von Stadt.Geschichte.Basel. Das Team erstellte, annotierte und publizierte Forschungsdaten und bereitete sie zur Weiterverwendung auf. Es vermittelte Projektergebnisse digital und dokumentierte Vorträge, Poster und Workshops an wissenschaftlichen Konferenzen sowie seine Beiträge zur Vernetzung im Bereich Digital History.
 
 ## Produkte
 
-Von unserem Team erarbeitete Lösungen bieten wir als Good-Practice-Beispiele zur Weiterverwendung an, darunter ein Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten, Workflows für kollaboratives Projektmanagement und [weitere Produkte](/products/products.qmd), zum Beispiel:
+Vom Team erarbeitete Lösungen stehen als Good-Practice-Beispiele zur Weiterverwendung zur Verfügung, darunter ein Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten, Workflows für kollaboratives Projektmanagement und [weitere Produkte](/products/products.qmd), zum Beispiel:
 
 ::: {#showcase-reel}
 :::
 
 ## Stadt.Geschichte.Basel
 
-Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Über 70 Forscher\*innen und Mitarbeiter\*innen aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis zur Gegenwart. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen.
+Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Das Projekt endet Ende 2026. Mehr als fünfzig Forschende und Mitarbeitende aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis zur Gegenwart. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen.
