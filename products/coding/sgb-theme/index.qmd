@@ -7,6 +7,7 @@ author:
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.24786116
 lang: de
 other-links:
   - href: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-theme/'
@@ -18,6 +19,7 @@ code-links:
     icon: github
 citation: true
 appendix-cite-as: display
+license: AGPL-3.0-or-later
 ---
 
 ## SGB Theme
@@ -31,7 +33,7 @@ Diese Dokumentationswebsite selbst sowie weitere Quarto-Projekte von Stadt.Gesch
 Die Erweiterung wird direkt aus dem GitHub-Repository in ein Quarto-Projekt eingebunden:
 
 ```bash
-quarto add Stadt-Geschichte-Basel/sgb-theme --no-prompt
+quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0 --no-prompt
 ```
 
 Anschliessend wird das Format in der `_quarto.yml` aktiviert:
@@ -43,6 +45,12 @@ format:
 
 Die [Dokumentation](https://dokumentation.stadtgeschichtebasel.ch/sgb-theme/) enthält eine vollständige Beispielkonfiguration für Website-Projekte mit Navbar, Logo und Favicon.
 
+## Archivierung
+
+Version 1.0.0 ist auf Zenodo archiviert: [10.5281/zenodo.24786116](https://doi.org/10.5281/zenodo.24786116). Die DOI steht für alle Versionen. Software Heritage bewahrt das Repository ebenfalls auf ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-theme)).
+
 ## Lizenz
 
 Der Code steht unter der AGPL-3.0-Lizenz, Inhalte und Assets unter CC BY 4.0.
+
+Die Schrift Euclid Circular B ist davon ausgenommen. Für sie gilt die Lizenz von [Swiss Typefaces](https://www.swisstypefaces.com/fonts/euclid/). Neue Nutzerinnen und Nutzer brauchen eine eigene Lizenz.
