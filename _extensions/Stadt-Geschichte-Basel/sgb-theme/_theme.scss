@@ -33,8 +33,11 @@ $navbar-dark-hover-color: $yellow;
 }
 
 h1 {
-	text-decoration: underline;
+	// Longhand properties and -webkit- prefixes: Safari ignores the shorthand with these values.
+	text-decoration-line: underline;
+	-webkit-text-decoration-line: underline;
 	text-decoration-color: $yellow;
+	-webkit-text-decoration-color: $yellow;
 	text-decoration-thickness: 4px;
 }
 
