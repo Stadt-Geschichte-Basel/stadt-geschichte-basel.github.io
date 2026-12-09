@@ -8,10 +8,14 @@ author:
     affiliation: Universität Basel
 date-modified: last-modified
 lang: de
+doi: 10.5281/zenodo.24838251
 other-links:
   - href: 'https://dokumentation.stadtgeschichtebasel.ch/pdf-metadata-enhancer/'
     text: Dokumentation
     icon: book
+  - href: 'https://doi.org/10.5281/zenodo.24838251'
+    text: Zenodo (Concept DOI)
+    icon: archive
 code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/'
     text: GitHub Repository
@@ -24,7 +28,7 @@ appendix-cite-as: display
 
 Der [pdf-metadata-enhancer](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer) ist ein Python-Kommandozeilenwerkzeug, das kanonische bibliografische Metadaten aus DOIs abruft und in PDF-Dateien einbettet. Die Metadaten werden per DOI Content Negotiation (CSL-JSON) bezogen und sowohl in das PDF-InfoDict als auch in XMP-Felder (Dublin Core) geschrieben.
 
-Damit tragen die PDFs der Projektpublikationen ihre bibliografischen Angaben – Titel, Autor:innen, DOI, Lizenz – dauerhaft in sich selbst. Das verbessert die Auffindbarkeit und maschinelle Nachnutzbarkeit und unterstützt die [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd) sowie die [Barrierefreiheit](/products/interna/barrierefreiheit/index.qmd) der digitalen Angebote von Stadt.Geschichte.Basel.
+Damit tragen die PDFs der Projektpublikationen ihre bibliografischen Angaben – Titel, Autor:innen, Schlagwörter, Herausgeber, DOI – dauerhaft in sich selbst. Das verbessert die Auffindbarkeit und maschinelle Nachnutzbarkeit und unterstützt die [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd) sowie die [Barrierefreiheit](/products/interna/barrierefreiheit/index.qmd) der digitalen Angebote von Stadt.Geschichte.Basel.
 
 ## Funktionen
 
@@ -46,4 +50,8 @@ uv run pdf-metadata-enhancer ingest --input mapping.csv --out-dir output/ --verb
 
 ## Lizenz
 
-Der Code steht unter der AGPL-3.0-Lizenz.
+Der Code steht unter der AGPL-3.0-Lizenz. Die Daten im Repository (Metadaten-Snapshot in `sgb/`) stehen unter der Lizenz CC BY 4.0.
+
+## Version und Zitation
+
+Die aktuelle Version ist [v1.0.0](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v1.0.0). Zenodo archiviert jede Version des Codes. Der Concept DOI [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251) verweist immer auf die neueste Version. Die Version v1.0.0 hat den DOI [10.5281/zenodo.24985637](https://doi.org/10.5281/zenodo.24985637). Zitieren Sie die Software mit der Citation-Angabe unten oder mit der Datei `CITATION.cff` im Repository.
