@@ -15,6 +15,10 @@ citation: true
 appendix-cite-as: display
 ---
 
+::: {.callout-note title="Hinweis vom 15. Dezember 2026"}
+Diese Seite fasst Konzept und Zwischenbericht von 2022 zusammen und bleibt unverändert. Den Archivstand vom Dezember 2026 beschreibt der [Nachtrag zur Langzeitarchivierung](../langzeitarchivierung-nachtrag-2026/index.qmd).
+:::
+
 ::: {.callout-note}
 Beim folgenden Text handelt es sich um eine Zusammenfassung des Konzepts "Stadt.Geschichte.Basel digital" (April 2022) und des Zwischenberichts (Dezember 2022). Die vollständigen Dokumente sind auf Anfrage erhältlich.
 :::

@@ -39,4 +39,4 @@ Vom Team erarbeitete Lösungen stehen als Good-Practice-Beispiele zur Weiterverw
 
 ## Stadt.Geschichte.Basel
 
-Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Das Projekt endet Ende 2026. Mehr als fünfzig Forschende und Mitarbeitende aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis zur Gegenwart. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen.
+Stadt.Geschichte.Basel entstand als interdisziplinäres [Forschungsprojekt](about.qmd) zur Geschichte Basels. Das Projekt endet Ende 2026. Mehr als fünfzig Forschende und Mitarbeitende aus verschiedenen Ländern untersuchten die Geschichte Basels von den ersten Siedlungsspuren bis zur Gegenwart. Ziel des Projekts war es, die Geschichte Basels zu erforschen, zu dokumentieren und einem breiten Publikum zugänglich zu machen. Wo die digitalen Ergebnisse nach Projektende liegen und wie man sie zitiert, beschreibt der [Nachtrag zur Langzeitarchivierung](products/interna/langzeitarchivierung-nachtrag-2026/index.qmd) (Stand 15. Dezember 2026).

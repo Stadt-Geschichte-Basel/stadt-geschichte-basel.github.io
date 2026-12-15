@@ -9,8 +9,6 @@ website:
   twitter-card: true
   site-url: https://dokumentation.stadtgeschichtebasel.ch/
   repo-url: https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/
-  issue-url: https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/issues/new/choose
-  repo-actions: [edit, issue]
   page-navigation: true
   bread-crumbs: true
   back-to-top-navigation: true
@@ -19,13 +17,13 @@ website:
     type: overlay
   navbar:
     logo: _extensions/Stadt-Geschichte-Basel/sgb-theme/assets/img/logo.svg
-    logo-alt: ''
+    logo-alt: Stadt.Geschichte.Basel
     title: Forschungsdatenmanagement & Public History
     tools-collapse: true
     tools:
       - icon: github
         url: https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/
-        aria-label: GitHub-Organisation
+        aria-label: GitHub-Repository der Dokumentation
     left:
       - text: Produkte
         href: products/products.qmd

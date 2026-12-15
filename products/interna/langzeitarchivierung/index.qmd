@@ -12,6 +12,10 @@ citation: true
 appendix-cite-as: display
 ---
 
+::: {.callout-note title="Hinweis vom 15. Dezember 2026"}
+Diese Seite beschreibt den Plan vom Dezember 2025 und bleibt unverändert. Den Archivstand vom Dezember 2026 beschreibt der [Nachtrag](../langzeitarchivierung-nachtrag-2026/index.qmd). Der Link zum DaSCH-Projekt in Abschnitt 2.1 führt auf ein Testprojekt. Das Produktivprojekt steht im Nachtrag.
+:::
+
 ## 1. Strategische Grundsätze
 
 Die Langzeitarchivierung (LZA) des Projekts *Stadt.Geschichte.Basel* folgt dem Prinzip des **Minimal Computing**. Durch die Reduktion auf statische Webtechnologien (Static Site Generators), offene Standards (CSV, Markdown, JSON) und etablierte Infrastrukturen (Zenodo, DaSCH, GitHub) wird die Abhängigkeit von spezifischer Server-Software minimiert. Dies garantiert, dass die digitalen Artefakte auch ohne aktive Wartung langfristig lesbar und reproduzierbar bleiben.

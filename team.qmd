@@ -33,7 +33,7 @@ Cristina Münch studierte Geschichte und Hispanistik an der Universität Basel. 
 :::
 ::: {.profile-image}
 
-![](./assets/img/cristinamuench.jpg)
+![Porträt von Cristina Münch](./assets/img/cristinamuench.jpg)
 
 :::
 ::::
@@ -47,7 +47,7 @@ Studierte Geschichte und Philosophie des Wissens, Informatik und Ökonomie in Z�
 
 :::
 ::: {.profile-image}
-![](./assets/img/moritzmaehr.jpg)
+![Porträt von Moritz Mähr](./assets/img/moritzmaehr.jpg)
 
 :::
 ::::
@@ -61,7 +61,7 @@ Nico Görlich studierte Kartographie und Geomatik in Karlsruhe sowie Geschichte 
 
 :::
 ::: {.profile-image}
-![](./assets/img/nicogoerlich.jpg)
+![Porträt von Nico Görlich](./assets/img/nicogoerlich.jpg)
 
 :::
 ::::
@@ -74,7 +74,7 @@ Nico Görlich studierte Kartographie und Geomatik in Karlsruhe sowie Geschichte 
 Moritz Twente studierte Digital Humanities, Politikwissenschaft, Urbanistik und Nordeuropa-Studien in Basel, Weimar und Berlin. Im Projekt unterstützte er die Autor\*innen beim Forschungsdatenmanagement und visualisierte quantitative Daten und Geodaten für Print und Web. Sein fachliches Interesse galt räumlichen Zusammenhängen von Stadt, Politik und Gestaltung.
 :::
 ::: {.profile-image}
-![](./assets/img/moritztwente.jpg)
+![Porträt von Moritz Twente](./assets/img/moritztwente.jpg)
 :::
 ::::
 
@@ -87,6 +87,6 @@ Noëlle Schnegg brachte journalistische Erfahrung in die Vermittlung der Basler 
 
 :::
 ::: {.profile-image}
-![](./assets/img/noelleschnegg.jpg)
+![Porträt von Noëlle Schnegg](./assets/img/noelleschnegg.jpg)
 :::
 ::::

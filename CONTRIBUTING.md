@@ -1,17 +1,24 @@
 # Contributing
 
-When contributing to this repository, please first discuss the change you wish to make via issue,
-email, or any other method with the owners of this repository before making a change.
+The project Stadt.Geschichte.Basel ends on 31 December 2026. After the final release, this repository is archived and read-only.
 
-Please note we have a [code of conduct](CODE_OF_CONDUCT.md), please follow it in all your interactions with the project.
+## Status
 
-## Pull Request Process
+- Nobody reviews issues or pull requests.
+- Nobody maintains the repository after 31 December 2026.
+- The project gives no support. See the [README](README.md) for the contact address.
 
-1. Ensure any install or build dependencies are removed before the end of the layer when doing a
-   build.
-2. Update the README.md with details of changes to the interface, this includes new environment
-   variables, exposed ports, useful file locations and container parameters.
-3. Increase the version numbers in any examples files and the README.md to the new version that this
-   Pull Request would represent. The versioning scheme we use is [SemVer](http://semver.org/).
-4. You may merge the Pull Request in once you have the sign-off of two other developers, or if you
-   do not have permission to do that, you may request the second reviewer to merge it for you.
+## Reuse and forks
+
+You can fork the repository and reuse it under its licenses. The [README](README.md#licenses) lists the licenses and the exceptions. Check them before you reuse a file.
+
+Follow the [code of conduct](CODE_OF_CONDUCT.md) in all communication that concerns this project.
+
+## If you fork
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
+- Run `npm ci` once to install Prettier and husky.
+- Run `npm run format` before you commit. The pre-commit hook runs `npm run check`.
+- Do not run `npm run changelog`. It overwrites the hand-edited `CHANGELOG.md`.
+- Do not edit `volumes/` by hand. Run `uv run scripts/generate_volumes.py` instead.
+- Do not reuse the Euclid Circular B fonts without your own license.

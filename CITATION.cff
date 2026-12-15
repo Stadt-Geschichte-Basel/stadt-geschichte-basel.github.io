@@ -1,33 +1,40 @@
-# This CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to generate yours today!
-
 cff-version: 1.2.0
-title: Stadt.Geschichte.Basel RDM & Public History documentation
+title: >-
+  Dokumentationsplattform Stadt.Geschichte.Basel: Forschungsdatenmanagement (RDM)
+  und Public History
 message: >-
-  If you use this dataset, please cite it using the metadata
-  from this file.
+  If you use this documentation corpus, please cite it using the metadata
+  in this file. Cite software products separately with their own Concept DOI.
+  The AGPL-3.0 code of the Quarto implementation has a separate license.
+  See README.md for exceptions to the license of the corpus.
 type: dataset
 authors:
   - given-names: Moritz
     family-names: Mähr
-    email: moritz.maehr@unibas.ch
     affiliation: University of Basel
     orcid: 'https://orcid.org/0000-0002-1367-1618'
   - given-names: Moritz
     family-names: Twente
-    email: moritz.twente@unibas.ch
     affiliation: University of Basel
     orcid: 'https://orcid.org/0009-0005-7187-9774'
 repository-code: >-
   https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io
-url: 'https://stadt-geschichte-basel.github.io'
+url: 'https://dokumentation.stadtgeschichtebasel.ch/'
 abstract: >-
-  This repository contains the documentation of the work of
-  the team for research data management and digital
-  education of Stadt.Geschichte.Basel.
+  Documentation of the work of the team for research data management (RDM)
+  and public history of Stadt.Geschichte.Basel, a research project on the
+  history of Basel. The corpus holds the Quarto sources of the documentation
+  site. It contains product pages (publications, data stories, teaching
+  material, software, research data, talks and posters, community
+  building, internal guidelines), pages for the nine volumes and 79 chapters of the
+  open-access edition, and the team page. The pages are in German. The
+  project ends on 31 December 2026, and nobody maintains the documentation
+  after that date.
 keywords:
+  - Stadt.Geschichte.Basel
   - research data management
-  - documentation
   - public history
   - digital history
-license: AGPL-3.0
+  - documentation
+  - Basel
+license: CC-BY-4.0

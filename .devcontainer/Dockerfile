@@ -5,7 +5,7 @@ RUN apt-get update && \
     apt-get install -y curl gpg
 
 # Set the desired R version
-ENV R_VERSION=4.4.0
+ENV R_VERSION=4.4.3
 
 # Download and install R from Posit's repository
 RUN curl -LO https://cdn.rstudio.com/r/debian-12/pkgs/r-${R_VERSION}_1_amd64.deb && \
@@ -25,6 +25,6 @@ RUN install -m 755 ~/.local/bin/uv /usr/local/bin/uv \
 && install -m 755 ~/.local/bin/uvx /usr/local/bin/uvx
 
 # Install Quarto
-RUN curl -LO https://quarto.org/download/latest/quarto-linux-amd64.deb && \
-    dpkg -i quarto-linux-amd64.deb && \
-    rm quarto-linux-amd64.deb
+RUN curl -LO https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.9/quarto-1.11.9-linux-amd64.deb && \
+    dpkg -i quarto-1.11.9-linux-amd64.deb && \
+    rm quarto-1.11.9-linux-amd64.deb

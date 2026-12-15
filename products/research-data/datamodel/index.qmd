@@ -13,14 +13,12 @@ author:
   affiliation: Universität Basel
   orcid: 0000-0003-3885-248X
 - name: Moritz Mähr
-  email: moritz.maehr@gmail.com
   affiliation: Universität Basel
   orcid: 0000-0002-1367-1618
 - name: Noëlle Schnegg
   affiliation: Universität Basel
   orcid: 0009-0008-5207-6652
 - name: Moritz Twente
-  email: mtwente@protonmail.com
   affiliation: Universität Basel
   orcid: 0009-0005-7187-9774
 date-modified: last-modified
@@ -112,7 +110,7 @@ Deshalb verzichtet Stadt.Geschichte.Basel auf Schlagwörter, statt eine ungeeign
 
 ### Temporal
 
-Das Metadatenfeld `temporal` ordnet das Medien- und Metadatenobjekte einer Epoche zu. Ausgangspunkt für diese Klassifizierung ist, zu welchem Buch in der Reihe Stadt.Geschichte.Basel gehört. Zulässige Werte sind: Frühgeschichte, Antike, Mittelalter, Frühe Neuzeit, 19. Jahrhundert, 20. Jahrhundert, 21. Jahrhundert. Das `temporal`-Feld wird auf Omeka verwendet, während [CollectionBuilder bzw. die Forschungsdatenplattform](/products/coding/plattform/index.qmd) dieses Metadatenfeld mit `coverage` bezeichnen.
+Das Metadatenfeld `temporal` ordnet das Medien- und Metadatenobjekte einer Epoche zu. Ausgangspunkt für diese Klassifizierung ist, zu welchem Buch in der Reihe Stadt.Geschichte.Basel gehört. Zulässige Werte sind: Frühgeschichte, Antike, Mittelalter, Frühe Neuzeit, 19. Jahrhundert, 20. Jahrhundert, 21. Jahrhundert. Das `temporal`-Feld wurde in Omeka verwendet, der redaktionellen Arbeitsumgebung bis zur Migration nach DaSCH. [CollectionBuilder bzw. die Forschungsdatenplattform](/products/coding/plattform/index.qmd) bezeichnen dieses Metadatenfeld mit `coverage`.
 
 ### Date
 

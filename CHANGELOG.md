@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/compare/...HEAD)
 
+### Archival preparation (2026-12-15)
+
+- Added a dated addendum to the long-term preservation strategy of 2025.
+- Added `ACCESSIBILITY.md` and updated the accessibility statement.
+- Rewrote `README.md`, `CITATION.cff`, `CONTRIBUTING.md` and `SECURITY.md` for the archived state.
+- Removed repository actions that need maintenance.
+- Left the final release and the DOI to the release owner.
+
 ### Documentation
 
 - Docs for Zenodo added

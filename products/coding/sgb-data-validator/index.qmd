@@ -3,10 +3,10 @@ title: SGB Data Validator
 subtitle: Datenvalidierung für Stadt.Geschichte.Basel
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.25120322
 lang: de
 code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-data-validator/'
@@ -14,13 +14,24 @@ code-links:
     icon: github
 citation: true
 appendix-cite-as: display
+license: AGPL-3.0-only
 ---
 
 ## SGB Data Validator
 
-Der [SGB Data Validator](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator) ist ein Python-basiertes Werkzeug zur Validierung der Metadatenqualität für das Projekt Stadt.Geschichte.Basel. Es stellt sicher, dass Kulturgüter und Medienobjekte in der [Omeka S](https://omeka.org/s/)-Instanz einem umfassenden Datenmodell mit kontrollierten Vokabularen entsprechen.
+Der [SGB Data Validator](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator) ist ein Python-basiertes Werkzeug zur Validierung der Metadatenqualität für das Projekt Stadt.Geschichte.Basel. Es stellte sicher, dass Kulturgüter und Medienobjekte in der [Omeka S](https://omeka.org/s/)-Instanz einem umfassenden Datenmodell mit kontrollierten Vokabularen entsprechen. Omeka S war die redaktionelle Arbeitsumgebung bis zur Migration der Forschungsdaten nach DaSCH.
 
 Das Werkzeug wurde entwickelt, um die Qualität und Konsistenz der historischen Forschungsdaten zu gewährleisten. Es überprüft systematisch alle Metadaten auf Vollständigkeit, Korrektheit und Einhaltung definierter Standards. Dadurch wird sichergestellt, dass die Daten den FAIR-Prinzipien (Findable, Accessible, Interoperable, Reusable) entsprechen.
+
+## Stand
+
+Die Migration der Forschungsdaten nach DaSCH war am 11. Dezember 2026 abgeschlossen. Die Daten liegen im [DaSCH-Projekt 0856](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data). Der Validator prüfte die Daten in Omeka S und wird dafür nicht mehr gebraucht. Das Repository ist auf GitHub schreibgeschützt archiviert (geprüft am 15. Dezember 2026). Die folgenden Abschnitte beschreiben das Werkzeug so, wie das Projekt es mit Omeka S nutzte.
+
+### Archivierung
+
+Version 1.0.0 ist auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.25120322](https://doi.org/10.5281/zenodo.25120322) steht für alle Versionen. Die Version 1.0.0 hat die DOI [10.5281/zenodo.25207859](https://doi.org/10.5281/zenodo.25207859) (Commit [f1678bd](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator/commit/f1678bd05e51fc770942db98bd195cce464a3835)). Das Archiv enthält nur den Quellcode, keine Forschungsdaten. Bei Software Heritage ist der Tag `v1.0.0` noch nicht nachgewiesen. Der letzte geprüfte Snapshot vom 14. Dezember 2026 enthält nur den Release Candidate ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-data-validator)).
+
+Die redaktionellen Arbeitsdateien sind vom öffentlichen Validator getrennt. Sie bestehen aus gesicherten Datenbankeinträgen, Snapshots, Bearbeitungslisten und Logs. Sie liegen in einem eigenen Zenodo-Eintrag mit beschränktem Zugriff: [10.5281/zenodo.24838134](https://doi.org/10.5281/zenodo.24838134) (Version 2026.12.04).
 
 ## Funktionen
 

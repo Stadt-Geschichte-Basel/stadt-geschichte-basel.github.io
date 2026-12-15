@@ -23,7 +23,7 @@ citation: true
 appendix-cite-as: display
 ---
 
-Für die Online-Angebote der Stadt.Geschichte.Basel gilt die folgende Datenschutzerklärung, wie sie auch unter [https://sgb.hypotheses.org/datenschutzerklaerung](https://sgb.hypotheses.org/datenschutzerklaerung) verfügbar ist.
+Für die Online-Angebote der Stadt.Geschichte.Basel gilt die folgende Datenschutzerklärung. Eine Fassung ist auch unter [https://sgb.hypotheses.org/datenschutzerklaerung](https://sgb.hypotheses.org/datenschutzerklaerung) verfügbar. Der Wortlaut der Fassungen kann voneinander abweichen.
 
 ## Datenschutzerklärung
 
@@ -77,7 +77,7 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 
 #### Cloudflare
 
-* Zweck: Domain-Namensdienst (DNS)
+* Zweck: Domain-Namensdienst (DNS) sowie Laden einer Programmbibliothek (Polyfill) über cdnjs.cloudflare.com
 * URL: [https://www.cloudflare.com/](https://www.cloudflare.com/)
 * Datenschutzerklärung: [https://www.cloudflare.com/en-gb/privacypolicy/](https://www.cloudflare.com/en-gb/privacypolicy/)
 
@@ -95,13 +95,13 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 
 #### GitHub
 
-* Zweck: Hosting und Versionsverwaltung
+* Zweck: Hosting, Versionsverwaltung sowie Abruf von Mitwirkenden-Daten und Profilbildern (api.github.com, avatars.githubusercontent.com) auf der Seite «Credits» der Forschungsdatenplattform
 * URL: [https://github.com](https://github.com/)
 * Datenschutzerklärung: [https://docs.github.com/en/github/site-policy/github-privacy-statement](https://docs.github.com/en/github/site-policy/github-privacy-statement)
 
 #### Google (Bibliotheken über CDN)
 
-* Zweck: Laden von Programmbibliotheken über das Content Delivery Network (CDN) von Google
+* Zweck: Laden von Programmbibliotheken und eines Stylesheets (fonts.googleapis.com) über das Content Delivery Network (CDN) von Google
 * URL: [https://www.google.com/](https://www.google.com/)
 * Datenschutzerklärung: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
@@ -117,11 +117,24 @@ Wir binden Dienste von Dritten ein, achten dabei auf die Grundsätze des Datensc
 * URL: [https://knightlab.northwestern.edu/](https://knightlab.northwestern.edu/)
 * Datenschutzerklärung: [https://knightlab.northwestern.edu/privacy/](https://knightlab.northwestern.edu/privacy/)
 
+#### DaSCH (Swiss National Data and Service Center for the Humanities, Universität Basel)
+
+* Zweck: Bereitstellung von Vorschaubildern, Bildern, PDF-, CSV- und GeoJSON-Dateien. Ihr Browser lädt diese Dateien auf Objekt-, Übersichts-, Such-, Karten- und Zeitleistenseiten der Forschungsdatenplattform direkt von den Servern von DaSCH (iiif.dasch.swiss und ingest.dasch.swiss).
+* Übermittelte Daten: Ihre IP-Adresse, Browserdaten (z. B. Browsertyp und Betriebssystem) und die aufgerufene URL werden an DaSCH übermittelt.
+* URL: [https://www.dasch.swiss/](https://www.dasch.swiss/)
+* Datenschutzerklärung: [https://dasch.swiss/privacy-policy](https://dasch.swiss/privacy-policy)
+
 #### OpenStreetMap
 
 * Zweck: Darstellung von Karten (OpenStreetMap-Kartenkacheln)
 * URL: [https://www.openstreetmap.org/](https://www.openstreetmap.org/)
 * Datenschutzerklärung: [https://osmfoundation.org/wiki/Privacy_Policy](https://osmfoundation.org/wiki/Privacy_Policy)
+
+#### Spotify
+
+* Zweck: Einbindung von Multimediainhalten (Podcast) auf der Dokumentationsplattform
+* URL: [https://www.spotify.com/](https://www.spotify.com/)
+* Datenschutzerklärung: [https://www.spotify.com/ch-de/legal/privacy-policy/](https://www.spotify.com/ch-de/legal/privacy-policy/)
 
 #### SwissTopo
 
@@ -175,7 +188,7 @@ Diesbezüglich können Sie sich jederzeit an unsere Kontaktadresse wenden: Morit
 
 ### Kann sich die Datenschutzerklärung ändern?
 
-Die Stiftung Stadt.Geschichte.Basel behält sich vor, diese Datenschutzerklärung jederzeit bei Bedarf anzupassen. Aktueller Stand der vorliegenden Datenschutzerklärung ist der 4. Dezember 2026.
+Die Stiftung Stadt.Geschichte.Basel behält sich vor, diese Datenschutzerklärung jederzeit bei Bedarf anzupassen. Aktueller Stand der vorliegenden Datenschutzerklärung ist der 15. Dezember 2026.
 
 ### Verantwortlich
 
