@@ -6,7 +6,6 @@ author:
     orcid: 0000-0002-6876-2875
     affiliation: Universität Luzern, Universität Basel
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel, Universität Bern
 date: 2023-04-18

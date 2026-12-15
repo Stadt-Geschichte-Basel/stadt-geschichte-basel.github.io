@@ -4,7 +4,6 @@ subtitle: Discrimination-Sensitive Metadata in Practice
 description: Hands-on workshop by Moritz Mähr on discrimination-sensitive metadata practice at CAREing for Data in Dialogue, University of Bern.
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Bern
 date: 2026-12-09

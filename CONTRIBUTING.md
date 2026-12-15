@@ -1,11 +1,11 @@
 # Contributing
 
-The project Stadt.Geschichte.Basel ends on 31 December 2026. After the final release, this repository is archived and read-only.
+The project Stadt.Geschichte.Basel ran until 31 December 2026. This repository is archived and read-only.
 
 ## Status
 
 - Nobody reviews issues or pull requests.
-- Nobody maintains the repository after 31 December 2026.
+- Nobody has maintained the repository since 31 December 2026.
 - The project gives no support. See the [README](README.md) for the contact address.
 
 ## Reuse and forks

@@ -3,7 +3,6 @@ title: Die Geschichte von Basel ins Netz stellen
 subtitle: Stadt.Geschichte.Basel digital
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliations:
         - Universität Basel

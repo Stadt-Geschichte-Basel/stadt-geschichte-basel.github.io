@@ -3,13 +3,11 @@ title: One Template to Rule Them All
 subtitle: Interactive Research Data Documentation with Quarto
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliations:
         - Universität Basel
         - Universität Bern
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date: 2025-07-14

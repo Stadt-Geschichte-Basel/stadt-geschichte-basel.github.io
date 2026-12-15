@@ -3,7 +3,6 @@ title: Open-Access-Ausgabe
 category: Interna
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.ch
     affiliation: Universität Basel
     orcid: 0000-0002-1367-1618
   - name: Lucy Hindermann

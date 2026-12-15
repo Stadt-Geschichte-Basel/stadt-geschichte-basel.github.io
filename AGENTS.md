@@ -15,10 +15,10 @@ This repository contains the documentation platform for Stadt.Geschichte.Basel, 
 
 ## Archived State
 
-- The project ends on 31 December 2026. Nobody maintains this repository after that date.
-- After the final release, the repository is read-only. Only fixes that the reproduction of the site needs are in scope.
+- The project ran until 31 December 2026. Nobody has maintained this repository since that date.
+- The repository is read-only. Only fixes that the reproduction of the site needs are in scope.
 - Do not edit `volumes/` by hand. The script `scripts/generate_volumes.py` generates it.
-- Do not create a DOI, a version or a release. The release owner does this work.
+- Do not create a DOI, a version or a release.
 - The README states the status, the versions used and the licenses. Keep it consistent with this file.
 
 ## Purpose & Audience

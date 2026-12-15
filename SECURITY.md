@@ -4,7 +4,7 @@ This repository holds a static website. It has no server code and no database. T
 
 ## Maintenance status
 
-Nobody maintains this repository after 31 December 2026. No version receives security updates. After the final release, the repository is archived and read-only.
+Nobody has maintained this repository since 31 December 2026. No version receives security updates. The repository is archived and read-only.
 
 ## Report a concern
 

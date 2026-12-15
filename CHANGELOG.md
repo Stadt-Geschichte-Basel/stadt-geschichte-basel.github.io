@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Archival preparation (2026-12-15)
 
-- Added a dated addendum to the long-term preservation strategy of 2025.
+- Updated the long-term preservation page with the completed archive state, identifiers and citation advice.
 - Added `ACCESSIBILITY.md` and updated the accessibility statement.
 - Rewrote `README.md`, `CITATION.cff`, `CONTRIBUTING.md` and `SECURITY.md` for the archived state.
 - Removed repository actions that need maintenance.

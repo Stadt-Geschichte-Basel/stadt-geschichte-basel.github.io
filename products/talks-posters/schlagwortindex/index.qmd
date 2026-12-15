@@ -3,7 +3,6 @@ title: Die Basler Keyword-Apokalypse
 subtitle: ChatGPTs fehlgeleitete Suche nach historischer Ordnung
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel, Universität Bern
 date: 2025-03-12

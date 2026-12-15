@@ -3,18 +3,14 @@ title: Langzeitarchivierungsstrategie (LZA)
 category: Interna
 author: 
     - name: Moritz Mähr
-      email: moritz.maehr@unibas.ch
       affiliation: Universität Basel
       orcid: 0000-0002-1367-1618
 date: 2025-12-08
+date-modified: 2026-12-15
 lang: de-CH
 citation: true
 appendix-cite-as: display
 ---
-
-::: {.callout-note title="Hinweis vom 15. Dezember 2026"}
-Diese Seite beschreibt den Plan vom Dezember 2025 und bleibt unverändert. Den Archivstand vom Dezember 2026 beschreibt der [Nachtrag](../langzeitarchivierung-nachtrag-2026/index.qmd). Der Link zum DaSCH-Projekt in Abschnitt 2.1 führt auf ein Testprojekt. Das Produktivprojekt steht im Nachtrag.
-:::
 
 ## 1. Strategische Grundsätze
 
@@ -33,11 +29,13 @@ Forschungsdaten bilden das Herzstück der digitalen Strategie. Sie werden nach d
 
 ### 2.1 Strukturierte Primärdaten & Linked Data
 
-Komplexe, relationale Datenmodelle und Bilddatenbanken werden über die nationale Infrastruktur für Geisteswissenschaften gesichert.
+Komplexe, relationale Datenmodelle und Bilddatenbanken werden über die nationale Infrastruktur für Geisteswissenschaften gesichert. Die Migration nach DaSCH war am 11. Dezember 2026 abgeschlossen.
 
 -   **Archiv:** **DaSCH** (Swiss National Data and Service Center for the Humanities)
--   **Inhalte:** Personendatenbanken, Bildmetadaten, Netzwerkanalysen
--   **Zugang:** [Projekt auf DaSCH (App RDU-13)](https://app.rdu-13.dasch.swiss/project/D-2Zmu5kQyW-sTZhCvvd3w/data)
+-   **Inhalte:** 2862 Ressourcen mit Metadaten, Dateien und Rechteangaben (1323 Objekte und 1539 Medienobjekte). Nicht jedes Medienobjekt hat eine öffentliche Datei. Der Rechtehinweis steht am Objekt.
+-   **Zugang:** [DaSCH-Projekt 0856](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data); die [Forschungsdatenplattform](https://forschung.stadtgeschichtebasel.ch/) zeigt dieselben Daten als statische Website.
+-   **Identifikatoren:** Jede Ressource hat einen ARK, zum Beispiel [ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu](https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu). Als Rückfall dient der direkte Link nach dem Muster `https://app.dasch.swiss/resource/0856/<ID>`.
+-   **Weitere Informationen:** [Datenpublikation](../../research-data/datenpublikation/index.qmd)
 
 ### 2.2 Tabellarische Daten & Datensätze
 
@@ -46,7 +44,7 @@ Einzelne Datensätze, die als Grundlage für Grafiken, Karten oder statistische 
 -   **Archiv:** **Zenodo** (Community `stadt-geschichte-basel`)
 -   **Inhalte:** Bereinigte Tabellen, GeoJSON-Dateien, statistische Reihen
 -   **Zugang:** [Zenodo-Community: Stadt.Geschichte.Basel](https://zenodo.org/communities/stadt-geschichte-basel/)
--   **URL:** <https://zenodo.org/communities/stadt-geschichte-basel/>
+-   **Geschützte Arbeitsdateien:** Die redaktionellen Arbeitsdateien liegen als eigener Eintrag mit beschränktem Zugriff vor ([10.5281/zenodo.24838134](https://doi.org/10.5281/zenodo.24838134)). Sie sind nicht Teil der öffentlichen Software.
 
 ## 3. Archivierung von Code & Software
 
@@ -54,16 +52,30 @@ Da das Portal und die digitalen Storys auf Code basieren, wird dieser nicht nur 
 
 ### 3.1 Versionierung & Referenzierbarkeit
 
-Der Code wird über GitHub entwickelt. Bei jedem Release (z.B. Abschluss einer Projektphase) wird über die GitHub-Zenodo-Bridge ein unveränderlicher Snapshot erstellt und mit einer DOI (Digital Object Identifier) versehen.
+Der Code wird über GitHub entwickelt. Bei jedem Release (z.B. Abschluss einer Projektphase) wird über die GitHub-Zenodo-Bridge ein unveränderlicher Snapshot erstellt und mit einer DOI (Digital Object Identifier) versehen. Die Concept-DOI steht für alle Versionen eines Produkts und führt immer zur neuesten. Die Versions-DOI steht für genau einen Release. Sie steht auf der Produktseite.
 
 -   **Code-Repository:** [GitHub-Organisation 'Stadt.Geschichte.Basel'](https://github.com/Stadt-Geschichte-Basel)
 -   **Archiv:** **Zenodo** (Community `stadt-geschichte-basel`)
 -   **Inhalte:** Quellcode des Portals, der Data Stories und Analyse-Skripte.
--   **Zugang:** Zenodo-Community, z.B. [10.5281/zenodo.15681536](https://doi.org/10.5281/zenodo.15681536)
+
+| Produkt | Concept-DOI | Quellcode | Archiv |
+|:------------------|:------------------|:----------|:-------------------|
+| [SGB Minimal HTML](../../coding/sgb-minimal-html/index.qmd) | [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) | [GitHub](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html) |
+| [SGB Theme](../../coding/sgb-theme/index.qmd) | [10.5281/zenodo.24786116](https://doi.org/10.5281/zenodo.24786116) | [GitHub](https://github.com/Stadt-Geschichte-Basel/sgb-theme) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-theme) |
+| [PDF Metadata Enhancer](../../coding/pdf-metadata-enhancer/index.qmd) | [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251) | [GitHub](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer) |
+| [Frag mich was](../../coding/frag-mich-was/index.qmd) | [10.5281/zenodo.24820124](https://doi.org/10.5281/zenodo.24820124) | [GitHub](https://github.com/Stadt-Geschichte-Basel/frag-mich-was) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/frag-mich-was) |
+| [SGB Data Validator](../../coding/sgb-data-validator/index.qmd) | [10.5281/zenodo.25120322](https://doi.org/10.5281/zenodo.25120322) | [GitHub](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-data-validator) |
+| [omeka2dsp](../../coding/omeka2dsp/index.qmd) | [10.5281/zenodo.25120570](https://doi.org/10.5281/zenodo.25120570) | [GitHub](https://github.com/Stadt-Geschichte-Basel/omeka2dsp) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/omeka2dsp) |
+| [SGB Figures](../../research-data/plots/index.qmd) | [10.5281/zenodo.24754082](https://doi.org/10.5281/zenodo.24754082) | [GitHub](https://github.com/Stadt-Geschichte-Basel/sgb-figures) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures) |
+| [Portal](../../coding/portal/index.qmd) | [10.5281/zenodo.25003657](https://doi.org/10.5281/zenodo.25003657) | [GitHub](https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch) |
+| [Forschungsplattform](../../coding/plattform/index.qmd) | [10.5281/zenodo.24995571](https://doi.org/10.5281/zenodo.24995571) | [GitHub](https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch) |
+| Dokumentation (diese Plattform) | [Zenodo-Community](https://zenodo.org/communities/stadt-geschichte-basel/) | [GitHub](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) |
+
+Das Projekt führt insgesamt 18 Repositories in der GitHub-Organisation. Ältere Produkte, zum Beispiel die Iconclass-Klassifikation, sind auf ihren Produktseiten beschrieben.
 
 ### 3.2 Langzeitsicherung des Quellcodes
 
-Zusätzlich zur DOI-Vergabe wird der Code in das universelle Software-Archiv *Software Heritage* gespiegelt, um unabhängig von kommerziellen Plattformen wie GitHub zu sein.
+Zusätzlich zur DOI-Vergabe wird der Code in das universelle Software-Archiv *Software Heritage* gespiegelt, um unabhängig von kommerziellen Plattformen wie GitHub zu sein. Die Tabelle in Abschnitt 3.1 verlinkt jeweils den Eintrag des Repositorys.
 
 -   **Archiv:** **Software Heritage**
 -   **Zugang:** [SWH Directory](https://archive.softwareheritage.org/browse/search/?q=Stadt.Geschichte.Basel&with_visit=true&with_content=true)
@@ -72,9 +84,10 @@ Zusätzlich zur DOI-Vergabe wird der Code in das universelle Software-Archiv *So
 
 Während Daten und Code die Substanz sichern, bewahrt das "Web Harvesting" das visuelle Erlebnis und die Funktionalität der Webseiten für künftige Nutzer:innen.
 
--   **Archiv:** **e-Helvetica** (Schweizerische Nationalbibliothek)
--   **Methode:** Regelmässige Snapshots der Domains `stadtgeschichtebasel.ch` und Subdomains.
--   **Abdeckung:** Portal, Forschungsdatenplattform und Dokumentation. [Siehe Detail-Dokumentation zu e-Helvetica](https://www.e-helvetica.nb.admin.ch/en/search?term=Stadt.Geschichte.Basel&rows=25)
+-   **Archiv:** **e-Helvetica** / Webarchiv Schweiz (Schweizerische Nationalbibliothek)
+-   **Methode:** Snapshots der Domains `stadtgeschichtebasel.ch` und Subdomains.
+-   **Abdeckung:** Portal, Forschungsdatenplattform, Dokumentation und Blog. [Siehe Detail-Dokumentation zu e-Helvetica](https://www.e-helvetica.nb.admin.ch/en/search?term=Stadt.Geschichte.Basel&rows=25)
+-   **Hinweis:** Der Zugang zu den Aufnahmen richtet sich nach den Bedingungen der Nationalbibliothek. Interaktive Funktionen können fehlen ([FAQ zur Webarchivierung](https://www.nb.admin.ch/de/faq-zu-webarchivierung)).
 
 ## 5. Publikationen & Wissenschaftskommunikation
 
@@ -84,6 +97,10 @@ Die wissenschaftlichen Bände und begleitende Artikel erscheinen im *Gold Open A
 
 -   **Plattform:** **emono** (Repository der Universität Basel) und Zenodo.
 -   **Zugang:** [emono Collection](https://emono.unibas.ch/stadtgeschichtebasel/)
+-   **Identifikatoren:** Die Verlags-DOIs `10.21255/sgb-…` der neun Bände und 79 Kapitel führen weiterhin zu emono.
+-   **Kopien auf Zenodo:** 88 öffentliche Einträge (79 Kapitel, 9 Bände) in der [Zenodo-Community](https://zenodo.org/communities/stadt-geschichte-basel/). Jeder Eintrag behält seine Verlags-DOI und enthält das PDF. Die Kapiteleinträge enthalten zusätzlich den HTML-Text.
+-   **HTML-Kapitel:** Der Text aller Kapitel steht unter [Bände](../../../volumes/index.qmd) in dieser Dokumentation und im Repository [sgb-minimal-html](../../coding/sgb-minimal-html/index.qmd).
+-   **Data Stories:** Die [Data Stories](../../products.qmd#data-stories) haben je einen Zenodo-Eintrag. Statische Fassungen liegen auf der Forschungsdatenplattform.
 
 ### 5.2 Projekt-Blog
 
@@ -91,6 +108,7 @@ Der begleitende Blog, der den Arbeitsprozess öffentlich machte, läuft auf der 
 
 -   **Archiv:** **Hypotheses / OpenEdition**
 -   **Zugang:** [sgb.hypotheses.org](https://sgb.hypotheses.org/)
+-   **Abschlussbeiträge:** [Basel digital: Stadtgeschichte entdecken und erforschen](https://sgb.hypotheses.org/8625) und [Was bleibt: Die Langzeitarchivierung von Stadt.Geschichte.Basel](https://sgb.hypotheses.org/8622)
 -   **Intern:** Der Redaktionsprozess und CMS-Details sind [separat dokumentiert](/products/interna/blog-cms/index.qmd).
 
 ## 6. Projektdokumentation & Verwaltungsarchiv
@@ -98,6 +116,14 @@ Der begleitende Blog, der den Arbeitsprozess öffentlich machte, läuft auf der 
 Die Dokumentation des Projektverlaufs selbst wird dual gesichert:
 
 1.  **Administrative Akten:** Verträge, Finanzunterlagen, Gremienprotokolle und formale Korrespondenz gehen an das **Staatsarchiv Basel-Stadt**.
-2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub und Zenodo archiviert wird. Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
+2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub, Zenodo und Software Heritage archiviert wird (Tabelle in Abschnitt 3.1). Die Anleitung zum Neuaufbau der Seite steht im [README](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io#readme). Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
 
-*Dieser Artikel fasst den Stand des [Digitalkonzepts](../digitalkonzept/index.qmd) per Dezember 2025 zusammen.*
+## 7. Zitieren
+
+-   **Software:** Die Concept-DOI nennt das Produkt allgemein. Die Versions-DOI nennt einen Release und eignet sich für die Reproduktion.
+-   **Forschungsdaten:** Der ARK der DaSCH-Ressource oder der Referenzlink der Objektseite auf der Forschungsdatenplattform.
+-   **Bände und Kapitel:** Die Verlags-DOI `10.21255/sgb-…`.
+-   **Einzelne Dateien oder Codestellen:** Ein Link mit Commit-SHA (`blob/<Commit>/<Pfad>`) statt eines Branch-Links.
+-   **Diese Seite:** Der Abschnitt «Zitat» am Seitenende.
+
+*Dieser Artikel erschien im Dezember 2025 als [Strategie](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/blob/5ba14c88b6fa8ca1164690a0551491fe4220d378/products/interna/langzeitarchivierung/index.qmd) und beschreibt seit Dezember 2026 den abgeschlossenen Stand. Er fasst das [Digitalkonzept](../digitalkonzept/index.qmd) zusammen.*

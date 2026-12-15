@@ -39,15 +39,15 @@ In den Bänden der Stadt.Geschichte.Basel spielen Statistiken und deren Visualis
 
 ## Stand
 
-Das Repository [sgb-figures](https://github.com/stadt-geschichte-basel/sgb-figures) liegt als Release Candidate `v1.0.0-rc.1` vor. Eine finale Version steht aus. Sie hängt von der Klärung der Lizenz der Abbildungen ab ([sgb-figures#33](https://github.com/Stadt-Geschichte-Basel/sgb-figures/issues/33)). Am 15. Dezember 2026 war das Repository auf GitHub noch nicht schreibgeschützt.
+Das Repository [sgb-figures](https://github.com/stadt-geschichte-basel/sgb-figures) enthält Code, Datensätze und Metadaten der Diagramme der Forschungsdatenplattform. Es ist auf GitHub schreibgeschützt archiviert.
 
-Die Lizenz `AGPL-3.0-or-later` im Kopf dieser Seite gilt nur für den Code von sgb-figures. Die Lizenz der Abbildungen selbst ist in Klärung. Bis dahin sind die Rechtehinweise der einzelnen Objekte auf der [Forschungsdatenplattform](/products/coding/plattform/index.qmd) massgeblich.
+Die Lizenz `AGPL-3.0-or-later` im Kopf dieser Seite gilt nur für den Code von sgb-figures. Für die Abbildungen selbst sind die Rechtehinweise der einzelnen Objekte auf der [Forschungsdatenplattform](/products/coding/plattform/index.qmd) massgeblich.
 
 ### Archivierung
 
-Der Code, die Datensätze und die Metadaten sind auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.24754082](https://doi.org/10.5281/zenodo.24754082) steht für alle Versionen. Die Release-Candidate-Version `v1.0.0-rc.1` hat die DOI [10.5281/zenodo.24754083](https://doi.org/10.5281/zenodo.24754083) (Commit [eec8cb1](https://github.com/Stadt-Geschichte-Basel/sgb-figures/commit/eec8cb1a694a205256523baf22c35fb264eaa66d)). Das Archiv enthält den Stand des Repositorys zu diesem Tag. Es enthält keine Forschungsdaten aus DaSCH. Die PDF-Dateien, Legenden und CSV-Datensätze der Plattform liegen im DaSCH-Projekt 0856. Software Heritage hält einen Snapshot, der den Tag `v1.0.0-rc.1` enthält ([swh:1:snp:e4e45a9…](https://archive.softwareheritage.org/swh:1:snp:e4e45a97a1786f61c75378fea585d9a5a952f6f0), geprüft am 15. Dezember 2026). Einen Snapshot mit einem finalen Tag gibt es noch nicht.
+Der Code, die Datensätze und die Metadaten sind auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.24754082](https://doi.org/10.5281/zenodo.24754082) steht für alle Versionen und führt zur neuesten. Das Archiv enthält den Stand des Repositorys zu diesem Tag. Es enthält keine Forschungsdaten aus DaSCH. Die PDF-Dateien, Legenden und CSV-Datensätze der Plattform liegen im DaSCH-Projekt 0856. Software Heritage bewahrt das Repository ebenfalls auf ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures)).
 
-Eine Übersicht aller Archive steht im [Nachtrag zur Langzeitarchivierung](/products/interna/langzeitarchivierung-nachtrag-2026/index.qmd).
+Eine Übersicht aller Archive steht in der [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd).
 
 ## Datenveröffentlichung
 

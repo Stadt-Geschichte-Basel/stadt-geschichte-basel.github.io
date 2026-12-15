@@ -19,7 +19,6 @@ author:
     orcid: 0000-0002-9037-7260
     affiliation: infoclio.ch
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel, Universität Bern
   - name: Enrico Natale
@@ -29,7 +28,6 @@ author:
     orcid: 0000-0003-3689-2154
     affiliation: ETH Bibliothek, Verein Geschichte und Informatik
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date: 2024-09-12

@@ -14,7 +14,8 @@ author:
 - name: Moritz Twente
   affiliation: Universität Basel
   orcid: 0009-0005-7187-9774
-date: 2026-12-15
+date: 2024-03-05
+date-modified: 2026-12-15
 date-format: "MMMM YYYY"
 lang: de-CH
 citation: true
@@ -65,7 +66,7 @@ Die Dokumentationsplattform wird mit Quarto als statische Website erzeugt. Sie n
 
 ### Prüfung vom 15. Dezember 2026
 
-Am 15. Dezember 2026 hat das Team die Dokumentationsplattform stichprobenartig geprüft. Grundlage war ein lokaler Build des Repositorys (Arbeitsstand vom 15. Dezember 2026), nicht die veröffentlichte Website. Geprüft wurden elf Seiten: `/`, `/products/products.html`, `/products/coding/plattform/`, `/products/interna/langzeitarchivierung/`, `/products/interna/langzeitarchivierung-nachtrag-2026/`, `/products/interna/barrierefreiheit/`, `/products/interna/datenschutz/`, `/volumes/`, `/volumes/band-03/`, ein Kapitel von Band 3 (`/volumes/band-03/sgb-03.10-414719/`) und `/team.html`.
+Am 15. Dezember 2026 hat das Team die Dokumentationsplattform stichprobenartig geprüft. Grundlage war ein lokaler Build des Repositorys (Arbeitsstand vom 15. Dezember 2026), nicht die veröffentlichte Website. Geprüft wurden zehn Seiten: `/`, `/products/products.html`, `/products/coding/plattform/`, `/products/interna/langzeitarchivierung/`, `/products/interna/barrierefreiheit/`, `/products/interna/datenschutz/`, `/volumes/`, `/volumes/band-03/`, ein Kapitel von Band 3 (`/volumes/band-03/sgb-03.10-414719/`) und `/team.html`.
 
 Die Prüfung nutzte axe-core 4.14.1 mit den Regeln für WCAG 2.0, 2.1 und 2.2 (Stufen A und AA). Als Browser diente Google Chrome 159, gesteuert mit Playwright 1.66.0. Die Seiten wurden mit Quarto 1.11.9 erzeugt. Jede Seite wurde bei 1280 px und bei 320 CSS-Pixeln Fensterbreite getestet (Reflow). Zusätzlich wurden das Suchfenster sowie bei 320 px das Navigationsmenü und die Seitenleiste geöffnet und erneut geprüft. Das horizontale Scrollen bei 320 px wurde gemessen. Die Tastaturbedienung wurde stichprobenartig geprüft: Die ersten 14 Fokusstellen jeder Seite hatten eine sichtbare Fokusmarkierung. Die erste Fokusstelle ist der Sprunglink «Zum Hauptinhalt springen». Die Reihenfolge wurde nur an der Startseite gegen das Layout geprüft.
 
@@ -90,7 +91,6 @@ Die Prüfung vom 15. Dezember 2026 meldete folgende Befunde. Sie wurden bis zum 
 - Suchfenster: Die Trefferliste enthält verschachtelte interaktive Elemente (Regel «nested-interactive»). Die Suche stammt von Quarto.
 - Seitenleiste bei schmaler Fensterbreite und ausklappbare Hinweisboxen: Quarto setzt `aria-expanded` an Elementen, bei denen das Attribut nicht erlaubt ist (Regel «aria-allowed-attr»).
 - Hinweis «Zitieren als» am Seitenende: Die Listeneinträge haben kein passendes Listenelement (Regel «aria-required-parent»). Der Hinweis stammt von Quarto.
-- Autorenzeilen: Das E-Mail-Symbol hat auf einzelnen Seiten (zum Beispiel Langzeitarchivierung und Datenschutzerklärung) keine Beschriftung (Regel «link-name»).
 
 ### Erstellung der Erklärung zur Barrierefreiheit
 Die Erklärung wurde am 5. März 2024 auf Grundlage der Barrierefreiheitserklärungen der [Stiftung Zugang für Alle](https://access-for-all.ch/barrierefreiheitserklaerung/) und der [ETH Zürich](https://ethz.ch/de/footer/barrierefreiheitserkl%C3%A4rung.html) verfasst und am 15. Dezember 2026 aktualisiert. Als Referenz für den gemeinsamen Wortlaut diente die Erklärung der Forschungsdatenplattform vom 14. Dezember 2026.

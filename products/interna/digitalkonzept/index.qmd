@@ -4,7 +4,6 @@ subtitle: Und Zwischenbericht
 category: Interna
 author: 
 - name: Moritz Mähr
-  email: moritz.maehr@unibas.ch
   affiliation: Universität Basel
   orcid: 0000-0002-1367-1618
 date: April 2022
@@ -16,7 +15,7 @@ appendix-cite-as: display
 ---
 
 ::: {.callout-note title="Hinweis vom 15. Dezember 2026"}
-Diese Seite fasst Konzept und Zwischenbericht von 2022 zusammen und bleibt unverändert. Den Archivstand vom Dezember 2026 beschreibt der [Nachtrag zur Langzeitarchivierung](../langzeitarchivierung-nachtrag-2026/index.qmd).
+Diese Seite fasst Konzept und Zwischenbericht von 2022 zusammen und bleibt unverändert. Den Archivstand vom Dezember 2026 beschreibt die [Langzeitarchivierungsstrategie](../langzeitarchivierung/index.qmd).
 :::
 
 ::: {.callout-note}

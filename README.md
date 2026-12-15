@@ -8,14 +8,14 @@ This repository holds the source of the documentation platform of Stadt.Geschich
 
 ## Purpose and status
 
-Stadt.Geschichte.Basel is a research project on the history of Basel. The project ends on 31 December 2026. This platform is the entry point to its digital legacy.
+Stadt.Geschichte.Basel is a research project on the history of Basel. The project ran until 31 December 2026. This platform is the entry point to its digital legacy.
 
-- After 31 December 2026, nobody maintains this repository. The team gives no support.
-- After the final release, the repository is archived and read-only on GitHub.
-- The release owner creates the final release and assigns the DOI. Both are pending. This file states no version and no DOI.
-- The [addendum to the long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung-nachtrag-2026/) states where each part of the legacy is stored. The [strategy of 2025](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) stays unchanged.
+- Since 31 December 2026, nobody maintains this repository. The team gives no support.
+- The repository is archived and read-only on GitHub.
+- The final release has its DOI on the Zenodo record that the GitHub release links. This file states no version and no DOI.
+- The [long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) states where each part of the legacy is stored and how to cite it. It started as a plan in December 2025 and describes the completed state since December 2026.
 
-<!-- Release owner: before the final tag, change "ends" to "ended". Add the Concept DOI, the version and the release date to this file, to CITATION.cff (doi, version, date-released) and to the inventory row of the addendum page. Zenodo copies the files at the tag, so update them before you tag. -->
+<!-- Release owner: before the final tag, add the Concept DOI, the version and the release date to CITATION.cff (doi, version, date-released) and to the table in section 3.1 of the long-term preservation page. Zenodo copies the files at the tag, so update them before you tag. -->
 
 ## Archive contents
 
@@ -27,7 +27,7 @@ This repository contains the source of the site:
 - The Quarto theme `sgb-theme` in `_extensions/`.
 - The R environment (`renv.lock`) and the build workflow (`.github/workflows/`).
 
-This repository does not contain the rendered site, the research data, the software repositories or the books. The addendum names where each one is stored: DaSCH, Zenodo, Software Heritage, emono, Hypotheses and the Swiss web archive (e-Helvetica). It also states the status of each archive.
+This repository does not contain the rendered site, the research data, the software repositories or the books. The [long-term preservation page](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) names where each one is stored: DaSCH, Zenodo, Software Heritage, emono, Hypotheses and the Swiss web archive (e-Helvetica).
 
 ## Repository structure
 
@@ -88,7 +88,7 @@ CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site
 
    Expected result: the message `Output created: _site/index.html`, 194 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
 
-   Quarto creates `_freeze/` during the first render. If `_freeze/` exists, a render needs no R packages. Git does not track `_freeze/`.
+   Quarto creates `_freeze/` during the first render. If `_freeze/` holds the frozen result of `products/interna/farbkonzept/index.qmd` (the only page with R code), a full render needs no R packages. Git does not track `_freeze/`.
 
 To preview the site with live reload, run `quarto preview`. The command `uv run quarto preview` also works, but `uv` is not needed.
 
@@ -154,7 +154,7 @@ Practical alternatives for the services at view time:
 
 Cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository".
 
-- The DOI of the corpus is pending. The release owner assigns it.
+- The DOI of the corpus is on the Zenodo record of the final release. The GitHub release links it.
 - Cite each software product with its own Concept DOI. Product pages state the DOIs where they exist.
 - Each product page has its own citation block at the end.
 
@@ -182,9 +182,8 @@ The project targets WCAG 2.2 level AA. [ACCESSIBILITY.md](ACCESSIBILITY.md) give
 
 - `_quarto.yml` sets `freeze: true`, but `_freeze/` is not committed. A clean build runs the R code and needs the R packages.
 - The page field `date-modified: last-modified` shows the build date, not the date of the last edit.
-- The CI build runs on macOS runners. On 15 December 2026, seven of the last 30 CI runs had failed because no runner was available. No run failed for a content reason.
 - jampack is an optional optimisation that CI runs. It was not run locally.
-- Product pages describe the state at their date. Later changes, for example the move of the research data to DaSCH, appear in the addendum.
+- Product pages describe the state at their date. Later changes, for example the move of the research data to DaSCH, appear on the [long-term preservation page](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/).
 - External links, embeds and archives can change or disappear. Prefer DOIs.
 
 ## Contact and responsibility
