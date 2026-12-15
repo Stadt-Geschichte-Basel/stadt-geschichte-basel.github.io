@@ -15,7 +15,7 @@ appendix-cite-as: display
 
 ## 1. Status
 
-Dieser Nachtrag beschreibt den Archivstand vom 15. Dezember 2026. Das Projekt endet am 31. Dezember 2026, und die Archivierungsarbeiten sollen bis dahin abgeschlossen sein. Der Nachtrag ergänzt die [Langzeitarchivierungsstrategie von Dezember 2025](../langzeitarchivierung/index.qmd) und das [Digitalkonzept](../digitalkonzept/index.qmd) und ersetzt sie nicht. Nach dem 31. Dezember 2026 findet keine aktive Pflege, Redaktion oder Betreuung mehr statt. Bestätigt ist, was unten mit Datum und Prüfweg genannt wird. Alles andere ist als «vorgesehen» oder «offen» gekennzeichnet.
+Dieser Nachtrag beschreibt den Archivstand vom 15. Dezember 2026. Das Projekt endet am 31. Dezember 2026, und die Archivierungsarbeiten sollen bis dahin abgeschlossen sein. Der Nachtrag ergänzt die [Langzeitarchivierungsstrategie von Dezember 2025](../langzeitarchivierung/index.qmd) und das [Digitalkonzept](../digitalkonzept/index.qmd) und ersetzt sie nicht. Nach dem 31. Dezember 2026 findet keine aktive Pflege, Redaktion oder Betreuung mehr statt. Bestätigt ist, was unten mit Datum und Prüfweg genannt wird. Alles andere ist als «vorgesehen» oder «offen» gekennzeichnet. Wo frühere Texte, etwa Blogbeiträge, den Abschluss der Archivierung ohne Einschränkung nennen, gilt der Stand dieses Nachtrags.
 
 ::: {.callout-warning title="Testprojekt in der Strategie von 2025"}
 Die Strategie von 2025 verlinkt ein DaSCH-**Testprojekt** (`app.rdu-13.dasch.swiss`). Es ist nicht das Produktivprojekt. Die Forschungsdaten liegen im DaSCH-Projekt 0856 (siehe Abschnitt 2).
@@ -56,10 +56,10 @@ Stand: 15. Dezember 2026. Alle DOIs sind in DataCite «findable» (API-Abfrage v
 |:--------------|:----------------|:--------|:----------|:----------|:-------------------|:----------------|
 | [SGB Minimal HTML](../../coding/sgb-minimal-html/index.qmd) | v1.0.0, final veröffentlicht | [4bbf16e](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/commit/4bbf16e625933d4aee799a1d447936c8ebf7af45) | [24819828](https://doi.org/10.5281/zenodo.24819828) | [24834194](https://doi.org/10.5281/zenodo.24834194) | SWH-Snapshot geprüft: [snp:acbdebe](https://archive.softwareheritage.org/swh:1:snp:acbdebe0d108f90f36a5da4bc213fb1427795080) | AGPL-3.0-only |
 | [SGB Theme](../../coding/sgb-theme/index.qmd) | v1.0.0, final veröffentlicht | [0121ee1](https://github.com/Stadt-Geschichte-Basel/sgb-theme/commit/0121ee12c430473ac1571370752e0021593b8b47) | [24786116](https://doi.org/10.5281/zenodo.24786116) | [24954462](https://doi.org/10.5281/zenodo.24954462) | SWH-Snapshot geprüft: [snp:714960d](https://archive.softwareheritage.org/swh:1:snp:714960d28828268ed362ec376d8eda2828e44544) | AGPL-3.0-or-later |
-| [PDF Metadata Enhancer](../../coding/pdf-metadata-enhancer/index.qmd) | v1.0.0, final veröffentlicht | [0af882c](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/commit/0af882c89f856bf8562725d1d3d1c1c55da04400) | [24838251](https://doi.org/10.5281/zenodo.24838251) | [24985637](https://doi.org/10.5281/zenodo.24985637) | SWH nicht geprüft (Final-Tag fehlt im letzten Snapshot) | AGPL-3.0-only |
+| [PDF Metadata Enhancer](../../coding/pdf-metadata-enhancer/index.qmd) | v1.0.0, final veröffentlicht | [0af882c](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/commit/0af882c89f856bf8562725d1d3d1c1c55da04400) | [24838251](https://doi.org/10.5281/zenodo.24838251) | [24985637](https://doi.org/10.5281/zenodo.24985637) | Final-Tag nicht im letzten Snapshot (SWH-API, 15. Dezember 2026) | AGPL-3.0-only |
 | [Frag mich was](../../coding/frag-mich-was/index.qmd) | v1.0.0, final veröffentlicht | [77d61f8](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/commit/77d61f86004c7be39fa207a3bbcb34c8f0eadcf2) | [24820124](https://doi.org/10.5281/zenodo.24820124) | [24986294](https://doi.org/10.5281/zenodo.24986294) | SWH-Snapshot geprüft: [snp:4e93145](https://archive.softwareheritage.org/swh:1:snp:4e93145ba14cb7453e0e154792f6574fd80a1078) | AGPL-3.0-only |
-| [SGB Data Validator](../../coding/sgb-data-validator/index.qmd) | v1.0.0, final veröffentlicht | [f1678bd](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator/commit/f1678bd05e51fc770942db98bd195cce464a3835) | [25120322](https://doi.org/10.5281/zenodo.25120322) | [25207859](https://doi.org/10.5281/zenodo.25207859) | SWH nicht geprüft (Final-Tag fehlt im letzten Snapshot) | AGPL-3.0-only |
-| [omeka2dsp](../../coding/omeka2dsp/index.qmd) | v1.0.0, final veröffentlicht | [857425d](https://github.com/Stadt-Geschichte-Basel/omeka2dsp/commit/857425d79d8e686aba3069c7c51c599b0c6c7e80) | [25120570](https://doi.org/10.5281/zenodo.25120570) | [25185338](https://doi.org/10.5281/zenodo.25185338) | SWH nicht geprüft (Final-Tag fehlt im letzten Snapshot) | AGPL-3.0-or-later |
+| [SGB Data Validator](../../coding/sgb-data-validator/index.qmd) | v1.0.0, final veröffentlicht | [f1678bd](https://github.com/Stadt-Geschichte-Basel/sgb-data-validator/commit/f1678bd05e51fc770942db98bd195cce464a3835) | [25120322](https://doi.org/10.5281/zenodo.25120322) | [25207859](https://doi.org/10.5281/zenodo.25207859) | Final-Tag nicht im letzten Snapshot (SWH-API, 15. Dezember 2026) | AGPL-3.0-only |
+| [omeka2dsp](../../coding/omeka2dsp/index.qmd) | v1.0.0, final veröffentlicht | [857425d](https://github.com/Stadt-Geschichte-Basel/omeka2dsp/commit/857425d79d8e686aba3069c7c51c599b0c6c7e80) | [25120570](https://doi.org/10.5281/zenodo.25120570) | [25185338](https://doi.org/10.5281/zenodo.25185338) | Final-Tag nicht im letzten Snapshot (SWH-API, 15. Dezember 2026) | AGPL-3.0-or-later |
 | [SGB Figures](../../research-data/plots/index.qmd) | v1.0.0-rc.1, RC | [eec8cb1](https://github.com/Stadt-Geschichte-Basel/sgb-figures/commit/eec8cb1a694a205256523baf22c35fb264eaa66d) | [24754082](https://doi.org/10.5281/zenodo.24754082) | [24754083](https://doi.org/10.5281/zenodo.24754083) (RC) | SWH-Snapshot geprüft (nur RC-Tag): [snp:e4e45a9](https://archive.softwareheritage.org/swh:1:snp:e4e45a97a1786f61c75378fea585d9a5a952f6f0) | AGPL-3.0-or-later (Code); Lizenz der Abbildungen ungeklärt |
 | [Portal](../../coding/portal/index.qmd) | v1.0.0-rc.1, RC | [e7c590e](https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch/commit/e7c590e31ab43eb9d8987d8634f92a15300f1d98) | [25003657](https://doi.org/10.5281/zenodo.25003657) | [25003658](https://doi.org/10.5281/zenodo.25003658) (RC) | SWH-Snapshot geprüft (nur RC-Tag): [snp:9b00856](https://archive.softwareheritage.org/swh:1:snp:9b00856a55ea9078851fd35860cfe130791a675e) | AGPL-3.0-only |
 | [Forschungsplattform](../../coding/plattform/index.qmd) | v0.9.0 veröffentlicht (letzte Omeka-Version; v1.0.0 ausstehend) | [c8128d5](https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch/commit/c8128d5f7885b5b1b5a41b64520fe25be567082e) | [24995571](https://doi.org/10.5281/zenodo.24995571) | [24995870](https://doi.org/10.5281/zenodo.24995870) | SWH-Snapshot geprüft: [snp:69aec85](https://archive.softwareheritage.org/swh:1:snp:69aec8525423a3f007028218157e1b880e6c6dd0) | MIT |
@@ -67,12 +67,26 @@ Stand: 15. Dezember 2026. Alle DOIs sind in DataCite «findable» (API-Abfrage v
 :::
 :::
 
+Vollständige Software Heritage Identifier (SWHID) der geprüften Snapshots:
+
+```
+SGB Minimal HTML      swh:1:snp:acbdebe0d108f90f36a5da4bc213fb1427795080
+SGB Minimal HTML (v1.0.0, Release)  swh:1:rel:96c29ef5f0278d8cc2d3a57e92a4294178b58705
+SGB Theme             swh:1:snp:714960d28828268ed362ec376d8eda2828e44544
+Frag mich was         swh:1:snp:4e93145ba14cb7453e0e154792f6574fd80a1078
+SGB Figures (RC)      swh:1:snp:e4e45a97a1786f61c75378fea585d9a5a952f6f0
+Portal (RC)           swh:1:snp:9b00856a55ea9078851fd35860cfe130791a675e
+Forschungsplattform   swh:1:snp:69aec8525423a3f007028218157e1b880e6c6dd0
+```
+
+Das Inventar nennt die neun Repositories mit Release und DOI. Das Projekt führt insgesamt 18 Repositories (Stand 13. Dezember 2026, Projekt-Tracker). Ältere Produkte, zum Beispiel die Iconclass-Klassifikation, stehen nicht in dieser Tabelle. Ihre Produktseiten nennen vorhandene Identifikatoren.
+
 Die Statusangaben bedeuten:
 
 - **RC:** Release Candidate, nicht die Endfassung.
 - **final veröffentlicht:** GitHub-Release ohne Vorab-Kennzeichnung.
 - **SWH-Snapshot geprüft:** Ein Software-Heritage-Snapshot enthält den genannten Tag (SWH-API, 15. Dezember 2026).
-- **SWH nicht geprüft:** Der Tag fehlt im letzten Snapshot. Dort ist nur der RC-Tag enthalten.
+- **Final-Tag nicht im letzten Snapshot:** Der Snapshot vom 12. Dezember 2026 enthält nur den RC-Tag. Ein neuer Snapshot mit dem Final-Tag ist nicht nachgewiesen.
 
 ## 5. Wie zitiere ich?
 
@@ -94,7 +108,7 @@ Die Statusangaben bedeuten:
 - **Software Heritage:** Die Final-Tags von PDF Metadata Enhancer, SGB Data Validator und omeka2dsp sind offen. Die letzten Snapshots enthalten nur den RC-Tag.
 - **SGB Figures und Portal:** Es liegt nur ein Release Candidate vor. Die Lizenz der Abbildungen von SGB Figures ist ungeklärt ([sgb-figures#33](https://github.com/Stadt-Geschichte-Basel/sgb-figures/issues/33)).
 - **Forschungsplattform:** Version 0.9.0 ist die letzte Omeka-Version. Die Produktionsseite liest seit Dezember 2026 aus DaSCH, Bilder und Dateien lädt sie direkt von DaSCH. Die finale Version 1.0.0 ist ausstehend.
-- **Forschungsdaten:** Die ARK-Prüfung war eine Stichprobe. In der Metadatentabelle der Plattform (`assets/data/metadata.csv`, 15. Dezember 2026) haben 1241 von 1539 Medienobjekten einen öffentlichen Dateilink. Bei fast allen übrigen Medienobjekten lautet der Rechtehinweis «In Copyright». Ihre Dateien sind nicht öffentlich verlinkt.
+- **Forschungsdaten:** Laut Projekt-Tracker wurden 1272 Dateien übernommen und 267 Medienobjekte nur mit Metadaten angelegt. Die Metadatentabelle der Plattform zählt 1241 Medienobjekte mit Dateilink. Die Differenz von 31 ist nicht geklärt. Die ARK-Prüfung war eine Stichprobe. In der Metadatentabelle der Plattform (`assets/data/metadata.csv`, 15. Dezember 2026) haben 1241 von 1539 Medienobjekten einen öffentlichen Dateilink. Bei fast allen übrigen Medienobjekten lautet der Rechtehinweis «In Copyright». Ihre Dateien sind nicht öffentlich verlinkt.
 - **Bücher:** Die 88 Zenodo-Einträge sind nicht einzeln neu geprüft. In 11 Kapiteln weicht die Reihenfolge der Autor:innen in DataCite vom Druck ab. Kapiteleinträge haben keine Schlagwörter.
 - **Rechte:** Kapiteltexte stehen unter CC BY-NC 4.0 (Verlag und Autor:innen), die Dokumentation unter CC BY 4.0, der Code unter AGPL. Dritte Rechte bleiben bestehen. Die Schrift Euclid Circular B liegt ausserhalb dieser Lizenzen. Wer sie nutzt, braucht eine eigene Lizenz.
 - **Abhängigkeit von Betreibern:** Die Verfügbarkeit nach 2026 hängt von DaSCH, Zenodo, emono (Universitätsbibliothek Basel), Software Heritage, Hypotheses/OpenEdition, GitHub und Esri (StoryMaps) ab.

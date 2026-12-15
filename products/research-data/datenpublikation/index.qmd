@@ -37,6 +37,7 @@ Stadt.Geschichte.Basel publizierte Forschungsdaten in verschiedenen Formaten. Di
 ## Zugang und Rechte
 
 Die Metadaten sind öffentlich. Nicht jedes Medienobjekt hat eine öffentliche Datei. Bei fast allen Medienobjekten ohne Dateilink lautet der Rechtehinweis «In Copyright». Rechte und Lizenz stehen auf der Seite jedes Objekts auf der Plattform.
+
 ## Identifikatoren und Zitieren
 
 Jedes Objekt hat einen Identifikator und einen Referenzlink auf der Plattform (siehe [Datenmodell](/products/research-data/datamodel/index.qmd#identifikatoren)). Bei DaSCH hat jede Ressource zusätzlich einen ARK. Der ARK-Resolver funktionierte in einer Stichprobe vom 15. Dezember 2026. Nicht alle ARKs sind einzeln geprüft. Als Rückfall dient der direkte Link (Muster: `/resource/0856/<ID>` auf app.dasch.swiss). Eine Übersicht aller Fundorte und Zitierweisen steht im [Nachtrag zur Langzeitarchivierung](/products/interna/langzeitarchivierung-nachtrag-2026/index.qmd).

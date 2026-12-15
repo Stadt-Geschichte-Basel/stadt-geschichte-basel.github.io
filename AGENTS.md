@@ -99,7 +99,7 @@ Rscript -e 'install.packages("renv"); renv::restore()'
 - R with renv
 - Quarto
 
-The container installs R 4.4.0 and the latest Quarto. `renv.lock` records R 4.4.3.
+The container installs R 4.4.3 and Quarto 1.11.9. These match `renv.lock` and CI.
 
 ## Repository Conventions
 

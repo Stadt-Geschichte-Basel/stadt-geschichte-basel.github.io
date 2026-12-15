@@ -15,7 +15,7 @@ Stadt.Geschichte.Basel is a research project on the history of Basel. The projec
 - The release owner creates the final release and assigns the DOI. Both are pending. This file states no version and no DOI.
 - The [addendum to the long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung-nachtrag-2026/) states where each part of the legacy is stored. The [strategy of 2025](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) stays unchanged.
 
-<!-- Release owner: after the final release, change "ends" to "ended" and add the version and the DOI in the sections "Purpose and status" and "Citation". -->
+<!-- Release owner: before the final tag, change "ends" to "ended". Add the Concept DOI, the version and the release date to this file, to CITATION.cff (doi, version, date-released) and to the inventory row of the addendum page. Zenodo copies the files at the tag, so update them before you tag. -->
 
 ## Archive contents
 
@@ -74,7 +74,7 @@ CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site
    cd stadt-geschichte-basel.github.io
    ```
 
-2. Restore the R packages. Use R 4.4.3. Do not use R 4.6: `renv::restore()` fails there when it builds the package Matrix 1.7-2. CI restores the lockfile on R 4.4.3. A restore on a laptop with R 4.4 is not verified.
+2. Restore the R packages. Use R 4.4.3. Do not use R 4.6: `renv::restore()` fails there when it builds the package Matrix 1.7-2. CI restored the lockfile on R 4.4.3 without a package cache on 15 December 2026 (run 49566656186), and the render passed. A restore on a laptop with R 4.4 is not verified.
 
    ```bash
    Rscript -e 'install.packages("renv"); renv::restore()'
@@ -135,7 +135,7 @@ Open <http://localhost:8000/>. Do not open the files from `file://`: Chrome bloc
 | ----------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------ |
 | Build                   | Posit Package Manager (`packagemanager.posit.co/cran/latest`)                         | R packages for `renv::restore()`           |
 | Regeneration (optional) | DataCite API, GitHub raw files of `sgb-minimal-html`, emono.unibas.ch                 | `scripts/generate_volumes.py`              |
-| CI only                 | GitHub Actions, GitHub Pages, npm registry (jampack through `npx`, no pinned version) | Build, optimisation and deploy             |
+| CI only                 | GitHub Actions, GitHub Pages, npm registry (jampack 0.35.0 through `npx`)             | Build, optimisation and deploy             |
 | View                    | Google Fonts (every page, through the Bootstrap CSS of the theme)                     | Font Source Sans Pro                       |
 | View                    | MathJax and polyfill from jsDelivr and Cloudflare (12 pages, no formulas)             | Scripts that Quarto adds                   |
 | View                    | YouTube (two talk pages), Spotify (podcast page)                                      | Embedded media                             |
