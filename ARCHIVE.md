@@ -163,7 +163,7 @@ tar -xzf sgb-documentation-archive.tar.gz
 python3 -m http.server 8000 --directory sgb-documentation-archive/_site
 ```
 
-Open <http://localhost:8000/>.
+Open `http://localhost:8000/` in a browser.
 
 - Serve the folder at the root of a host.
   At a sub-path, 66 links on 51 pages break.
