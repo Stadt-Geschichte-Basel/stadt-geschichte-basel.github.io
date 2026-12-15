@@ -143,6 +143,13 @@ Open <http://localhost:8000/>. Do not open the files from `file://`: Chrome bloc
 
 Rendering needs no other remote data. The R page reads local CSV files, and the theme is vendored. The site has no analytics.
 
+Practical alternatives for the services at view time:
+
+- Google Fonts: the theme loads the font with an `@import`. Block the request, and the browser uses a fallback font. The theme is a vendored extension and was not changed.
+- MathJax and polyfill: the 12 pages contain no formulas. Set `html-math-method: plain` in `_quarto.yml` to remove both scripts. This change is not tested on all pages.
+- YouTube and Spotify: use a plain link to the original instead of the embed.
+- Regeneration of `volumes/`: the committed pages are the result of the last run. Rendering does not need the services.
+
 ## Citation
 
 Cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository".
@@ -175,7 +182,7 @@ The project targets WCAG 2.2 level AA. [ACCESSIBILITY.md](ACCESSIBILITY.md) give
 
 - `_quarto.yml` sets `freeze: true`, but `_freeze/` is not committed. A clean build runs the R code and needs the R packages.
 - The page field `date-modified: last-modified` shows the build date, not the date of the last edit.
-- The CI build runs on macOS runners. Seven of the last 30 CI runs failed because no runner was available. No run failed for a content reason.
+- The CI build runs on macOS runners. On 15 December 2026, seven of the last 30 CI runs had failed because no runner was available. No run failed for a content reason.
 - jampack is an optional optimisation that CI runs. It was not run locally.
 - Product pages describe the state at their date. Later changes, for example the move of the research data to DaSCH, appear in the addendum.
 - External links, embeds and archives can change or disappear. Prefer DOIs.

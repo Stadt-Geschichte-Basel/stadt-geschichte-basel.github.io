@@ -90,7 +90,7 @@ Die Prüfung vom 15. Dezember 2026 meldete folgende Befunde. Sie wurden bis zum 
 - Suchfenster: Die Trefferliste enthält verschachtelte interaktive Elemente (Regel «nested-interactive»). Die Suche stammt von Quarto.
 - Seitenleiste bei schmaler Fensterbreite und ausklappbare Hinweisboxen: Quarto setzt `aria-expanded` an Elementen, bei denen das Attribut nicht erlaubt ist (Regel «aria-allowed-attr»).
 - Hinweis «Zitieren als» am Seitenende: Die Listeneinträge haben kein passendes Listenelement (Regel «aria-required-parent»). Der Hinweis stammt von Quarto.
-- Autorenzeilen: Das E-Mail-Symbol hat auf einzelnen Seiten (Forschungsdatenplattform, Langzeitarchivierung, Datenschutzerklärung) keine Beschriftung (Regel «link-name»).
+- Autorenzeilen: Das E-Mail-Symbol hat auf einzelnen Seiten (zum Beispiel Langzeitarchivierung und Datenschutzerklärung) keine Beschriftung (Regel «link-name»).
 
 ### Erstellung der Erklärung zur Barrierefreiheit
 Die Erklärung wurde am 5. März 2024 auf Grundlage der Barrierefreiheitserklärungen der [Stiftung Zugang für Alle](https://access-for-all.ch/barrierefreiheitserklaerung/) und der [ETH Zürich](https://ethz.ch/de/footer/barrierefreiheitserkl%C3%A4rung.html) verfasst und am 15. Dezember 2026 aktualisiert. Als Referenz für den gemeinsamen Wortlaut diente die Erklärung der Forschungsdatenplattform vom 14. Dezember 2026.
