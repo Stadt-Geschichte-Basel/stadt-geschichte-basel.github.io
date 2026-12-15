@@ -33,13 +33,13 @@ This repository contains the documentation platform for Stadt.Geschichte.Basel, 
 
 - **Quarto**: Static site generator for scientific and technical publishing
 - **R**: Statistical computing and data analysis (managed with `renv`)
-- **Python**: One optional script that regenerates `volumes/` (run with `uv`, inline script metadata, no `pyproject.toml`)
+- **Python**: One optional script that regenerates `volumes/` (run with `uv`, inline script metadata, lockfile `scripts/generate_volumes.py.lock`, no `pyproject.toml`)
 - **Node.js**: JavaScript tooling, linting, and formatting
 
 ### Package Managers
 
 - **npm**: Node.js packages (`package.json`)
-- **uv**: Runs `scripts/generate_volumes.py` with its inline dependencies (the repository has no `pyproject.toml` and no `uv.lock`)
+- **uv**: Runs `scripts/generate_volumes.py` with its inline dependencies (the repository has no `pyproject.toml`; the script has its own lockfile)
 - **renv**: R packages (`renv.lock`)
 
 ## Repository Structure
@@ -72,7 +72,7 @@ The repository follows [The Turing Way's Advanced Structure for Data Analysis](h
 # Install Node.js dependencies
 npm install
 
-# Python needs no setup. Only the script scripts/generate_volumes.py and its tests use it (uv run scripts/generate_volumes.py)
+# Python needs no setup. Only the script scripts/generate_volumes.py and its tests use it (uv run --locked scripts/generate_volumes.py)
 
 # Setup R environment
 Rscript -e 'install.packages("renv"); renv::restore()'
@@ -210,7 +210,7 @@ npm update
 npm run check
 ```
 
-**Python:** Edit the `dependencies` list in the header of `scripts/generate_volumes.py`. The repository has no `uv.lock`.
+**Python:** Edit the `dependencies` list in the header of `scripts/generate_volumes.py`. Then run `uv lock --script scripts/generate_volumes.py`.
 
 **R:**
 

@@ -116,7 +116,7 @@ Der begleitende Blog, der den Arbeitsprozess öffentlich machte, läuft auf der 
 Die Dokumentation des Projektverlaufs selbst wird dual gesichert:
 
 1.  **Administrative Akten:** Verträge, Finanzunterlagen, Gremienprotokolle und formale Korrespondenz gehen an das **Staatsarchiv Basel-Stadt**.
-2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub, Zenodo und Software Heritage archiviert wird (Tabelle in Abschnitt 3.1). Die Anleitung zum Neuaufbau der Seite steht im [README](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io#readme). Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
+2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub, Zenodo und Software Heritage archiviert wird (Tabelle in Abschnitt 3.1). Die gerenderte Seite liegt zusätzlich als separates Datenarchiv am GitHub-Release des finalen Tags. Der Git-Tag und sein Quell-Zip enthalten nur den Quellcode, und Zenodo archiviert nur diesen Quell-Zip, keine Release-Dateien. Die Anleitung zum Lesen, Ausliefern und Neuaufbauen der Seite steht in der Datei [ARCHIVE.md](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/blob/main/ARCHIVE.md) im Repository. Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
 
 ## 7. Zitieren
 

@@ -20,5 +20,5 @@ Follow the [code of conduct](CODE_OF_CONDUCT.md) in all communication that conce
 - Run `npm ci` once to install Prettier and husky.
 - Run `npm run format` before you commit. The pre-commit hook runs `npm run check`.
 - Do not run `npm run changelog`. It overwrites the hand-edited `CHANGELOG.md`.
-- Do not edit `volumes/` by hand. Run `uv run scripts/generate_volumes.py` instead.
+- Do not edit `volumes/` by hand. Run `uv run --locked scripts/generate_volumes.py` instead.
 - Do not reuse the Euclid Circular B fonts without your own license.

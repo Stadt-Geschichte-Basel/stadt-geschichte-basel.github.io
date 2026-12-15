@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/compare/...HEAD)
 
-### Archival preparation (2026-12-15)
+### Archival preparation
 
+- Added `ARCHIVE.md`: source archive, data archive, rebuild, serving a preserved copy and external dependencies.
+- Kept the CI output `_freeze/` as a second artifact. Set the artifact retention to 90 days.
+- Added `scripts/generate_volumes.py.lock`.
 - Updated the long-term preservation page with the completed archive state, identifiers and citation advice.
 - Added `ACCESSIBILITY.md` and updated the accessibility statement.
 - Rewrote `README.md`, `CITATION.cff`, `CONTRIBUTING.md` and `SECURITY.md` for the archived state.

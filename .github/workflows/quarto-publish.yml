@@ -114,6 +114,16 @@ jobs:
         with:
           name: built-site
           path: _site
+          retention-days: 90
+
+      # The frozen output of the page with R code. ARCHIVE.md explains its use.
+      - name: Upload Frozen R Output
+        uses: actions/upload-artifact@v4
+        with:
+          name: frozen-output
+          path: _freeze
+          retention-days: 90
+          if-no-files-found: error
 
       - name: Upload static files as artifact
         id: deployment

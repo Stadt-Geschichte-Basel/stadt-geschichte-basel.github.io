@@ -29,6 +29,17 @@ This repository contains the source of the site:
 
 This repository does not contain the rendered site, the research data, the software repositories or the books. The [long-term preservation page](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) names where each one is stored: DaSCH, Zenodo, Software Heritage, emono, Hypotheses and the Swiss web archive (e-Helvetica).
 
+## Archive and reuse
+
+The final release has two archives. [ARCHIVE.md](ARCHIVE.md) explains both.
+
+- **Source archive:** the Git tag and its source zip. Zenodo archives only this zip. It does not archive release assets.
+- **Data archive:** one separate file on the GitHub release of the same tag. It holds the rendered site (`_site/`), the frozen R output (`_freeze/`), a checksum file and a provenance file. It has no DOI of its own.
+
+To read the site, serve the preserved `_site/` folder at the root of a web server. To rebuild it, use the source archive and Quarto 1.11.9. The frozen output replaces R. ARCHIVE.md gives the commands, the tested versions and the resources that need other hosts at view time: fonts, embedded videos and DOI links.
+
+The sections on [citation](#citation) and [licenses](#licenses) state how to cite and reuse the content and the software.
+
 ## Repository structure
 
 The layout follows the [Advanced Structure for Data Analysis](https://book.the-turing-way.org/project-design/pd-overview/project-repo/project-repo-advanced/) of _The Turing Way_, with Quarto additions.
@@ -65,7 +76,7 @@ Rendering needs Quarto and R. Node.js and Python are optional.
 | Node.js | 22 (CI)                                                  | Prettier format check only                         |
 | Python  | 3.13 (`.python-version`); the script needs 3.12 or later | Regenerating `volumes/` only                       |
 
-CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site that is online.
+CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site that is online. [ARCHIVE.md](ARCHIVE.md) lists the services that a build needs.
 
 1. Clone the repository.
 
@@ -86,7 +97,7 @@ CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site
    quarto render
    ```
 
-   Expected result: the message `Output created: _site/index.html`, 194 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
+   Expected result: the message `Output created: _site/index.html`, 195 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
 
    Quarto creates `_freeze/` during the first render. If `_freeze/` holds the frozen result of `products/interna/farbkonzept/index.qmd` (the only page with R code), a full render needs no R packages. Git does not track `_freeze/`.
 
@@ -106,10 +117,10 @@ The command `npm ci` installs Prettier and husky. Rendering does not need them.
 The script `scripts/generate_volumes.py` overwrites `volumes/`. It needs network access.
 
 ```bash
-uv run scripts/generate_volumes.py
+uv run --locked scripts/generate_volumes.py
 ```
 
-The repository has no `pyproject.toml` and no `uv.lock`. Do not run `uv sync`. The script header lists the dependencies, with lower bounds only: httpx, beautifulsoup4, lxml and pyyaml. Without `uv`, install them with `pip` and run `python3 scripts/generate_volumes.py`.
+The repository has no `pyproject.toml`. Do not run `uv sync`. The script has its own lockfile, `scripts/generate_volumes.py.lock`. It pins httpx, beautifulsoup4, lxml and pyyaml with their dependencies. Run the script with `uv run --locked scripts/generate_volumes.py`. Without `uv`, install the packages from the script header with `pip`, and run `python3 scripts/generate_volumes.py`.
 
 A rebuild on 15 December 2026 changed 69 of 89 files, because GitHub, DataCite and emono changed after the last run. Review the diff before you keep it. One DataCite record (`sgb-04.02-998032`) has swapped name parts and creates a wrong duplicate author.
 
@@ -119,44 +130,11 @@ Run the three offline tests with this command. Expected result: `3 passed`.
 uv run --with pytest --with httpx --with beautifulsoup4 --with lxml --with pyyaml python -m pytest tests
 ```
 
-### Serve a preserved HTML copy
-
-Use any static web server. Serve the copy at the root of a host. The site works at a domain root. At a sub-path, pages, search and listings work, but 51 pages have links that start with `/` (for example `/assets/files/x.pdf`), and these links break.
-
-```bash
-python3 -m http.server 8000 --directory _site
-```
-
-Open <http://localhost:8000/>. Do not open the files from `file://`: Chrome blocks `quarto.js`, and the search is not verified there.
-
-## Required external services
-
-| When                    | Service                                                                               | Use                                        |
-| ----------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------ |
-| Build                   | Posit Package Manager (`packagemanager.posit.co/cran/latest`)                         | R packages for `renv::restore()`           |
-| Regeneration (optional) | DataCite API, GitHub raw files of `sgb-minimal-html`, emono.unibas.ch                 | `scripts/generate_volumes.py`              |
-| CI only                 | GitHub Actions, GitHub Pages, npm registry (jampack 0.35.0 through `npx`)             | Build, optimisation and deploy             |
-| View                    | Google Fonts (every page, through the Bootstrap CSS of the theme)                     | Font Source Sans Pro                       |
-| View                    | MathJax and polyfill from jsDelivr and Cloudflare (12 pages, no formulas)             | Scripts that Quarto adds                   |
-| View                    | YouTube (two talk pages), Spotify (podcast page)                                      | Embedded media                             |
-| View                    | DOI resolvers, Zenodo, DaSCH, emono, Hypotheses, the portal and the research platform | Links to resources outside this repository |
-
-Rendering needs no other remote data. The R page reads local CSV files, and the theme is vendored. The site has no analytics.
-
-Practical alternatives for the services at view time:
-
-- Google Fonts: the theme loads the font with an `@import`. Block the request, and the browser uses a fallback font. The theme is a vendored extension and was not changed.
-- MathJax and polyfill: the 12 pages contain no formulas. Set `html-math-method: plain` in `_quarto.yml` to remove both scripts. This change is not tested on all pages.
-- YouTube and Spotify: use a plain link to the original instead of the embed.
-- Regeneration of `volumes/`: the committed pages are the result of the last run. Rendering does not need the services.
-
 ## Citation
 
-Cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository".
-
-- The DOI of the corpus is on the Zenodo record of the final release. The GitHub release links it.
-- Cite each software product with its own Concept DOI. Product pages state the DOIs where they exist.
-- Each product page has its own citation block at the end.
+- **Content:** cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository". The DOI is on the Zenodo record of the final release. The GitHub release links it.
+- **Software:** cite each software product with its own Concept DOI. The product pages state them. The Quarto implementation of this site has no separate software citation. Cite the corpus.
+- **Single pages:** each product page has its own citation block at the end.
 
 ## Licenses
 
