@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Archival preparation
 
 - Added `ARCHIVE.md`: source archive, data archive, rebuild, serving a preserved copy and external dependencies.
-- Kept the CI output `_freeze/` as a second artifact. Set the artifact retention to 90 days.
+- Upload `_freeze/` as a CI artifact when a release is published. Keep the artifacts for 90 days. A release run does not deploy.
 - Added `scripts/generate_volumes.py.lock`.
 - Updated the long-term preservation page with the completed archive state, identifiers and citation advice.
 - Added `ACCESSIBILITY.md` and updated the accessibility statement.

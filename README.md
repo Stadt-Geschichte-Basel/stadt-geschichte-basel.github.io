@@ -97,7 +97,7 @@ CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site
    quarto render
    ```
 
-   Expected result: the message `Output created: _site/index.html`, 195 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
+   Expected result: the message `Output created: _site/index.html`, 196 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
 
    Quarto creates `_freeze/` during the first render. If `_freeze/` holds the frozen result of `products/interna/farbkonzept/index.qmd` (the only page with R code), a full render needs no R packages. Git does not track `_freeze/`.
 

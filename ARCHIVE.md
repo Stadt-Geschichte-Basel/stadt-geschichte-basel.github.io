@@ -74,8 +74,10 @@ They are also in the source archive.
 The data archive keeps them, so that `_site/` is a complete copy that you can serve at once.
 
 The CI workflow `.github/workflows/quarto-publish.yml` builds the data.
-It uploads two artifacts: `built-site` (the `_site/` folder) and `frozen-output` (the `_freeze/` folder).
-GitHub keeps them for 90 days.
+Every run uploads the artifact `built-site` (the `_site/` folder).
+A run that a published release starts also uploads `frozen-output` (the `_freeze/` folder).
+This run builds the tagged commit. It does not deploy.
+GitHub keeps both artifacts for 90 days.
 Download them within this period.
 
 ### Rights
@@ -90,14 +92,14 @@ Download them within this period.
 
 ## Create the data archive
 
-Create the data archive after the CI run on the commit of the final tag has passed.
+Create the data archive after the CI run that the release started has passed.
 The tag must point to a commit on `main`.
 You need the GitHub CLI (`gh`), logged in, and `shasum`.
 
 ```bash
 TAG=<final tag>
 SHA=$(git rev-parse "$TAG^{commit}")
-RUN=$(gh run list --workflow quarto-publish.yml --branch main --commit "$SHA" \
+RUN=$(gh run list --workflow quarto-publish.yml --event release --commit "$SHA" \
   --status success --json databaseId --jq '.[0].databaseId')
 OUT=sgb-documentation-archive
 
@@ -172,6 +174,7 @@ Use the frozen output from the data archive.
 With `_freeze/` in place, Quarto does not run R.
 
 ```bash
+tar -xzf sgb-documentation-archive.tar.gz
 unzip source-archive.zip && cd <folder>
 cp -R ../sgb-documentation-archive/_freeze .
 quarto render
@@ -260,26 +263,27 @@ This repository does not do them.
 1. Wait until the other repositories publish their final DOIs. The pages name Concept DOIs. Check that no page needs a new version DOI.
 2. Publish a release candidate of this repository, if it has no Concept DOI yet.
 3. Add the DOI, the version and the release date to `CITATION.cff`, to the README and to the table in section 3.1 of the long-term preservation page.
-4. Merge. Wait for the CI run on `main`. It deploys the site and keeps the artifacts.
-5. Sign the final tag on the merged commit. Create the GitHub release.
-6. Create and check the data archive. Attach it to the release.
+4. Merge. Wait for the CI run on `main`. It deploys the site.
+5. Sign the final tag on the merged commit. Publish the GitHub release.
+6. Wait for the CI run that the release started. It keeps `built-site` and `frozen-output`.
+7. Create and check the data archive. Attach it to the release.
 
 ## What was tested
 
 Date: 15 December 2026. Computer: macOS, Apple silicon.
 
-| Check                                                                                         | Result                                                                                         |
-| --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| `quarto render` without R and without network (R off the `PATH`, dead proxy), with `_freeze/` | Exit code 0. 195 HTML files, 365 MB, 61 seconds. The R page shows its plot.                    |
-| Data archive from the CI artifact `built-site` (run 49566656186) and a local `_freeze/`       | 320 MB `.tar.gz`. All checksums OK after unpacking.                                            |
-| `gh run list` and `gh run download` for `built-site`                                          | Found the run by commit. Downloaded 329 files.                                                 |
-| Serve the unpacked `_site/` with `python3 -m http.server`                                     | HTTP 200 for five sample pages and one PDF. `wget --spider --recursive` found no broken links. |
-| Scan of the rendered site for resources from other hosts                                      | Result in the table above.                                                                     |
-| axe-core 4.14.1 with Chrome 159 on four pages, at 1280 px and 320 CSS px                      | No horizontal scroll. Known findings only: see the accessibility statement.                    |
+| Check                                                                                                       | Result                                                                                                      |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `quarto render` without R and without network (R off the `PATH`, dead proxy), with `_freeze/`               | Exit code 0. 195 HTML files (before `ARCHIVE.md` was added), 365 MB, 61 seconds. The R page shows its plot. |
+| Data archive from the CI artifact `built-site` (run 49566656186, a pull request run) and a local `_freeze/` | 320 MB `.tar.gz`. All checksums OK after unpacking.                                                         |
+| `gh run list` and `gh run download` for `built-site`                                                        | Found the run by commit. Downloaded 329 files.                                                              |
+| Serve the unpacked `_site/` with `python3 -m http.server`                                                   | HTTP 200 for five sample pages and one PDF. `wget --spider --recursive` found no broken links.              |
+| Scan of the rendered site for resources from other hosts                                                    | Result in the table above.                                                                                  |
+| axe-core 4.14.1 with Chrome 159 on four pages, at 1280 px and 320 CSS px                                    | No horizontal scroll. Known findings only: see the accessibility statement.                                 |
 
 Not tested:
 
-- The upload and download of the new artifact `frozen-output`. The first CI run with this change shows it.
+- The release run of the workflow, with the upload of `frozen-output` and its download. Only a published release starts it.
 - A restore of `renv.lock` on a laptop with R 4.4.
 - Screen readers.
 - Serving the site at a sub-path. It is known to break some links.
