@@ -52,7 +52,7 @@ Da das Portal und die digitalen Storys auf Code basieren, wird dieser nicht nur 
 
 ### 3.1 Versionierung & Referenzierbarkeit
 
-Der Code wird über GitHub entwickelt. Bei jedem Release (z.B. Abschluss einer Projektphase) wird über die GitHub-Zenodo-Bridge ein unveränderlicher Snapshot erstellt und mit einer DOI (Digital Object Identifier) versehen. Die Concept-DOI steht für alle Versionen eines Produkts und führt immer zur neuesten. Die Versions-DOI steht für genau einen Release. Sie steht auf der Produktseite.
+Der Code wird über GitHub entwickelt. Bei jedem Release (z.B. Abschluss einer Projektphase) wird über die GitHub-Zenodo-Bridge ein unveränderlicher Snapshot erstellt und mit einer DOI (Digital Object Identifier) versehen. Die Concept-DOI steht für alle Versionen eines Produkts und führt immer zur neuesten. Die Versions-DOI steht für genau einen Release. Die Produktseiten nennen sie nur für einzelne Releases. Für alle anderen öffnet man die Concept-DOI, wählt auf der Zenodo-Seite in der Liste «Versions» den gewünschten Release und zitiert dessen DOI.
 
 -   **Code-Repository:** [GitHub-Organisation 'Stadt.Geschichte.Basel'](https://github.com/Stadt-Geschichte-Basel)
 -   **Archiv:** **Zenodo** (Community `stadt-geschichte-basel`)
@@ -120,7 +120,7 @@ Die Dokumentation des Projektverlaufs selbst wird dual gesichert:
 
 ## 7. Zitieren
 
--   **Software:** Die Concept-DOI nennt das Produkt allgemein. Die Versions-DOI nennt einen Release und eignet sich für die Reproduktion.
+-   **Software:** Die Concept-DOI nennt das Produkt allgemein. Die Versions-DOI nennt einen Release und eignet sich für die Reproduktion. Sie steht auf der Produktseite oder in der Liste «Versions» der Zenodo-Seite (siehe Abschnitt 3.1).
 -   **Forschungsdaten:** Der ARK der DaSCH-Ressource oder der Referenzlink der Objektseite auf der Forschungsdatenplattform.
 -   **Bände und Kapitel:** Die Verlags-DOI `10.21255/sgb-…`.
 -   **Einzelne Dateien oder Codestellen:** Ein Link mit Commit-SHA (`blob/<Commit>/<Pfad>`) statt eines Branch-Links.

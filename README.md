@@ -8,10 +8,10 @@ This repository holds the source of the documentation platform of Stadt.Geschich
 
 ## Purpose and status
 
-Stadt.Geschichte.Basel is a research project on the history of Basel. The project ran until 31 December 2026. This platform is the entry point to its digital legacy.
+Stadt.Geschichte.Basel is a research project on the history of Basel. The official end date of the project is 31 December 2026. This platform is the entry point to its digital legacy.
 
-- Since 31 December 2026, nobody maintains this repository. The team gives no support.
-- The repository is archived and read-only on GitHub.
+- After 31 December 2026, nobody maintains this repository. The team gives no support.
+- After the final release, the repository is archived and read-only on GitHub.
 - The final release has its DOI on the Zenodo record that the GitHub release links. This file states no version and no DOI.
 - The [long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) states where each part of the legacy is stored and how to cite it. It started as a plan in December 2025 and describes the completed state since December 2026.
 
@@ -69,12 +69,12 @@ The build creates `_site/` (rendered site), `_freeze/` and `.quarto/`. Git does 
 
 Rendering needs Quarto and R. Node.js and Python are optional.
 
-| Tool    | Version used                                             | Needed for                                         |
-| ------- | -------------------------------------------------------- | -------------------------------------------------- |
-| Quarto  | 1.11.9 (last successful CI deploy, 9 December 2026)      | Rendering the site                                 |
-| R       | 4.4.3 (`renv.lock`)                                      | One page: `products/interna/farbkonzept/index.qmd` |
-| Node.js | 22 (CI)                                                  | Prettier format check only                         |
-| Python  | 3.13 (`.python-version`); the script needs 3.12 or later | Regenerating `volumes/` only                       |
+| Tool    | Version used                                             | Needed for                          |
+| ------- | -------------------------------------------------------- | ----------------------------------- |
+| Quarto  | 1.11.9 (last successful CI deploy, 9 December 2026)      | Rendering the site                  |
+| R       | 4.4.3 (`renv.lock`)                                      | Two pages with R chunks (see below) |
+| Node.js | 22 (CI)                                                  | Prettier format check only          |
+| Python  | 3.13 (`.python-version`); the script needs 3.12 or later | Regenerating `volumes/` only        |
 
 CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site that is online. [ARCHIVE.md](ARCHIVE.md) lists the services that a build needs.
 
@@ -99,7 +99,7 @@ CI pins Quarto 1.11.9, R 4.4.3 and jampack 0.35.0. These versions built the site
 
    Expected result: the message `Output created: _site/index.html`, 196 HTML files and about 365 MB. Most of the size is the PDF files in `assets/files/`. A render takes about 70 seconds on a laptop with the R packages installed. A render in CI takes about 3 minutes.
 
-   Quarto creates `_freeze/` during the first render. If `_freeze/` holds the frozen result of `products/interna/farbkonzept/index.qmd` (the only page with R code), a full render needs no R packages. Git does not track `_freeze/`.
+   Quarto creates `_freeze/` during the first render. If `_freeze/` holds the frozen result of `products/interna/farbkonzept/index.qmd` and of `docs/sample-index.qmd` (the two pages with R chunks), a full render needs no R packages. Git does not track `_freeze/`.
 
 To preview the site with live reload, run `quarto preview`. The command `uv run quarto preview` also works, but `uv` is not needed.
 

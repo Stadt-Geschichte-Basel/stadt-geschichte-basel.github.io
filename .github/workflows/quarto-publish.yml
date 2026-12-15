@@ -119,7 +119,7 @@ jobs:
           path: _site
           retention-days: 90
 
-      # The frozen output of the page with R code. Only a release run keeps it.
+      # The frozen output of the pages with R chunks. Only a release run keeps it.
       # ARCHIVE.md explains its use.
       - name: Upload Frozen R Output
         if: github.event_name == 'release'

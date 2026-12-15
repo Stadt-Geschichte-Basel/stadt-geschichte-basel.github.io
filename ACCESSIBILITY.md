@@ -42,7 +42,7 @@ The wording of the three statements can differ. The research platform statement 
 
 ## Status after 31 December 2026
 
-- The project ran until 31 December 2026.
+- The official end date of the project is 31 December 2026.
 - After that date, nobody maintains or develops the websites.
 - The project gives no promise of training, regular checks or improvements.
 - Reports of accessibility problems will not lead to fixes.

@@ -2,7 +2,7 @@
 
 This guide explains the archives of the documentation platform.
 It shows how to read, serve and rebuild the site without the live services.
-The project ran until 31 December 2026. Nobody has maintained the site since then.
+The official end date of the project is 31 December 2026. Nobody maintains the site after that date.
 
 ## Contents
 
@@ -58,10 +58,10 @@ The data archive has this layout:
 
 ```text
 sgb-documentation-archive/
-  PROVENANCE.txt   tag, source commit, CI run, tool versions, creation time
+  PROVENANCE.txt   tag, source commit, both CI run numbers, tool versions, creation time
   SHA256SUMS       checksums of all other files
   _site/           the rendered site, as deployed (after jampack)
-  _freeze/         frozen output of products/interna/farbkonzept/index.qmd
+  _freeze/         frozen output of the two pages with R chunks
 ```
 
 The data archive has no external data and no extra figures.
@@ -75,10 +75,16 @@ The data archive keeps them, so that `_site/` is a complete copy that you can se
 
 The CI workflow `.github/workflows/quarto-publish.yml` builds the data.
 Every run uploads the artifact `built-site` (the `_site/` folder).
+The run on `main` after the merge also deploys this site.
+The data archive takes `_site/` from this run, so it is the copy that was deployed.
+Pages show the build date. A build on another day differs from the deployed site.
+Do not take `_site/` from the release run.
+
 A run that a published release starts also uploads `frozen-output` (the `_freeze/` folder).
 This run builds the tagged commit. It does not deploy.
+
 GitHub keeps both artifacts for 90 days.
-Download them within this period.
+Create the data archive within this period.
 
 ### Rights
 
@@ -92,24 +98,35 @@ Download them within this period.
 
 ## Create the data archive
 
-Create the data archive after the CI run that the release started has passed.
+Create the data archive after two CI runs have passed:
+the run on `main` that deployed the tagged commit, and the run that the release started.
 The tag must point to a commit on `main`.
 You need the GitHub CLI (`gh`), logged in, and `shasum`.
+
+Save the commands in a file, for example `make-archive.sh`, and run it with `bash -eu make-archive.sh`.
+The option `-e` stops the script at the first error.
+The script needs a new output folder. It stops when the folder exists.
 
 ```bash
 TAG=<final tag>
 SHA=$(git rev-parse "$TAG^{commit}")
-RUN=$(gh run list --workflow quarto-publish.yml --event release --commit "$SHA" \
-  --status success --json databaseId --jq '.[0].databaseId')
+SITE_RUN=$(gh run list --workflow quarto-publish.yml --event push --branch main \
+  --commit "$SHA" --status success --json databaseId --jq '.[0].databaseId // empty')
+FREEZE_RUN=$(gh run list --workflow quarto-publish.yml --event release \
+  --commit "$SHA" --status success --json databaseId --jq '.[0].databaseId // empty')
+test -n "$SITE_RUN" && test -n "$FREEZE_RUN"
 OUT=sgb-documentation-archive
 
-mkdir -p "$OUT"
-gh run download "$RUN" --name built-site --dir "$OUT/_site"
-gh run download "$RUN" --name frozen-output --dir "$OUT/_freeze"
+mkdir "$OUT"
+gh run download "$SITE_RUN" --name built-site --dir "$OUT/_site"
+gh run download "$FREEZE_RUN" --name frozen-output --dir "$OUT/_freeze"
+test -f "$OUT/_site/index.html"
+test -f "$OUT/_freeze/products/interna/farbkonzept/index/execute-results/html.json"
 {
   echo "tag: $TAG"
   echo "source commit: $SHA"
-  echo "CI run: $RUN"
+  echo "CI run of _site (deployed): $SITE_RUN"
+  echo "CI run of _freeze (release): $FREEZE_RUN"
   echo "created: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "Quarto 1.11.9, R 4.4.3, jampack 0.35.0 (see .github/workflows/quarto-publish.yml)"
 } > "$OUT/PROVENANCE.txt"
@@ -117,6 +134,10 @@ gh run download "$RUN" --name frozen-output --dir "$OUT/_freeze"
 tar -czf "$OUT.tar.gz" "$OUT"
 shasum -a 256 "$OUT.tar.gz" > "$OUT.tar.gz.sha256"
 ```
+
+The two `test -f` lines check the entry point of the site and the frozen R output.
+The checksum files cover only files that exist.
+Thus these checks must stop an incomplete archive.
 
 Check the archive in a new folder:
 
@@ -157,12 +178,14 @@ Open <http://localhost:8000/>.
 A rebuild needs Quarto only.
 It needs no network access.
 The theme is vendored.
-R is needed for one page: `products/interna/farbkonzept/index.qmd`.
+R is needed for two pages.
+`products/interna/farbkonzept/index.qmd` runs R code.
+`docs/sample-index.qmd` has an R chunk that does not run, but Quarto then uses knitr.
 
 | Tool       | Version tested          | Use                                   |
 | ---------- | ----------------------- | ------------------------------------- |
 | Quarto     | 1.11.9                  | Render the site                       |
-| R          | 4.4.3 (`renv.lock`)     | Run the one page with R code          |
+| R          | 4.4.3 (`renv.lock`)     | Render the two pages with R chunks    |
 | jampack    | 0.35.0 (`npx`, CI only) | Optimise the deployed site (optional) |
 | Node.js    | 22 (CI)                 | Prettier check only                   |
 | Python, uv | 3.13, uv 0.13.15        | Regenerate `volumes/` only (optional) |
@@ -198,7 +221,7 @@ quarto render
 Thus the HTML and the images differ from the deployed site.
 To get the same result, run `npx @divriots/jampack@0.35.0 ./_site`.
 It needs the npm registry.
-For the exact deployed copy, use `_site/` from the data archive.
+For the exact deployed copy, use `_site/` from the data archive. It comes from the deployment run.
 
 ### Regenerate the volume pages (optional)
 
@@ -263,9 +286,9 @@ This repository does not do them.
 1. Wait until the other repositories publish their final DOIs. The pages name Concept DOIs. Check that no page needs a new version DOI.
 2. Publish a release candidate of this repository, if it has no Concept DOI yet.
 3. Add the DOI, the version and the release date to `CITATION.cff`, to the README and to the table in section 3.1 of the long-term preservation page.
-4. Merge. Wait for the CI run on `main`. It deploys the site.
+4. Merge. Wait for the CI run on `main`. It deploys the site and keeps `built-site`. Do not push more commits to `main` before the tag.
 5. Sign the final tag on the merged commit. Publish the GitHub release.
-6. Wait for the CI run that the release started. It keeps `built-site` and `frozen-output`.
+6. Wait for the CI run that the release started. It keeps `frozen-output`.
 7. Create and check the data archive. Attach it to the release.
 
 ## What was tested
@@ -276,7 +299,8 @@ Date: 15 December 2026. Computer: macOS, Apple silicon.
 | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | `quarto render` without R and without network (R off the `PATH`, dead proxy), with `_freeze/`               | Exit code 0. 195 HTML files (before `ARCHIVE.md` was added), 365 MB, 61 seconds. The R page shows its plot. |
 | Data archive from the CI artifact `built-site` (run 49566656186, a pull request run) and a local `_freeze/` | 320 MB `.tar.gz`. All checksums OK after unpacking.                                                         |
-| `gh run list` and `gh run download` for `built-site`                                                        | Found the run by commit. Downloaded 329 files.                                                              |
+| `gh run list` (by branch and commit) and `gh run download` for `built-site`                                 | Found run 49566656186. Downloaded 329 files.                                                                |
+| The creation script with stand-ins for `gh` (download fails, empty `_freeze/`, existing folder)             | The script stops with exit code 1 each time and writes no archive.                                          |
 | Serve the unpacked `_site/` with `python3 -m http.server`                                                   | HTTP 200 for five sample pages and one PDF. `wget --spider --recursive` found no broken links.              |
 | Scan of the rendered site for resources from other hosts                                                    | Result in the table above.                                                                                  |
 | axe-core 4.14.1 with Chrome 159 on four pages, at 1280 px and 320 CSS px                                    | No horizontal scroll. Known findings only: see the accessibility statement.                                 |
@@ -284,6 +308,7 @@ Date: 15 December 2026. Computer: macOS, Apple silicon.
 Not tested:
 
 - The release run of the workflow, with the upload of `frozen-output` and its download. Only a published release starts it.
+- The queries `gh run list --event push` and `--event release`. They need the runs of a real release.
 - A restore of `renv.lock` on a laptop with R 4.4.
 - Screen readers.
 - Serving the site at a sub-path. It is known to break some links.
