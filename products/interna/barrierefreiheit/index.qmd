@@ -15,30 +15,26 @@ author:
   affiliation: Universität Basel
   orcid: 0009-0005-7187-9774
 date: 2024-03-05
-date-modified: 2026-12-15
+date-modified: 2026-12-16
 date-format: "MMMM YYYY"
 lang: de-CH
 citation: true
 appendix-cite-as: display
 ---
 
-Stadt.Geschichte.Basel hat sich während des Projekts bemüht, die Online-Angebote gemäss den damaligen Webstandards und den Anforderungen der Barrierefreiheit zu [gestalten](../inklusive-gestaltung/index.qmd). Diese Barrierefreiheitserklärung beschreibt die umgesetzten Massnahmen und den Stand zum Projektende. Für jedes der drei Online-Angebote besteht eine eigene Erklärung auf dem [Portal](https://stadtgeschichtebasel.ch/barrierefreiheitserklaerung), auf der [Forschungsdatenplattform](https://forschung.stadtgeschichtebasel.ch/barrierefreiheitserklaerung.html) und auf dieser Dokumentationsplattform. Der Wortlaut kann sich unterscheiden. Für die Dokumentationsplattform gilt diese Fassung.
-
 ## Einleitung
 
-Das Team der Stadt.Geschichte.Basel ist der Überzeugung, dass der Zugang zu Informationen und Kommunikation ein grundlegendes Menschenrecht ist. Stadt.Geschichte.Basel hat sich daher während des Projekts um ein barrierefreies Webangebot bemüht: Alle Inhalte und Dienstleistungen des Webangebots von Stadt.Geschichte.Basel sollten möglichst einfach und uneingeschränkt für Besucher\*innen mit unterschiedlichen Fähigkeiten oder Einschränkungen zugänglich sein.
+Stadt.Geschichte.Basel hat sich während des Projekts um ein barrierefreies Webangebot bemüht. Alle Inhalte und Dienstleistungen sollten möglichst einfach und uneingeschränkt für Besucher\*innen mit unterschiedlichen Fähigkeiten oder Einschränkungen zugänglich sein. Diese Erklärung gilt für die Dokumentationsplattform und dokumentiert die umgesetzten Massnahmen.
 
-Die Erklärung ist ausserdem eine Dokumentation der Schritte, die bereits im Bereich Barrierefreiheit umgesetzt wurden. Seit Beginn des Projektes wurde darauf geachtet, Webseite und Inhalte mit der Barrierefreiheitserklärung abzugleichen.
-
-Das Projekt Stadt.Geschichte.Basel endet am 31. Dezember 2026. Diese Erklärung beschreibt den Abschlussstand vom 15. Dezember 2026. Nach Projektende werden die Websites nicht mehr gewartet oder weiterentwickelt. Es gibt danach keine Zusage zu Schulungen, regelmässigen Prüfungen oder laufenden Verbesserungen. Die Ergebnisse früherer Prüfungen stehen im Abschnitt [Aktueller Status](#aktueller-status).
+Das Projekt endet am 31. Dezember 2026. Diese Erklärung beschreibt den Abschlussstand vom 16. Dezember 2026. Danach wird die Website nicht mehr gewartet oder weiterentwickelt. Es gibt keine Zusage zu Schulungen, regelmässigen Prüfungen oder Verbesserungen. Die Website liegt danach als Archiv vor (Quellcode und Website-Archiv auf GitHub und Zenodo). Die Erklärung sichert keine Konformität zu.
 
 ## Geltungsbereich
 
-Diese Barrierefreiheitserklärung gilt für alle von Stadt.Geschichte.Basel konzipierten Websites, das heisst für das Portal [stadtgeschichtebasel.ch](https://stadtgeschichtebasel.ch) (im Folgenden: «Portal»), für die Forschungsdatenplattform [forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch) (im Folgenden «Forschungsdatenplattform») sowie für die Dokumentationsplattform [dokumentation.stadtgeschichtebasel.ch](https://dokumentation.stadtgeschichtebasel.ch) (im Folgenden «Dokumentationsplattform»). Die Dokumentationsplattform umfasst auch die HTML-Kapitel der [Bände](../../../volumes/index.qmd). Für die Angebote von DaSCH, aus denen die Forschungsdatenplattform Dateien lädt, gilt diese Erklärung nicht.
+Diese Erklärung gilt für dokumentation.stadtgeschichtebasel.ch (Dokumentationsplattform: Produktseiten, Interna, Team- und Projektseiten sowie die HTML-Kapitel der [Bände](../../../volumes/index.qmd)). Ausgenommen sind PDF-Dateien, Folien, Poster, Materialien von Dritten, eingebettete Inhalte von Drittanbietern (YouTube, Spotify) und die Seiten, auf die die Dokumentationsplattform verweist (zum Beispiel DaSCH, Zenodo, GitHub). Die beiden anderen Websites haben eigene Erklärungen: [Portal](https://stadtgeschichtebasel.ch/barrierefreiheitserklaerung) und [Forschungsdatenplattform](https://forschung.stadtgeschichtebasel.ch/barrierefreiheitserklaerung.html).
 
 ## Standards und Richtlinien
 
-Stadt.Geschichte.Basel hat sich bei der Entwicklung an den international anerkannten Richtlinien für barrierefreie Webinhalte ([Web Content Accessibility Guidelines, WCAG 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)) orientiert[^1]. Als Zielvorgabe für den Abschlussstand gilt WCAG 2.2, Stufe AA. Diese Erklärung sichert keine Konformität zu. Die von der Web Accessibility Initiative des World Wide Web Consortiums (W3C) erarbeiteten WCAG-Richtlinien umfassen als Grundlagen für uneingeschränkten Zugang und Nutzung einer Website die vier Grundprinzipien Wahrnehmbar, Bedienbar, Verständlich und Robust.
+Stadt.Geschichte.Basel hat sich bei der Entwicklung an den [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) orientiert[^1]. Als Zielvorgabe für den Abschlussstand gilt WCAG 2.2, Stufe AA. Diese Erklärung sichert keine Konformität zu. Die von der Web Accessibility Initiative des World Wide Web Consortiums (W3C) erarbeiteten WCAG-Richtlinien umfassen als Grundlagen für uneingeschränkten Zugang und Nutzung einer Website die vier Grundprinzipien Wahrnehmbar, Bedienbar, Verständlich und Robust.
 
 [^1]: Die früheren WCAG-2.1-Evaluationen von [Portal](../../coding/portal/index.qmd#barrierefreiheit) und [Forschungsdatenplattform](../../coding/plattform/index.qmd#barrierefreiheit) sind auch auf dieser Webseite verfügbar. Sie beziehen sich auf WCAG 2.1 und sind historische Angaben. Sie belegen nicht die Einhaltung von WCAG 2.2.
 
@@ -55,45 +51,53 @@ Informationen und die Bedienung der Benutzeroberfläche müssen verständlich se
 Der Inhalt muss so robust sein, dass er von einer Vielzahl von user agents, einschliesslich assistierender Technologien, zuverlässig interpretiert werden kann. Dies bedeutet, dass Benutzer\*innen in der Lage sein müssen, auf den Inhalt zuzugreifen, auch wenn sich die Technologien weiterentwickeln.
 
 ## Aktueller Status
+
 ### Schulung der Mitarbeitenden
-Die Mitarbeiter\*innen von Stadt.Geschichte.Basel haben sich während des Projekts im Bereich Barrierefreiheit weitergebildet. So wurde beispielsweise ein Kurs von der ETH Zürich besucht, welcher den Umgang mit Alternativtexten vermittelte. Die Frage «Wie schreibt man gute Alternativtexte?» stand dabei im Zentrum. Anhand von Beispielen unterschiedlicher Bildtypen wurden die Unterschiede zwischen den Alternativtexten analysiert und besprochen. Die Erkenntnisse der Schulung flossen aktiv in die Bildbearbeitungen der Website hinein. 
+Die Mitarbeiter\*innen von Stadt.Geschichte.Basel haben sich während des Projekts im Bereich Barrierefreiheit weitergebildet. So wurde beispielsweise ein Kurs von der ETH Zürich besucht, welcher den Umgang mit Alternativtexten vermittelte. Die Frage «Wie schreibt man gute Alternativtexte?» stand dabei im Zentrum. Anhand von Beispielen unterschiedlicher Bildtypen wurden die Unterschiede zwischen den Alternativtexten analysiert und besprochen. Die Erkenntnisse der Schulung flossen aktiv in die Bildbearbeitungen der Website hinein.
 
 ### Verwendete Technologien
 
-Die Forschungsdatenplattform basiert auf CollectionBuilder. Das CollectionBuilder-Team dokumentiert seinen Ansatz für einen [barrierefreien Zugang zu seiner Software](https://collectionbuilder.github.io/cb-docs/docs/accessibility/). CollectionBuilder verwendet statische Webseiten und semantisches HTML. Die Plattform nutzt über CollectionBuilder Komponenten von Drittanbietern: [Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/accessibility/) und [Bootstrap Icons](https://icons.getbootstrap.com/#accessibility) für die Benutzeroberfläche, [Leaflet](https://leafletjs.com/examples/accessibility/) für interaktive Karten und [DataTables](https://datatables.net/forums/discussion/comment/239997/#Comment_239997) für Tabellen. Einschränkungen dieser Komponenten können sich auf die Zugänglichkeit der Plattform auswirken.
-
 Die Dokumentationsplattform wird mit Quarto als statische Website erzeugt. Sie nutzt Bootstrap 5, die Quarto-Suche und ein eigenes Quarto-Theme. Einschränkungen dieser Komponenten können sich auf die Zugänglichkeit der Plattform auswirken.
 
-### Prüfung vom 15. Dezember 2026
+### Prüfung vom 16. Dezember 2026
 
-Am 15. Dezember 2026 hat das Team die Dokumentationsplattform stichprobenartig geprüft. Grundlage war ein lokaler Build des Repositorys (Arbeitsstand vom 15. Dezember 2026), nicht die veröffentlichte Website. Geprüft wurden zehn Seiten: `/`, `/products/products.html`, `/products/coding/plattform/`, `/products/interna/langzeitarchivierung/`, `/products/interna/barrierefreiheit/`, `/products/interna/datenschutz/`, `/volumes/`, `/volumes/band-03/`, ein Kapitel von Band 3 (`/volumes/band-03/sgb-03.10-414719/`) und `/team.html`.
+Am 16. Dezember 2026 hat das Team die Dokumentationsplattform geprüft. Die Prüfung ist eine Stichprobe und kein Nachweis der Konformität.
 
-Die Prüfung nutzte axe-core 4.14.1 mit den Regeln für WCAG 2.0, 2.1 und 2.2 (Stufen A und AA). Als Browser diente Google Chrome 159, gesteuert mit Playwright 1.66.0. Die Seiten wurden mit Quarto 1.11.9 erzeugt. Jede Seite wurde bei 1280 px und bei 320 CSS-Pixeln Fensterbreite getestet (Reflow). Zusätzlich wurden das Suchfenster sowie bei 320 px das Navigationsmenü und die Seitenleiste geöffnet und erneut geprüft. Das horizontale Scrollen bei 320 px wurde gemessen. Die Tastaturbedienung wurde stichprobenartig geprüft: Die ersten 14 Fokusstellen jeder Seite hatten eine sichtbare Fokusmarkierung. Die erste Fokusstelle ist der Sprunglink «Zum Hauptinhalt springen». Die Reihenfolge wurde nur an der Startseite gegen das Layout geprüft.
+**Grundlage.** Geprüft wurde ein lokaler Build des Arbeitsstands von PR 122 (Branch `work/archive-documentation`) vom 16. Dezember 2026, nicht die veröffentlichte Website. Der Build wurde wie bei der Veröffentlichung mit jampack 0.35.0 optimiert. Vor den Anpassungen dieses Standes prüfte dasselbe Werkzeug die veröffentlichte Website. Es meldete einen Logo-Link ohne Namen, zu kleine Schaltflächen in der Seitenleiste, einen zu schwachen Kontrast und horizontales Scrollen bei 320 CSS-Pixeln auf der Startseite und der Seite zur Langzeitarchivierung. Diese Befunde sind im geprüften Stand behoben.
 
-Bei 320 CSS-Pixeln entstand auf keiner der geprüften Seiten horizontales Scrollen. Die offenen Befunde stehen im Abschnitt «Offene Befunde der automatischen Prüfung». Nicht geprüft wurden Screenreader, Touch-Bedienung, andere Browser, PDF-Dateien, eingebettete Inhalte von Drittanbietern, das Portal, die Forschungsdatenplattform und alle übrigen Seiten. Automatische Werkzeuge finden nur einen Teil der Probleme. Diese Prüfung ist kein Nachweis der Konformität mit WCAG 2.1 oder 2.2. Die früheren WCAG-2.1-Evaluationen bleiben historische Angaben und werden durch diese Prüfung nicht ersetzt.
+**Werkzeuge.** axe-core 4.14.1 (Regeln für WCAG 2.0, 2.1 und 2.2, Stufen A und AA), Google Chrome 156.0.8078.4, Playwright 1.64.1, Quarto 1.11.9 und jampack 0.35.0.
 
-### Nicht barrierefreie Funktionen
-Die nachstehend aufgeführten Inhalte sind aus den angegebenen Gründen nicht vollständig barrierefrei:
+**Seiten und Zustände.** Automatisch geprüft wurden alle 196 HTML-Seiten des Builds. Zusätzlich wurden zwölf Seiten vertieft geprüft: `/`, `/products/products.html`, `/products/coding/plattform/`, `/products/interna/langzeitarchivierung/`, `/products/interna/barrierefreiheit/`, `/products/interna/datenschutz/`, `/products/interna/open-access-ausgabe/`, `/volumes/`, `/volumes/band-03/`, ein Kapitel von Band 3 (`/volumes/band-03/sgb-03.10-414719/`), `/team.html` und `/ARCHIVE.html`. Dabei wurden auch das Suchfenster mit einem Suchbegriff sowie bei 320 CSS-Pixeln das Navigationsmenü und die Seitenleiste geöffnet und erneut geprüft.
 
-#### Unvereinbarkeit mit den Barrierefreiheitsbestimmungen
-Auf der Portal-Seite [Partner](https://stadtgeschichtebasel.ch/partner) ist eine Karte eingebunden, die nicht barrierefrei ist: diese verwendet Komponenten von Drittanbietern. Abgesehen von der räumlichen Darstellung bietet sie redundante Informationen zu den Adress-Angaben, die als Alternativtext vorhanden sind.
+**Breiten.** 1280 px und 320 CSS-Pixel (Reflow).
 
-Auf der Forschungsdatenplattform ist die Darstellung tabellarischer Daten mit DataTables nicht vollständig barrierefrei.
+**Manuelle Prüfungen.** Auf den zwölf Seiten hatten die ersten 14 Fokusstellen eine sichtbare Fokusmarkierung. Die erste Fokusstelle ist der Sprunglink «Zum Hauptinhalt springen». Der Seitenleistenschalter und die Suche (Öffnen, Eingabe, Pfeiltasten, Esc) liessen sich mit der Tastatur bedienen. Ein einklappbarer Hinweis lässt sich nicht mit der Tastatur öffnen (siehe unten). Landmarken und Überschriften dieser Erklärung wurden im Zugänglichkeitsbaum des Browsers gelesen. Bei 320 CSS-Pixeln entstand auf keiner der 196 Seiten horizontales Scrollen. Bei einer Fensterbreite von 640 CSS-Pixeln (entspricht 200 % Zoom bei 1280 px) entstand es auf dieser Erklärung ebenfalls nicht. Der Logo-Link hat den Namen «Stadt.Geschichte.Basel». Auf diesen Seiten stehen leere Alternativtexte nur bei ORCID-Symbolen in Links mit eigenem Namen.
 
-Die Forschungsdatenplattform liest ihre Daten seit Dezember 2026 aus der Plattform DaSCH. Objekte ohne frei nutzbares Bild zeigen ein Platzhalterbild. Der Platzhalter ersetzt keine Bildbeschreibung. Die Metadaten bleiben als Text zugänglich. Originaldateien (Bilder, PDF, CSV, GeoJSON) lädt Ihr Browser direkt von DaSCH. Für die Angebote von DaSCH gilt diese Erklärung nicht.
+**Nicht geprüft.** Screenreader (zum Beispiel VoiceOver, NVDA), Touch-Bedienung, andere Browser als Chrome, PDF-Dateien, eingebettete Inhalte von Drittanbietern, die veröffentlichte Website nach der Veröffentlichung dieses Standes sowie die inhaltliche Qualität der Alternativtexte und die Verständlichkeit der Texte.
 
-Die Dokumentationsplattform enthält Ressourcen (PDF-Dateien, Folien und Poster, Materialien von Dritten), die nicht auf Barrierefreiheit hin optimiert worden sind. Als Alternative zu den PDF-Dateien der Bände stehen die HTML-Kapitel unter [Bände](../../../volumes/index.qmd) zur Verfügung. Diese HTML-Kapitel wurden nur stichprobenartig geprüft. Eingebettete Inhalte von Drittanbietern (YouTube-Videos, Spotify-Podcast) wurden nicht auf Barrierefreiheit geprüft.
+Automatische Werkzeuge finden nur einen Teil der Probleme. Diese Prüfung ist kein Nachweis der Konformität.
 
-#### Offene Befunde der automatischen Prüfung
+## Nicht barrierefreie Funktionen
 
-Die Prüfung vom 15. Dezember 2026 meldete folgende Befunde. Sie wurden bis zum Projektende nicht behoben.
+### Bekannte Barrieren und Alternativen
 
-- Suchfenster: Die Trefferliste enthält verschachtelte interaktive Elemente (Regel «nested-interactive»). Die Suche stammt von Quarto.
-- Seitenleiste bei schmaler Fensterbreite und ausklappbare Hinweisboxen: Quarto setzt `aria-expanded` an Elementen, bei denen das Attribut nicht erlaubt ist (Regel «aria-allowed-attr»).
-- Hinweis «Zitieren als» am Seitenende: Die Listeneinträge haben kein passendes Listenelement (Regel «aria-required-parent»). Der Hinweis stammt von Quarto.
+Die automatische Prüfung meldete die folgenden Befunde. Sie wurden bis zum Projektende nicht behoben. Die Ursache ist jeweils eine Komponente von Quarto.
 
-### Erstellung der Erklärung zur Barrierefreiheit
-Die Erklärung wurde am 5. März 2024 auf Grundlage der Barrierefreiheitserklärungen der [Stiftung Zugang für Alle](https://access-for-all.ch/barrierefreiheitserklaerung/) und der [ETH Zürich](https://ethz.ch/de/footer/barrierefreiheitserkl%C3%A4rung.html) verfasst und am 15. Dezember 2026 aktualisiert. Als Referenz für den gemeinsamen Wortlaut diente die Erklärung der Forschungsdatenplattform vom 14. Dezember 2026.
+| Barriere | Auswirkung | Alternative |
+| --- | --- | --- |
+| Suchfenster: Die Trefferliste enthält verschachtelte interaktive Elemente (Regel «nested-interactive»). | Screenreader geben die Treffer möglicherweise unvollständig aus. Mit Screenreadern nicht geprüft. Die Bedienung mit der Tastatur funktioniert. | Navigation über die Seitenleiste, die Produktübersicht und die Übersicht der Bände. |
+| Einklappbare Hinweisboxen (55 Boxen auf 43 Seiten, zum Beispiel auf der Produktseite der Forschungsdatenplattform): Sie lassen sich nicht mit der Tastatur öffnen. Quarto setzt `aria-expanded` an einem nicht erlaubten Element (Regel «aria-allowed-attr»). Die Bezeichnung «Toggle callout» ist englisch. | Der eingeklappte Inhalt ist für Nutzer\*innen der Tastatur und von Screenreadern nicht erreichbar. | Der Text steht in der Quelldatei der Seite im GitHub-Repository. Sie können sich auch per E-Mail an uns wenden. |
+| Seitenleistenschalter bei schmaler Fensterbreite: Quarto setzt `aria-expanded` an Elementen, bei denen das Attribut nicht erlaubt ist (Regel «aria-allowed-attr»). | Der Zustand der Seitenleiste wird möglicherweise nicht richtig angesagt. Die Bedienung mit der Tastatur funktioniert. | Navigationsmenü oben auf der Seite und Produktübersicht. |
+| Hinweis «Zitat» am Seitenende: Der Eintrag hat die Rolle `listitem` ohne umgebende Liste (Regel «aria-required-parent», 182 von 196 Seiten). | Screenreader erkennen den Eintrag möglicherweise nicht als Listeneintrag. Der Text bleibt lesbar. | Keine nötig. |
+
+### Einschränkungen externer Dienste und Komponenten Dritter
+
+Die Dokumentationsplattform enthält Ressourcen (PDF-Dateien, Folien und Poster, Materialien von Dritten), die nicht auf Barrierefreiheit hin optimiert worden sind. Als Alternative zu den PDF-Dateien der Bände stehen die HTML-Kapitel unter [Bände](../../../volumes/index.qmd) zur Verfügung. Die HTML-Kapitel wurden automatisch geprüft, aber nicht mit Screenreadern. Eingebettete Inhalte von Drittanbietern (YouTube-Videos, Spotify-Podcast) wurden nicht auf Barrierefreiheit geprüft. Für die Angebote von DaSCH, Zenodo und GitHub, auf die die Dokumentationsplattform verweist, gilt diese Erklärung nicht.
+
+## Erstellung der Erklärung zur Barrierefreiheit
+
+Die Erklärung wurde am 5. März 2024 auf Grundlage der Barrierefreiheitserklärungen der [Stiftung «Zugang für Alle»](https://access-for-all.ch/barrierefreiheitserklaerung/) und der [ETH Zürich](https://ethz.ch/de/footer/barrierefreiheitserkl%C3%A4rung.html) verfasst und am 16. Dezember 2026 aktualisiert.
 
 ## Feedback und Kontaktinformationen
-Für Feedback und etwaige Mängel in Bezug auf die Einhaltung der Anforderungen an Barrierefreiheit können Sie sich per Mail an uns wenden: [info\@stadtgeschichtebasel.ch](mailto:info@stadtgeschichtebasel.ch). Die Adresse bleibt voraussichtlich bis Ende 2031 erreichbar. Eine Antwort oder eine Behebung von Mängeln nach Projektende ist nicht zugesichert.
+
+Für Feedback und Mängel in Bezug auf die Anforderungen an die Barrierefreiheit können Sie sich per E-Mail an uns wenden: [info\@stadtgeschichtebasel.ch](mailto:info@stadtgeschichtebasel.ch). Die Adresse bleibt voraussichtlich bis Ende 2031 erreichbar. Eine Antwort oder eine Behebung von Mängeln nach Projektende ist nicht zugesichert.
