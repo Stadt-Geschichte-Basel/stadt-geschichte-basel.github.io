@@ -6,7 +6,7 @@ author:
       affiliation: Universität Basel
       orcid: 0000-0002-1367-1618
 date: 2025-12-08
-date-modified: 2026-12-15
+date-modified: 2026-12-16
 lang: de-CH
 citation: true
 appendix-cite-as: display
@@ -116,7 +116,7 @@ Der begleitende Blog, der den Arbeitsprozess öffentlich machte, läuft auf der 
 Die Dokumentation des Projektverlaufs selbst wird dual gesichert:
 
 1.  **Administrative Akten:** Verträge, Finanzunterlagen, Gremienprotokolle und formale Korrespondenz gehen an das **Staatsarchiv Basel-Stadt**.
-2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub, Zenodo und Software Heritage archiviert wird (Tabelle in Abschnitt 3.1). Die gerenderte Seite liegt zusätzlich als separates Datenarchiv am GitHub-Release des finalen Tags. Der Git-Tag und sein Quell-Zip enthalten nur den Quellcode, und Zenodo archiviert nur diesen Quell-Zip, keine Release-Dateien. Die Anleitung zum Lesen, Ausliefern und Neuaufbauen der Seite steht in der Datei [ARCHIVE.md](../../../ARCHIVE.md) im Repository. Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
+2.  **Technische & Inhaltliche Dokumentation:** Diese Plattform, `dokumentation.stadtgeschichtebasel.ch`, wird technisch wie Software behandelt. Sie liegt als statische Seite vor, deren Quelltext und Inhalt (Markdown) via GitHub, Zenodo und Software Heritage archiviert wird (Tabelle in Abschnitt 3.1). Die gerenderte Seite liegt zusätzlich als Website-Archiv (`sgb-documentation-archive.tar.gz` mit Prüfsummendatei) am GitHub-Release des finalen Tags. Ein GitHub-Workflow erstellt es bei der Veröffentlichung des Releases. Der Git-Tag und sein Quell-Zip enthalten nur den Quellcode, und Zenodo archiviert nur diesen Quell-Zip, keine Release-Dateien. Bei Projektabschluss legt das Projektteam das Website-Archiv von Hand in einem gemeinsamen Zenodo-Eintrag ab, zusammen mit den Website-Archiven des Portals und der Forschungsplattform. Der gemeinsame Eintrag hat eine DOI. Das Website-Archiv hat keine eigene DOI. Die Anleitung zum Lesen, Ausliefern und Neuaufbauen der Seite steht in der Datei [ARCHIVE.md](../../../ARCHIVE.md) im Repository. Dies stellt sicher, dass auch die Anleitungen, Konzepte und Entscheidungswege dauerhaft lesbar bleiben.
 
 ## 7. Zitieren
 

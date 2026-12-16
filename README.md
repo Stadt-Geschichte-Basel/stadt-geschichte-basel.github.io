@@ -34,7 +34,9 @@ This repository does not contain the rendered site, the research data, the softw
 The final release has two archives. [ARCHIVE.md](ARCHIVE.md) explains both.
 
 - **Source archive:** the Git tag and its source zip. Zenodo archives only this zip. It does not archive release assets.
-- **Data archive:** one separate file on the GitHub release of the same tag. It holds the rendered site (`_site/`), the frozen R output (`_freeze/`), a checksum file and a provenance file. It has no DOI of its own.
+- **Website archive:** `sgb-documentation-archive.tar.gz` with its `.sha256` file. A GitHub Actions workflow builds it when a final release is published, and attaches it to the same GitHub release. It holds the rendered site (`_site/`), the frozen R output (`_freeze/`), a checksum file and a provenance file.
+
+At project closure, the project team deposits the website archive by hand in one collective Zenodo record. The record also holds the website archives of the portal and the research platform. The record has one DOI. The website archive has no DOI of its own.
 
 To read the site, serve the preserved `_site/` folder at the root of a web server. To rebuild it, use the source archive and Quarto 1.11.9. The frozen output replaces R. ARCHIVE.md gives the commands, the tested versions and the resources that need other hosts at view time: fonts, embedded videos and DOI links.
 
