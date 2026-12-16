@@ -110,6 +110,20 @@ h1 {
 		padding-right: 1.5rem;
 	}
 }
+/* On narrow screens, tables use the page width and wrap long words in cells. */
+@media (max-width: 575.98px) {
+	#quarto-document-content table {
+		table-layout: fixed;
+		width: 100%;
+	}
+	#quarto-document-content :is(td, th) {
+		overflow-wrap: anywhere;
+	}
+	/* The author and affiliation columns of the title block may shrink. */
+	#title-block-header.quarto-title-block.default .quarto-title-meta-author {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+}
 /* Keep the logo from shrinking to a sliver in the narrow navbar. */
 .navbar-brand-logo {
 	flex-shrink: 0;
@@ -123,7 +137,8 @@ h1 {
 .sidebar-item-text.sidebar-link {
 	min-height: 24px;
 }
-.quarto-other-links li > a {
+.quarto-other-links li > a,
+.quarto-code-links li > a {
 	display: block;
 	padding-block: 0.15rem;
 }
@@ -140,6 +155,11 @@ h1 {
 }
 .quarto-title .quarto-categories .quarto-category {
 	opacity: 0.75;
+}
+/* The theme fades h3 and h4. This lowers the contrast of a link in such a heading below 4.5:1. */
+h3,
+h4 {
+	opacity: 1;
 }
 mark.search-match {
 	color: #3a1e3e;

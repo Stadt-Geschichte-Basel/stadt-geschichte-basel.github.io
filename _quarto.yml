@@ -12,6 +12,7 @@ website:
   page-navigation: true
   bread-crumbs: true
   back-to-top-navigation: true
+  page-footer: '[Barrierefreiheitserklärung](https://dokumentation.stadtgeschichtebasel.ch/products/interna/barrierefreiheit/)'
   search:
     show-item-context: true
     type: overlay
@@ -84,5 +85,7 @@ format:
     css: styles.css
 
 freeze: true
+
+lang: de
 
 editor: visual
