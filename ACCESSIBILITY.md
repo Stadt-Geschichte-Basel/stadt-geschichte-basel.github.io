@@ -1,10 +1,10 @@
 # Accessibility
 
-This file summarises the accessibility status of the three Stadt.Geschichte.Basel websites. It points to the full statements. It does not replace them.
+This file summarises the accessibility status of the documentation platform. It links to the three statements of the project. It does not replace them.
 
-## Scope
+## Statements
 
-The project runs three websites. Each website has its own statement in German.
+The project runs three websites. Each website has its own statement in German. Each statement covers only its own website.
 
 | Website                | Statement                                                                                            |
 | ---------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -12,33 +12,36 @@ The project runs three websites. Each website has its own statement in German.
 | Research platform      | <https://forschung.stadtgeschichtebasel.ch/barrierefreiheitserklaerung.html>                         |
 | Documentation platform | <https://dokumentation.stadtgeschichtebasel.ch/products/interna/barrierefreiheit/> (this repository) |
 
-The wording of the three statements can differ. The research platform statement of 14 December 2026 is the reference for the shared facts.
+The statement of the documentation platform is `products/interna/barrierefreiheit/index.qmd`. It is the reference for this website. It also lists the open barriers.
 
 ## Target
 
 - The target is WCAG 2.2, level AA.
-- The sites were built with WCAG 2.1 in mind.
+- The website was built with WCAG 2.1 in mind.
 - The project makes no claim of conformance.
 
-## What was tested and when
+## Test of this platform
 
-- During the project, the team evaluated the portal and the research platform against a WCAG 2.1 checklist. See [portal](https://dokumentation.stadtgeschichtebasel.ch/products/coding/portal/#barrierefreiheit) and [research platform](https://dokumentation.stadtgeschichtebasel.ch/products/coding/plattform/#barrierefreiheit).
-- These evaluations are historical. They do not prove WCAG 2.2 conformance.
-- On 15 December 2026, the team checked this documentation platform on a local build of this repository.
-- The check used axe-core 4.14.1 with Google Chrome 159, at 1280 px and 320 CSS px width.
-- The check also covered keyboard focus order, the search overlay, the sidebar toggle and horizontal scrolling at 320 CSS px.
-- Automated tests find only part of all problems. The check is not proof of conformance.
-- The portal and the research platform were not tested again in this check.
+- Date: 16 December 2026.
+- Test object: a local build of the working state of pull request 122. The build used jampack 0.35.0, as the deployment does. This was not the published website.
+- Tools: axe-core 4.14.1, Google Chrome 156.0.8078.4, Playwright 1.64.1 and Quarto 1.11.9.
+- Automatic test: all 196 HTML pages, at 1280 px and 320 CSS px width.
+- In-depth test: 12 pages. The test opened the search overlay. At 320 CSS px, it also opened the navigation menu and the sidebar.
+- Manual test: the first 14 focus stops of each page, the skip link, the search and the sidebar toggle by keyboard, landmarks and headings of the statement, horizontal scrolling at 320 CSS px, and 200 % zoom on the statement.
+- Not tested: screen readers, touch operation, browsers other than Chrome, PDF files, third-party embeds, and the quality of text and image descriptions.
+- Before the changes, the same method found these problems on the published website: a logo link without a name, small targets in the sidebar, low contrast, and horizontal scrolling at 320 CSS px. The tested build has none of them.
+- Automatic tools find only part of all problems. The test is not proof of conformance.
+- Earlier WCAG 2.1 evaluations of the portal and the research platform are on the documentation platform. See [portal](https://dokumentation.stadtgeschichtebasel.ch/products/coding/portal/#barrierefreiheit) and [research platform](https://dokumentation.stadtgeschichtebasel.ch/products/coding/plattform/#barrierefreiheit). They are historical. They do not prove WCAG 2.2 conformance.
 
-## Known limitations
+## Open barriers of this platform
 
-- Portal: The map on the page "Partner" comes from a third party. It is not accessible.
-- Research platform: Tables built with DataTables are not fully accessible. Objects without a usable image show a placeholder image. The placeholder has no image description.
-- Research platform: The browser loads original files from DaSCH. This statement does not cover DaSCH.
-- Documentation platform: PDF files, slides, posters and other third-party material are not optimised.
-- Documentation platform: The HTML chapters under `volumes/` are the alternative to the PDF files.
-- Documentation platform: Embedded YouTube and Spotify content was not tested.
-- Documentation platform: The statement lists the open findings of the check of 15 December 2026.
+All open barriers come from Quarto components. The statement gives impact and alternatives.
+
+- The search overlay has nested interactive elements (axe rule `nested-interactive`).
+- Collapsible callout boxes (55 boxes on 43 pages) do not open with the keyboard. They also use `aria-expanded` on an element that does not allow it.
+- The sidebar toggle at narrow widths uses `aria-expanded` on elements that do not allow it.
+- The citation block at the end of a page has no list around its list item (axe rule `aria-required-parent`, 182 of 196 pages).
+- PDF files, slides, posters, third-party material and embedded YouTube and Spotify content were not optimised or tested. The HTML chapters under `volumes/` are the alternative to the PDF files.
 
 ## Status after 31 December 2026
 

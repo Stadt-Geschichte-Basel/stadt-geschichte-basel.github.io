@@ -156,7 +156,7 @@ The project holds a license for the Euclid Circular B web fonts. The fonts stay 
 
 ## Accessibility
 
-The project targets WCAG 2.2 level AA. [ACCESSIBILITY.md](ACCESSIBILITY.md) gives the reference text. The [accessibility statement](https://dokumentation.stadtgeschichtebasel.ch/products/interna/barrierefreiheit/) of the site describes the accessibility status of the site.
+The project targets WCAG 2.2 level AA. The [accessibility statement](https://dokumentation.stadtgeschichtebasel.ch/products/interna/barrierefreiheit/) of this site is the reference. [ACCESSIBILITY.md](ACCESSIBILITY.md) summarises it and links the statements of the portal and the research platform. The site has a footer link to its own statement.
 
 ## Known limitations
 
