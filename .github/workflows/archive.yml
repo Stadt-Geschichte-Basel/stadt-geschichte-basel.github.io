@@ -1,0 +1,79 @@
+name: Attach website archive to release
+
+# Build the documentation website archive when a final release is published (not a pre-release).
+# The archive holds the rendered site (_site/) and the frozen R output (_freeze/) of this run.
+# To repeat a failed run, use "Re-run" on the workflow run in the Actions tab.
+# Zenodo archives only the source zip. This workflow does not change it. See ARCHIVE.md.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+env:
+  RELEASE_TAG: ${{ github.event.release.tag_name }}
+
+jobs:
+  website-archive:
+    name: Build and attach the website archive
+    if: ${{ !github.event.release.prerelease }}
+    runs-on: macos-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out the release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.RELEASE_TAG }}
+
+      # The next steps repeat the build of quarto-publish.yml. Keep both files in step.
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          version: 1.11.9
+
+      - name: Setup R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+
+      - name: Configure R environment
+        run: |
+          # Prefer binary packages in R session
+          echo 'options(pkgType = "binary")' >> ~/.Rprofile
+          echo 'options(pak.prefer_binary = TRUE)' >> ~/.Rprofile
+
+          # Environment variables for renv/pak behavior
+          echo "RENV_CONFIG_PAK_ENABLED=true" >> $GITHUB_ENV
+          echo "RENV_CONFIG_PREFER_BINARY=true" >> $GITHUB_ENV
+          echo "RENV_CONFIG_PACKAGE_CACHE=true" >> $GITHUB_ENV
+
+      - name: Select OpenSSL 3 for R packages
+        run: |
+          brew install openssl@3
+          echo "PKG_CONFIG_PATH=$(brew --prefix openssl@3)/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}" >> "$GITHUB_ENV"
+
+      - uses: r-lib/actions/setup-renv@v2
+        with:
+          cache-version: 1
+
+      - name: Render Quarto Project
+        uses: quarto-dev/quarto-actions/render@v2
+        with:
+          to: sgb-theme-html
+
+      - name: JamPack Optimization
+        run: |
+          npx @divriots/jampack@0.35.0 ./_site
+
+      - name: Build and check the website archive
+        run: bash .github/scripts/make_archive.sh
+
+      - name: Attach to release
+        run: gh release upload "$RELEASE_TAG" sgb-documentation-archive.tar.gz sgb-documentation-archive.tar.gz.sha256 --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
