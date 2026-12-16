@@ -3,17 +3,16 @@ title: Portal
 subtitle: stadtgeschichtebasel.ch
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
   - name: Nico Görlich
     orcid: 0000-0003-3860-1488
     affiliation: Universität Basel
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.25003657
 lang: de
 other-links:
   - text: Website
@@ -26,6 +25,7 @@ code-links:
 tbl-colwidths: [10, 50, 10, 10, 10, 10]
 citation: true
 appendix-cite-as: display
+license: AGPL-3.0-only
 ---
 
 ## Portal
@@ -35,6 +35,14 @@ Die Webseite [Stadt.Geschichte.Basel](https://stadtgeschichtebasel.ch/) bietet e
 Das zugehörige GitHub-Repository [stadtgeschichtebasel.ch](https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch/) enthält den Open-Source-Code des digitalen Portals von Stadt.Geschichte.Basel. Dieses Repository ermöglicht es Entwicklern und Interessierten, Einblick in die technische Umsetzung der Plattform zu gewinnen, Beiträge zu leisten und den Code für eigene Projekte zu nutzen. Die Offenlegung des Quellcodes fördert die Transparenz und unterstützt die Weiterentwicklung durch die Community.
 
 Insgesamt trägt Stadt.Geschichte.Basel dazu bei, die reichhaltige Historie Basels auf moderne und interaktive Weise zu dokumentieren und einem breiten Publikum zugänglich zu machen.
+
+## Stand
+
+Das Portal ist eine statische Website (SvelteKit) auf GitHub Pages. Sie nutzt den Blog auf [Hypotheses](https://sgb.hypotheses.org/) als Redaktionssystem und bezieht die Agenda von Agendabasel. Das Projekt endete am 31. Dezember 2026. Seither gibt es keine Pflege und keinen Support. Das Repository ist auf GitHub schreibgeschützt archiviert.
+
+### Archivierung
+
+Der Quellcode ist auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.25003657](https://doi.org/10.5281/zenodo.25003657) steht für alle Versionen und führt zur neuesten. Das Archiv enthält nur Quellcode. Es enthält weder die gerenderte Website noch das Redaktionssystem, die Blog-Inhalte von Hypotheses oder die Forschungsdaten. Die Schrift Euclid Circular B liegt im Repository, aber ausserhalb der Software-Lizenz. Wer sie nutzt, braucht eine eigene Lizenz. Software Heritage bewahrt das Repository ebenfalls auf ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch)). Die gerenderte Website ist im Webarchiv Schweiz (e-Helvetica) archiviert. Siehe die [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd).
 
 ## Barrierefreiheit
 
@@ -540,4 +548,4 @@ Das Portal wurde zusätzlich vor dem Hintergrund des [Neurodiversity Design Syst
 
 [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview?hl=de) ist ein Werkzeug zur Prüfung von Webseiten auf Qualitätsmerkmale wie Geschwindigkeit und Barrierefreiheit. Das Portal von Stadt.Geschichte.Basel erzielt im Lighthouse-Audit Werte von 99 bis 100 von Punkten.
 
-![Lighthouse Audit-Ergebnis](../../../assets/img/pagespeed-insights-portal.svg)
+![Lighthouse Audit-Ergebnis](../../../assets/img/pagespeed-insights-portal.svg){fig-alt="Lighthouse-Audit-Ergebnis (Screenshot der Messwerte)"}

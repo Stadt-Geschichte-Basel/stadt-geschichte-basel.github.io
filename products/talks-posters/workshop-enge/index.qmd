@@ -2,12 +2,10 @@
 title: Digital Storytelling
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
-    email: noelle.schnegg@unibas.ch
     affiliation: Universität Basel
 date: 2024-08-21
 categories: Workshop

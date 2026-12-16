@@ -4,7 +4,6 @@ subtitle: Strukturierte Dokumentation von Datensätzen im Kulturerbe-Bereich
 lang: de
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     affiliation: Universität Basel
     orcid: 0000-0002-1367-1618
 date-modified: last-modified

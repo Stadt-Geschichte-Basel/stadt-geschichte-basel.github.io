@@ -3,14 +3,12 @@ title: Auf dem Weg zu einer diskriminierungssensiblen Metadatenpraxis
 subtitle: Erfahrungen aus einem Handbuchprojekt zur ethischen Auszeichnung historischer Quellen und Forschungsdaten
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliations:
         - Universität Basel
         - Universität Bern
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
-    email: noelle.schnegg@unibas.ch
     affiliation: Universität Basel
 date: 2025-12-04
 doi: 10.5281/zenodo.17751267

@@ -4,7 +4,6 @@ subtitle: Angebot und Nachfrage im Scheinwerferlicht
 author:
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
-    email: noelle.schnegg@unibas.ch
     affiliation: Universität Basel
 date: 2025-07-11
 categories: Vortrag

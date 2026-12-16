@@ -13,6 +13,14 @@ This repository contains the documentation platform for Stadt.Geschichte.Basel, 
 - **Deployment**: GitHub Pages (published to `https://dokumentation.stadtgeschichtebasel.ch/`)
 - **Licenses**: Code (AGPL-3.0), Data/Content (CC BY 4.0)
 
+## Archived State
+
+- The official end date of the project is 31 December 2026. Nobody maintains this repository after that date.
+- After the final release is accepted, the repository is read-only. Acceptance means the website archive is attached and checked, and the central backup is confirmed. Only fixes that the reproduction of the site needs are in scope.
+- Do not edit `volumes/` by hand. The script `scripts/generate_volumes.py` generates it.
+- Do not create a DOI, a version or a release.
+- The README states the status, the versions used and the licenses. Keep it consistent with this file.
+
 ## Purpose & Audience
 
 - **Purpose**: Provide public-facing documentation of methods, guidelines, products, and activities of Stadt.Geschichte.Basel, with reproducible and citable outputs when appropriate.
@@ -25,13 +33,13 @@ This repository contains the documentation platform for Stadt.Geschichte.Basel, 
 
 - **Quarto**: Static site generator for scientific and technical publishing
 - **R**: Statistical computing and data analysis (managed with `renv`)
-- **Python**: Scripting and automation (managed with `uv`)
+- **Python**: One optional script that regenerates `volumes/` (run with `uv`, inline script metadata, lockfile `scripts/generate_volumes.py.lock`, no `pyproject.toml`)
 - **Node.js**: JavaScript tooling, linting, and formatting
 
 ### Package Managers
 
 - **npm**: Node.js packages (`package.json`)
-- **uv**: Python packages and virtual environments (`pyproject.toml`)
+- **uv**: Runs `scripts/generate_volumes.py` with its inline dependencies (the repository has no `pyproject.toml`; the script has its own lockfile)
 - **renv**: R packages (`renv.lock`)
 
 ## Repository Structure
@@ -64,8 +72,7 @@ The repository follows [The Turing Way's Advanced Structure for Data Analysis](h
 # Install Node.js dependencies
 npm install
 
-# Setup Python environment
-uv sync
+# Python needs no setup. Only the script scripts/generate_volumes.py and its tests use it (uv run --locked scripts/generate_volumes.py)
 
 # Setup R environment
 Rscript -e 'install.packages("renv"); renv::restore()'
@@ -73,15 +80,15 @@ Rscript -e 'install.packages("renv"); renv::restore()'
 
 ### Common Commands
 
-| Command                 | Description                               |
-| ----------------------- | ----------------------------------------- |
-| `npm run check`         | Check if all files are properly formatted |
-| `npm run format`        | Auto-format all files with Prettier       |
-| `npm run commit`        | Run commit message wizard (commitizen)    |
-| `npm run changelog`     | Generate CHANGELOG.md                     |
-| `uv run quarto preview` | Preview documentation locally             |
-| `uv run quarto render`  | Build the documentation site              |
-| `uv run quarto check`   | Check Quarto installation and setup       |
+| Command             | Description                               |
+| ------------------- | ----------------------------------------- |
+| `npm run check`     | Check if all files are properly formatted |
+| `npm run format`    | Auto-format all files with Prettier       |
+| `npm run commit`    | Run commit message wizard (commitizen)    |
+| `npm run changelog` | Rewrites CHANGELOG.md (do not run)        |
+| `quarto preview`    | Preview documentation locally             |
+| `quarto render`     | Build the documentation site              |
+| `quarto check`      | Check Quarto installation and setup       |
 
 ### Recommended Development Environment
 
@@ -91,6 +98,8 @@ Rscript -e 'install.packages("renv"); renv::restore()'
 - Python with uv
 - R with renv
 - Quarto
+
+The container installs R 4.4.3 and Quarto 1.11.9. These match `renv.lock` and CI.
 
 ## Repository Conventions
 
@@ -149,7 +158,7 @@ Use `npm run commit` to ensure proper formatting.
 
 1. **Dependencies**:
    - Always check for existing packages before adding new ones
-   - Update lock files: `package-lock.json`, `renv.lock`, `uv.lock`
+   - Update lock files: `package-lock.json`, `renv.lock`
    - Test that new dependencies work in the Codespace environment
 
 2. **Quarto Configuration**:
@@ -158,14 +167,14 @@ Use `npm run commit` to ensure proper formatting.
    - Don't modify Quarto settings without understanding their impact
 
 3. **Testing Changes**:
-   - Always preview locally with `uv run quarto preview`
+   - Always preview locally with `quarto preview`
    - Check formatting with `npm run check`
    - Verify links are not broken
 
 ### Executable Code in Pages
 
 - **R**: Some pages contain R code chunks (```{r}). Execution occurs during Quarto render. Use `renv`to manage packages; prefer`freeze: auto` in YAML for reproducibility.
-- **Python**: Python execution is currently uncommon/not required; only add Python chunks (```{python}) if justified and ensure `uv` environment is synced.
+- **Python**: Python execution is currently uncommon/not required; only add Python chunks (```{python}) if justified and declare the dependencies. The repository has no `pyproject.toml`.
 - **Avoid heavy ops**: Keep chunks deterministic and resource-light; avoid network calls during build. Cache results or precompute and store artifacts under `assets/` when necessary.
 
 ### When Modifying Documentation Structure
@@ -183,14 +192,14 @@ Use `npm run commit` to ensure proper formatting.
 2. Add YAML front matter (title, description, etc.)
    - Template: see [docs/sample-index.qmd](docs/sample-index.qmd) for a canonical example
 3. Add entry to `_quarto.yml` sidebar section
-4. Preview with `uv run quarto preview`
+4. Preview with `quarto preview`
 5. Format with `npm run format`
 
 ### Fixing Formatting Issues
 
 1. Run `npm run check` to identify issues
 2. Run `npm run format` to auto-fix
-3. For Quarto-specific issues, check with `uv run quarto check`
+3. For Quarto-specific issues, check with `quarto check`
 
 ### Updating Dependencies
 
@@ -201,11 +210,7 @@ npm update
 npm run check
 ```
 
-**Python:**
-
-```bash
-uv sync --upgrade
-```
+**Python:** Edit the `dependencies` list in the header of `scripts/generate_volumes.py`. Then run `uv lock --script scripts/generate_volumes.py`.
 
 **R:**
 
@@ -224,8 +229,8 @@ Rscript -e 'renv::update()'
 
 ### Quarto Won't Render
 
-- Check `uv run quarto check` output
-- Verify Python/R environments are activated
+- Check `quarto check` output
+- Verify that the R environment is restored (`renv::restore()`)
 - Check for syntax errors in `.qmd` files
 
 ### Formatting Conflicts
@@ -236,8 +241,8 @@ Rscript -e 'renv::update()'
 
 ### Build Failures
 
-- Check all three package managers are in sync (npm, uv, renv)
-- Clear cache: `uv run quarto render --clean`
+- Check that npm and renv are in sync
+- Clear cache: delete `_site/`, `_freeze/` and `.quarto/`, then render again
 - Verify environment matches `.devcontainer/devcontainer.json`
 
 ## Resources
@@ -261,7 +266,7 @@ Rscript -e 'renv::update()'
 ### During Development
 
 - [ ] Make minimal, focused changes
-- [ ] Test locally with `uv run quarto preview`
+- [ ] Test locally with `quarto preview`
 - [ ] Run `npm run check` to verify formatting
 - [ ] Use `npm run commit` for conventional commit messages
 
@@ -275,5 +280,5 @@ Rscript -e 'renv::update()'
 
 ---
 
-**Last Updated**: 2025-11-13
+**Last Updated**: 2026-12-16
 **Maintained By**: [@Stadt-Geschichte-Basel](https://github.com/Stadt-Geschichte-Basel)

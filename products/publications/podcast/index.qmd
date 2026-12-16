@@ -5,16 +5,12 @@ categories: Publikation
 author:
 - name: Lea Kamber
   affiliation: Radio X
-  email: office@radiox.ch
 - name: Ben Haab
   affiliation: Radio X
-  email: office@radiox.ch
 - name: Luzius Bauer
   affiliation: Radio X
-  email: office@radiox.ch
 - name: Thomas Jenny
   affiliation: Radio X
-  email: office@radiox.ch
 date: 2025-09-24
 lang: de-CH
 doi: 10.5281/zenodo.17196118

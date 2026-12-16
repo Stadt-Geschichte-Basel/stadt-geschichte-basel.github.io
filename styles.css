@@ -75,3 +75,93 @@ h1 {
 		margin: 0 auto;
 	}
 }
+
+/* Accessibility (WCAG 2.2 AA), checked with axe-core at 1280 and 320 CSS px. */
+
+/* 1.4.10 Reflow: break long words and bare URLs instead of scrolling sideways. */
+#quarto-document-content,
+#title-block-header {
+	overflow-wrap: anywhere;
+}
+#title-block-header h1,
+#title-block-header .subtitle,
+#quarto-document-content h2,
+#quarto-document-content h3 {
+	hyphens: auto;
+}
+#quarto-document-content :not(pre) > code {
+	white-space: pre-wrap;
+}
+/* Wide data tables scroll inside their own box (allowed by 1.4.10). */
+.quarto-listing-container-table {
+	overflow-x: auto;
+}
+/* Allow the previous/next links of a volume to shrink on narrow screens. */
+.page-navigation {
+	overflow-wrap: anywhere;
+}
+.nav-page,
+.nav-page-text {
+	min-width: 0;
+}
+/* Heading anchor icons need room, or they push the page wider than 320 px. */
+@media (max-width: 575.98px) {
+	.anchored {
+		padding-right: 1.5rem;
+	}
+}
+/* On narrow screens, tables use the page width and wrap long words in cells. */
+@media (max-width: 575.98px) {
+	#quarto-document-content table {
+		table-layout: fixed;
+		width: 100%;
+	}
+	#quarto-document-content :is(td, th) {
+		overflow-wrap: anywhere;
+	}
+	/* The author and affiliation columns of the title block may shrink. */
+	#title-block-header.quarto-title-block.default .quarto-title-meta-author {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+}
+/* Keep the logo from shrinking to a sliver in the narrow navbar. */
+.navbar-brand-logo {
+	flex-shrink: 0;
+}
+
+/* 2.5.8 Target size (minimum): at least 24 x 24 CSS px. */
+.sidebar-item-toggle {
+	min-width: 24px;
+	min-height: 24px;
+}
+.sidebar-item-text.sidebar-link {
+	min-height: 24px;
+}
+.quarto-other-links li > a,
+.quarto-code-links li > a {
+	display: block;
+	padding-block: 0.15rem;
+}
+.quarto-page-breadcrumbs .breadcrumb-item a {
+	display: inline-block;
+	min-height: 24px;
+	line-height: 24px;
+}
+
+/* 1.4.3 Contrast (minimum): Quarto fades the appendix and category chips with opacity. */
+#quarto-appendix.default section [role='doc-endnotes'],
+#quarto-appendix.default section > :not(a) {
+	opacity: 1;
+}
+.quarto-title .quarto-categories .quarto-category {
+	opacity: 0.75;
+}
+/* The theme fades h3 and h4. This lowers the contrast of a link in such a heading below 4.5:1. */
+h3,
+h4 {
+	opacity: 1;
+}
+mark.search-match {
+	color: #3a1e3e;
+	background-color: #ffe880;
+}

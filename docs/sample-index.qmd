@@ -21,7 +21,6 @@ keywords: [Stadt.Geschichte.Basel, RDM, Public History]
 # Authors are optional; include for talks/publications
 author:
   - name: Vorname Nachname
-    email: vorname.nachname@example.org
     affiliation: Universität Basel
     orcid: 0000-0000-0000-0000
 
