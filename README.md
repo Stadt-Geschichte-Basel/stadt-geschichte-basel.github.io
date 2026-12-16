@@ -11,7 +11,7 @@ This repository holds the source of the documentation platform of Stadt.Geschich
 Stadt.Geschichte.Basel is a research project on the history of Basel. The official end date of the project is 31 December 2026. This platform is the entry point to its digital legacy.
 
 - After 31 December 2026, nobody maintains this repository. The team gives no support.
-- After the final release, the repository is archived and read-only on GitHub.
+- After the final release is accepted, the repository is archived and read-only on GitHub. Acceptance means the website archive is attached and checked, and the central backup is confirmed.
 - The final release has its DOI on the Zenodo record that the GitHub release links. This file states no version and no DOI.
 - The [long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) states where each part of the legacy is stored and how to cite it. It started as a plan in December 2025 and describes the completed state since December 2026.
 

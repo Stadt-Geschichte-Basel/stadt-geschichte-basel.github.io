@@ -7,17 +7,25 @@
 set -euo pipefail
 
 OUT=sgb-documentation-archive
+# The frozen results of the two pages with R chunks. A rebuild without R needs both.
 FROZEN=_freeze/products/interna/farbkonzept/index/execute-results/html.json
+FROZEN2=_freeze/docs/sample-index/execute-results/html.json
 
 test -f _site/index.html || { echo "_site/index.html is missing. Build the site first." >&2; exit 1; }
-test -f "$FROZEN" || { echo "$FROZEN is missing. Render the site with R first." >&2; exit 1; }
+for frozen in "$FROZEN" "$FROZEN2"; do
+  test -f "$frozen" || { echo "$frozen is missing. Render the site with R first." >&2; exit 1; }
+done
 
 COMMIT=$(git rev-parse HEAD)
-rm -rf "$OUT" "$OUT.tar.gz" "$OUT.tar.gz.sha256"
-mkdir -p "$OUT"
-cp -R _site "$OUT/_site"
-cp -R _freeze "$OUT/_freeze"
-cp ARCHIVE.md "$OUT/ARCHIVE.md"
+rm -f "$OUT.tar.gz" "$OUT.tar.gz.sha256"
+# Stage the files outside the project. Quarto must not find them in the next render.
+STAGE=$(mktemp -d)
+CHECK=$(mktemp -d)
+trap 'rm -rf "$STAGE" "$CHECK"' EXIT
+mkdir "$STAGE/$OUT"
+cp -R _site "$STAGE/$OUT/_site"
+cp -R _freeze "$STAGE/$OUT/_freeze"
+cp ARCHIVE.md "$STAGE/$OUT/ARCHIVE.md"
 
 if [ -n "${GITHUB_RUN_ID:-}" ]; then
   RUN_INFO="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
@@ -39,20 +47,18 @@ RENV_VERSION=$(python3 -c 'import json; print(json.load(open("renv.lock"))["Pack
   echo "created (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "tools: Quarto $QUARTO_VERSION, $R_VERSION, jampack ${JAMPACK_VERSION:-unknown}, Node.js $NODE_VERSION, renv $RENV_VERSION (renv.lock)"
   echo "upstream sources: Posit Package Manager (https://packagemanager.posit.co/cran/latest) for the R packages; npm registry (https://registry.npmjs.org) for jampack; DataCite API, GitHub raw files of sgb-minimal-html and emono only to regenerate volumes/ (optional); at view time the site loads fonts (fonts.googleapis.com), MathJax and polyfill (cdn.jsdelivr.net, cdnjs.cloudflare.com), YouTube and Spotify embeds"
-} > "$OUT/PROVENANCE.txt"
+} > "$STAGE/$OUT/PROVENANCE.txt"
 
 SUM=$(command -v sha256sum || echo "shasum -a 256")
-(cd "$OUT" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 $SUM > SHA256SUMS)
-COPYFILE_DISABLE=1 tar -czf "$OUT.tar.gz" "$OUT"
+(cd "$STAGE/$OUT" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 $SUM > SHA256SUMS)
+COPYFILE_DISABLE=1 tar -czf "$OUT.tar.gz" -C "$STAGE" "$OUT"
 $SUM "$OUT.tar.gz" > "$OUT.tar.gz.sha256"
 
 # Check the finished archive: the external checksum, the unpacked files and the internal checksums.
 $SUM -c "$OUT.tar.gz.sha256"
-CHECK=$(mktemp -d)
-trap 'rm -rf "$CHECK"' EXIT
 tar -xzf "$OUT.tar.gz" -C "$CHECK"
 (cd "$CHECK/$OUT" && $SUM -c SHA256SUMS > /dev/null)
-for required in ARCHIVE.md PROVENANCE.txt SHA256SUMS _site/index.html "$FROZEN"; do
+for required in ARCHIVE.md PROVENANCE.txt SHA256SUMS _site/index.html "$FROZEN" "$FROZEN2"; do
   test -e "$CHECK/$OUT/$required" || { echo "Missing in the archive: $required" >&2; exit 1; }
 done
 echo "Wrote and checked $OUT.tar.gz"

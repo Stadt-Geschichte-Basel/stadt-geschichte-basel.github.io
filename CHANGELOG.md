@@ -9,8 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Archival preparation
 
-- Added `ARCHIVE.md`: source archive, data archive, rebuild, serving a preserved copy and external dependencies.
-- Upload `_freeze/` as a CI artifact when a release is published. Keep the artifacts for 90 days. A release run does not deploy.
+- Added `ARCHIVE.md`: source archive, website archive, rebuild, serving a preserved copy and external dependencies.
+- Added the workflow `archive.yml`. It builds the website archive `sgb-documentation-archive.tar.gz` (`_site/` and `_freeze/`) and its checksum file in CI when a final release is published. It attaches both files to the release.
 - Added `scripts/generate_volumes.py.lock`.
 - Updated the long-term preservation page with the completed archive state, identifiers and citation advice.
 - Added `ACCESSIBILITY.md` and updated the accessibility statement.
