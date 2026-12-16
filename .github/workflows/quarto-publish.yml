@@ -5,9 +5,6 @@ on:
   pull_request:
     branches:
       - main
-  # A published release builds the tagged commit and keeps the artifacts for the data archive.
-  release:
-    types: [published]
   workflow_dispatch:
 
 name: Render and Publish
@@ -117,18 +114,6 @@ jobs:
         with:
           name: built-site
           path: _site
-          retention-days: 90
-
-      # The frozen output of the pages with R chunks. Only a release run keeps it.
-      # ARCHIVE.md explains its use.
-      - name: Upload Frozen R Output
-        if: github.event_name == 'release'
-        uses: actions/upload-artifact@v4
-        with:
-          name: frozen-output
-          path: _freeze
-          retention-days: 90
-          if-no-files-found: error
 
       - name: Upload static files as artifact
         id: deployment
@@ -165,7 +150,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: macos-latest
     needs: [build-optimize, deadlinkcheck]
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    if: github.event_name != 'pull_request'
 
     steps:
       - name: Deploy to GitHub Pages
