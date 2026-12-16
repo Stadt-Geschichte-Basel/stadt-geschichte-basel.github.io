@@ -280,5 +280,5 @@ Rscript -e 'renv::update()'
 
 ---
 
-**Last Updated**: 2026-12-15
+**Last Updated**: 2026-12-16
 **Maintained By**: [@Stadt-Geschichte-Basel](https://github.com/Stadt-Geschichte-Basel)
