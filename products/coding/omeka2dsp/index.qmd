@@ -14,6 +14,7 @@ author:
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.25120570
 lang: de
 other-links:
   - text: Dokumentation
@@ -34,6 +35,7 @@ code-links:
     icon: github
 citation: true
 appendix-cite-as: display
+license: AGPL-3.0-or-later
 ---
 
 ## Langzeitarchivierung für Stadt.Geschichte.Basel
@@ -44,18 +46,26 @@ Die Forschungsdaten aus dem Projekt Stadt.Geschichte.Basel werden auf der [Forsc
 -   GitHub Pages ist nicht für die Bereitstellung großer Dateien oder die Gewährleistung der Persistenz geeignet.
 -   CollectionBuilder bietet keine integrierte Unterstützung für Versionierung und persistente Identifikatoren auf dem Niveau, das von Forschungsdateninfrastrukturen gefordert wird.
 
-Um diesen Herausforderungen zu begegnen, implementieren wir eine Übergangspipeline zur Archivierung aller Metadaten und zugehörigen Dateien mit [DaSCH](https://dasch.swiss/), wobei wir dessen Infrastruktur für die versionierte, dauerhafte und FAIR-konforme Veröffentlichung von Forschungsdaten nutzen.
+Um diesen Herausforderungen zu begegnen, haben wir eine Übergangspipeline zur Archivierung aller Metadaten und zugehörigen Dateien mit [DaSCH](https://dasch.swiss/) umgesetzt. Sie nutzt dessen Infrastruktur für die versionierte, dauerhafte und FAIR-konforme Veröffentlichung von Forschungsdaten.
 
 ::: {.callout-tip title="Code und Dokumentation" icon="false"}
 Der Code ist [auf GitHub](https://github.com/stadt-Geschichte-Basel/omeka2dsp/) verfügbar, die Funktionalität der Pipeline und das Datenmodell sind ausführlich [dokumentiert](https://dokumentation.stadtgeschichtebasel.ch/omeka2dsp/). Moritz Mähr und Moritz Twente [präsentieren](/products/talks-posters/daschcon-2025/index.qmd) das Projekt auf der DaSCHCon 2025.
 :::
 
-Die neue Pipeline umfasst:
+## Stand
+
+Die Produktionsmigration ist abgeschlossen. Die Forschungsdaten liegen im [DaSCH-Projekt 0856](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data). Die [Forschungsdatenplattform](/products/coding/plattform/index.qmd) zeigt die Daten aus DaSCH. Die Pipeline läuft nicht mehr regulär. Das Repository wird nach der Abnahme schreibgeschützt archiviert.
+
+Die Pipeline umfasst:
 
 1.  Erfassung und Umwandlung von Metadaten aus Omeka in das DaSCH-Datenmodell.
 2.  Automatisierte Ablage- und Aktualisierungsroutinen unter Verwendung der DaSCH-REST-API, einschließlich Unterstützung für die Versionierung bestehender Datensätze.
 3.  Zurückschreiben stabiler DaSCH-Identifikatoren und Zugriffs-URLs auf unsere öffentlich zugängliche Plattform, um Transparenz und Zitierfähigkeit zu gewährleisten.
 4.  Erhaltung hierarchischer Beziehungen und Medienmetadaten in Übereinstimmung mit unserem benutzerdefinierten Metadatenmodell, das die Grundsätze antidiskriminierender Beschreibungspraktiken berücksichtigt.
+
+### Archivierung
+
+Der Quellcode ist auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.25120570](https://doi.org/10.5281/zenodo.25120570) steht für alle Versionen. Die Version 1.0.0 hat die DOI [10.5281/zenodo.25185338](https://doi.org/10.5281/zenodo.25185338). Das Archiv enthält den Quellcode und Beispielmetadaten zu einem historischen Objekt (`data/example_omeka_object`, `data/example_omeka_media`). Es enthält keine Forschungsdaten. Die Forschungsdaten liegen bei DaSCH. Software Heritage bewahrt das Repository ebenfalls auf ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/omeka2dsp)).
 
 ### System Architecture
 
