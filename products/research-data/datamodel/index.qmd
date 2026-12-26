@@ -115,7 +115,7 @@ Deshalb verzichtet Stadt.Geschichte.Basel auf Schlagwörter, statt eine ungeeign
 
 ### Persistente Identifikatoren und IIIF
 
-Die Felder `ark` und `ark_version` stehen bei Metadaten- und Medienobjekten. Der `ark` ist der persistente Identifikator des Objekts bei DaSCH. Er bleibt gültig, auch wenn sich die Adresse der Forschungsdatenplattform ändert. `ark_version` ist ein ARK mit Zeitstempel. Er bezeichnet eine bestimmte Version des Objekts bei DaSCH. Nicht jedes Objekt hat einen Versions-ARK.
+Die Felder `ark` und `ark_version` stehen bei Metadaten- und Medienobjekten. Der `ark` ist der persistente Identifikator des Objekts bei DaSCH. Er bleibt gültig, auch wenn sich die Adresse der Forschungsdatenplattform ändert. `ark_version` ist ein ARK mit Zeitstempel. Er bezeichnet eine bestimmte Version des Objekts bei DaSCH. Das Feld ist leer, wenn DaSCH keinen Versions-ARK liefert.
 
 Das Feld `iiif_manifest` haben nur Metadatenobjekte mit öffentlich zugänglichen Bildern. Bilder, die nur als Vorschau freigegeben sind, und Bilder ohne Breite und Höhe erscheinen nicht im Manifest. Metadatenobjekte mit ausschliesslich solchen Bildern oder ohne öffentliches Bild, zum Beispiel nur mit PDF- oder CSV-Dateien, haben kein Manifest.
 
