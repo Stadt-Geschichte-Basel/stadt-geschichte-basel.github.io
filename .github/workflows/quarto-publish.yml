@@ -51,11 +51,9 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        # with:
-        # To install LaTeX to build PDF book outputs, uncomment below
-        #   tinytex: true
-        # uncomment below and fill to pin a version
-        # version: SPECIFIC-QUARTO-VERSION-HERE
+        with:
+          # Pinned to the version that built the last verified deployment (9 December 2026).
+          version: 1.11.9
 
       # add software dependencies here and any libraries
 
@@ -80,7 +78,7 @@ jobs:
       - name: Setup R
         uses: r-lib/actions/setup-r@v2
         with:
-          r-version: '4.4'
+          r-version: '4.4.3'
 
       - name: Configure R environment
         run: |
@@ -109,7 +107,7 @@ jobs:
 
       - name: JamPack Optimization
         run: |
-          npx @divriots/jampack ./_site
+          npx @divriots/jampack@0.35.0 ./_site
 
       - name: Upload Built Artifacts
         uses: actions/upload-artifact@v4

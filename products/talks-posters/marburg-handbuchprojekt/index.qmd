@@ -3,7 +3,6 @@ title: Diskriminierungsfrei? Erfahrungen aus einem Handbuchprojekt
 author:
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
-    email: noelle.schnegg@unibas.ch
     affiliation: Universität Basel
   - name: Levyn Bürki
     orcid: 0009-0009-7602-0714

@@ -3,7 +3,6 @@ title: Diskriminierungssensible Metadaten für historische Sammlungen erstellen 
 subtitle: Herausforderungen und Ansätze für inklusive Digital Humanities
 author:
   - name: Levyn Bürki
-    email: levyn.buerki@unibe.ch
     orcid: 0009-0009-7602-0714
     affiliation: Universität Bern
   - name: Joris Burla
@@ -23,13 +22,11 @@ author:
     orcid: 0009-0000-3294-7918
     affiliation: Museum Rietberg
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliations:
         - Universität Basel
         - Universität Bern
   - name: Noëlle Schnegg
-    email: noelle.schnegg@unibas.ch 
     orcid: 0009-0008-5207-6652
     affiliation: Universität Basel
   - name: Lisa Quade

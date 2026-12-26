@@ -6,7 +6,6 @@ author:
   - name: Lina Gafner
     affiliation: Universität Basel
   - name: Cristina Münch
-    email: c.muench@unibas.ch
     affiliation: Universität Basel
     orcid: 0000-0003-3885-248X
   - name: Iris Becher

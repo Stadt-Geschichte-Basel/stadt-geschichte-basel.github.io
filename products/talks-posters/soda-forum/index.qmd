@@ -4,10 +4,8 @@ subtitle: Ein Handbuch zur ethischen Auszeichnung historischer Quellen und Forsc
 author:
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
-    email: noelle.schnegg@unibas.ch
     affiliation: Universität Basel
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date: 2025-09-11

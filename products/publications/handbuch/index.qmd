@@ -4,11 +4,9 @@ subtitle: Erfahrungen aus dem geschichtswissenschaftlichen Forschungsprojekt Sta
 categories: Publikation
 author: 
 - name: Moritz Mähr
-  email: moritz.maehr@unibas.ch
   affiliation: Universität Basel
   orcid: 0000-0002-1367-1618
 - name: Noëlle Schnegg
-  email: noelle.schnegg@unibas.ch
   affiliation: Universität Basel
   orcid: 0009-0008-5207-6652
 date: 3. Juni 2024

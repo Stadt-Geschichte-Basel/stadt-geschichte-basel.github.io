@@ -13,14 +13,12 @@ author:
   affiliation: Universität Basel
   orcid: 0000-0003-3885-248X
 - name: Moritz Mähr
-  email: moritz.maehr@gmail.com
   affiliation: Universität Basel
   orcid: 0000-0002-1367-1618
 - name: Noëlle Schnegg
   affiliation: Universität Basel
   orcid: 0009-0008-5207-6652
 - name: Moritz Twente
-  email: mtwente@protonmail.com
   affiliation: Universität Basel
   orcid: 0009-0005-7187-9774
 date-modified: last-modified
@@ -82,6 +80,8 @@ classDiagram
         [relation] &lpar;internal links, further information&rpar;
         rights
         license
+        ark
+        ark_version
     }
 
     class metadata {
@@ -91,6 +91,9 @@ classDiagram
         temporal
         language &lpar;ISO 639-1 code&rpar;
         [isPartOf;isPartOf] &lpar;Data DOIs&rpar;
+        ark
+        ark_version
+        iiif_manifest
     }
 
 style metadata stroke:#777,color:#3A1E3E
@@ -110,9 +113,15 @@ Das aktuelle Datenmodell enthält kein Feld für Schlagwörter (`subject`). Stad
 
 Deshalb verzichtet Stadt.Geschichte.Basel auf Schlagwörter, statt eine ungeeignete Klassifikation zu verwenden. Die Felder `title`, `description`, `type` und `temporal` bleiben davon unberührt.
 
+### Persistente Identifikatoren und IIIF
+
+Die Felder `ark` und `ark_version` stehen bei Metadaten- und Medienobjekten. Der `ark` ist der persistente Identifikator des Objekts bei DaSCH. Er bleibt gültig, auch wenn sich die Adresse der Forschungsdatenplattform ändert. `ark_version` ist ein ARK mit Zeitstempel. Er bezeichnet eine bestimmte Version des Objekts bei DaSCH. Das Feld ist leer, wenn DaSCH keinen Versions-ARK liefert.
+
+Das Feld `iiif_manifest` haben nur Metadatenobjekte mit öffentlich zugänglichen Bildern. Bilder, die nur als Vorschau freigegeben sind, und Bilder ohne Breite und Höhe erscheinen nicht im Manifest. Metadatenobjekte mit ausschliesslich solchen Bildern oder ohne öffentliches Bild, zum Beispiel nur mit PDF- oder CSV-Dateien, haben kein Manifest.
+
 ### Temporal
 
-Das Metadatenfeld `temporal` ordnet das Medien- und Metadatenobjekte einer Epoche zu. Ausgangspunkt für diese Klassifizierung ist, zu welchem Buch in der Reihe Stadt.Geschichte.Basel gehört. Zulässige Werte sind: Frühgeschichte, Antike, Mittelalter, Frühe Neuzeit, 19. Jahrhundert, 20. Jahrhundert, 21. Jahrhundert. Das `temporal`-Feld wird auf Omeka verwendet, während [CollectionBuilder bzw. die Forschungsdatenplattform](/products/coding/plattform/index.qmd) dieses Metadatenfeld mit `coverage` bezeichnen.
+Das Metadatenfeld `temporal` ordnet das Medien- und Metadatenobjekte einer Epoche zu. Ausgangspunkt für diese Klassifizierung ist, zu welchem Buch in der Reihe Stadt.Geschichte.Basel gehört. Zulässige Werte sind: Frühgeschichte, Antike, Mittelalter, Frühe Neuzeit, 19. Jahrhundert, 20. Jahrhundert, 21. Jahrhundert. Das `temporal`-Feld wurde in Omeka verwendet, der redaktionellen Arbeitsumgebung bis zur Migration nach DaSCH. [CollectionBuilder bzw. die Forschungsdatenplattform](/products/coding/plattform/index.qmd) bezeichnen dieses Metadatenfeld mit `coverage`.
 
 ### Date
 

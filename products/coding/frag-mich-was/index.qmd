@@ -4,10 +4,10 @@ subtitle: Lexikalische und semantische Suche in den Forschungsbänden und Data S
 description: Suchmaschine mit lexikalischer, semantischer und kombinierter Suche für die neun Forschungsbände und sieben Data Stories von Stadt.Geschichte.Basel. Die Suche läuft vollständig im Browser.
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.24820124
 lang: de
 other-links:
   - href: 'https://dokumentation.stadtgeschichtebasel.ch/frag-mich-was/'
@@ -25,6 +25,7 @@ code-links:
     icon: github
 citation: true
 appendix-cite-as: display
+license: AGPL-3.0-only
 ---
 
 ## Frag mich was
@@ -32,6 +33,14 @@ appendix-cite-as: display
 [Frag mich was](https://dokumentation.stadtgeschichtebasel.ch/frag-mich-was/) ist eine Suchmaschine für Basels Geschichte. Sie durchsucht die neun Forschungsbände und sieben Data Stories von Stadt.Geschichte.Basel. Nutzer:innen geben ein Wort, ein Thema oder eine Frage in natürlicher Sprache ein. Drei Suchmodi stehen zur Wahl: Die lexikalische Suche findet Wörter, Namen und Jahreszahlen so, wie sie in den Texten stehen. Die semantische Suche findet auch Passagen, die andere Wörter verwenden als die Suchanfrage. Die kombinierte Suche führt beide Rangfolgen zusammen.
 
 Die Suche liefert bestehende Textauszüge. Sie erzeugt und überprüft keine Antworten. Die Reihenfolge der Treffer hängt vom Suchmodus ab. Für die Einordnung bleibt die Lektüre der Originalpublikation massgeblich.
+
+## Stand
+
+Die Version 1.0.0 vom 8. Dezember 2026 ist die finale Version. Das Repository ist seit dem 12. Dezember 2026 schreibgeschützt archiviert. Es gibt keine Zusage für Pflege oder Support. Die Anwendung ist eine statische Seite. Sie lädt Laufzeitumgebung und Sprachmodell von externen Hosts (siehe [Datenschutz und Downloads](#datenschutz-und-downloads)). Sie funktioniert nur, solange diese Hosts erreichbar sind.
+
+### Archivierung
+
+Version 1.0.0 ist auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.24820124](https://doi.org/10.5281/zenodo.24820124) steht für alle Versionen. Die Version 1.0.0 hat die DOI [10.5281/zenodo.24986294](https://doi.org/10.5281/zenodo.24986294) (Commit [77d61f8](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/commit/77d61f86004c7be39fa207a3bbcb34c8f0eadcf2)). Das Archiv enthält Quellcode, importierte Texte und den Suchindex. Das Sprachmodell lädt der Browser von Hugging Face. Software Heritage hält einen Snapshot, der den Tag `v1.0.0` enthält ([swh:1:snp:4e93145…](https://archive.softwareheritage.org/swh:1:snp:4e93145ba14cb7453e0e154792f6574fd80a1078), geprüft am 15. Dezember 2026).
 
 ## Funktionen
 
@@ -107,7 +116,7 @@ Die Aussagen gelten für diese 44 ausgewählten Beispiele. Erwartete Quellen sin
 
 Das GitHub-Repository [frag-mich-was](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/) enthält Quellcode, importierte Texte und den generierten Suchindex. Die Anwendung ist in Python als [marimo](https://marimo.io/)-Notebook geschrieben. Ein Export stellt sie als WebAssembly-Anwendung bereit. Die Anfrage-Embeddings berechnet [Transformers.js](https://huggingface.co/docs/transformers.js) direkt im Browser. Die lexikalische Suche nutzt die Python-Bibliothek `bm25s`, die der Browser von PyPI installiert. Die Python-Laufzeit im Browser ist Pyodide.
 
-GitHub Pages stellt die Anwendung statisch bereit. Es gibt kein Backend und keine Inferenz-Schnittstelle. Automatisierte Prüfungen umfassen Linting, Typprüfung, Tests und Exportprüfungen. Erst danach wird die Anwendung veröffentlicht. Der Branch `main` ist geschützt. Änderungen brauchen einen Pull Request, eine Freigabe und erfolgreiche Prüfungen. Die Browsertests mit echter WebAssembly-Inferenz laufen lokal. Sie prüfen auch die Auswahl des Suchmodus, den lexikalischen Modus ohne Modell-Download, den Rückfall von «Kombiniert» auf lexikalische Ergebnisse und die Vergleichsseite.
+GitHub Pages stellt die Anwendung statisch bereit. Es gibt kein Backend und keine Inferenz-Schnittstelle. Automatisierte Prüfungen umfassen Linting, Typprüfung, Tests und Exportprüfungen. Erst danach wird die Anwendung veröffentlicht. Der Branch `main` war geschützt. Änderungen brauchten einen Pull Request, eine Freigabe und erfolgreiche Prüfungen. Die Browsertests mit echter WebAssembly-Inferenz laufen lokal. Sie prüfen auch die Auswahl des Suchmodus, den lexikalischen Modus ohne Modell-Download, den Rückfall von «Kombiniert» auf lexikalische Ergebnisse und die Vergleichsseite.
 
 Die Seite nutzt Farben, Logo und Euclid Circular B von Stadt.Geschichte.Basel. Kopfband und Fusszeile verlinken das Portal, die Dokumentation, den Datenschutz und die Barrierefreiheit. Metadaten beschreiben die semantische Suche für Suchmaschinen und soziale Medien.
 
