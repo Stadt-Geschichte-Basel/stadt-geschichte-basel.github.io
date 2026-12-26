@@ -80,6 +80,8 @@ classDiagram
         [relation] &lpar;internal links, further information&rpar;
         rights
         license
+        ark
+        ark_version
     }
 
     class metadata {
@@ -89,6 +91,9 @@ classDiagram
         temporal
         language &lpar;ISO 639-1 code&rpar;
         [isPartOf;isPartOf] &lpar;Data DOIs&rpar;
+        ark
+        ark_version
+        iiif_manifest
     }
 
 style metadata stroke:#777,color:#3A1E3E
@@ -107,6 +112,12 @@ Das aktuelle Datenmodell enthält kein Feld für Schlagwörter (`subject`). Stad
 4.  Ein Pilotversuch mit [Iconclass](/products/coding/iconclass-classification/index.qmd) ergab ebenfalls keine tragfähige Alternative.
 
 Deshalb verzichtet Stadt.Geschichte.Basel auf Schlagwörter, statt eine ungeeignete Klassifikation zu verwenden. Die Felder `title`, `description`, `type` und `temporal` bleiben davon unberührt.
+
+### Persistente Identifikatoren und IIIF
+
+Die Felder `ark` und `ark_version` stehen bei Metadaten- und Medienobjekten. Der `ark` ist der persistente Identifikator des Objekts bei DaSCH. Er bleibt gültig, auch wenn sich die Adresse der Forschungsdatenplattform ändert. `ark_version` ist ein ARK mit Zeitstempel. Er bezeichnet eine bestimmte Version des Objekts bei DaSCH. Nicht jedes Objekt hat einen Versions-ARK.
+
+Das Feld `iiif_manifest` haben nur Metadatenobjekte mit öffentlich zugänglichen Bildern. Bilder, die nur als Vorschau freigegeben sind, und Bilder ohne Breite und Höhe erscheinen nicht im Manifest. Metadatenobjekte mit ausschliesslich solchen Bildern oder ohne öffentliches Bild, zum Beispiel nur mit PDF- oder CSV-Dateien, haben kein Manifest.
 
 ### Temporal
 

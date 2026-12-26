@@ -253,6 +253,8 @@ classDiagram
             [relation] &lpar;internal links to other items, link to GitHub, further information&rpar;
             rights
             license
+            ark
+            ark_version
         }
 
     class metadata2 {
@@ -262,6 +264,9 @@ classDiagram
         temporal
         language &lpar;ISO 639-1 code&rpar;
         [isPartOf;isPartOf] &lpar;Data DOIs&rpar;
+        ark
+        ark_version
+        iiif_manifest
     }
     }
 
