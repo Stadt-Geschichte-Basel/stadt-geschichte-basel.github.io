@@ -83,4 +83,4 @@ Zur [Datenschutzerklärung](https://stadtgeschichtebasel.ch/datenschutzerklaerun
 
 ## Barrierefreiheit
 
-Zur [Barrierefreiheitserklärung](https://stadtgeschichtebasel.ch/barrierefreiheitserklaerung).
+Zur [Barrierefreiheitserklärung](products/interna/barrierefreiheit/index.qmd) dieser Dokumentationsplattform. Das [Portal](https://stadtgeschichtebasel.ch/barrierefreiheitserklaerung) und die [Forschungsdatenplattform](https://forschung.stadtgeschichtebasel.ch/barrierefreiheitserklaerung.html) haben eigene Erklärungen.

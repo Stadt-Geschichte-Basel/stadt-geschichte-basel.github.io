@@ -3,7 +3,6 @@ title: 'Public Open Review in Practice'
 subtitle: "Experiences from the Living Handbook 'Discrimination-sensitive Metadata Practice'"
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliations:
         - Universität Basel

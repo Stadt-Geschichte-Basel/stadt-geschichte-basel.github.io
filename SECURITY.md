@@ -1,27 +1,20 @@
 # Security Policy
 
-<!--
-## Supported Versions
+This repository holds a static website. It has no server code and no database. The project did not intend to store secrets or personal data in it.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Maintenance status
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
--->
+Nobody maintains this repository after 31 December 2026. No version receives security updates. After the final release, the repository is archived and read-only.
 
-## Reporting a Vulnerability
+## Report a concern
 
-<!--
-Use this section to tell people how to report a vulnerability.
+If you find a secret, personal data or a security problem, write to info@stadtgeschichtebasel.ch. Describe the problem and the steps to reproduce it. Name the affected file or page.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
--->
+The project handles reports on a best-effort basis. It gives no response time and no disclosure timeline.
 
-To report a security issue, please email info@stadtgeschichtebasel.ch with a description of the issue, the steps you took to create the issue, affected versions, and, if known, mitigations for the issue. This project follows a 90 day disclosure timeline.
+## Scope
+
+- The pages and files of this repository.
+- The build workflow in `.github/workflows/`.
+
+The project does not control third-party services that the site embeds or links to. Report problems with those services to their operators.

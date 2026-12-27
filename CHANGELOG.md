@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/compare/...HEAD)
 
+### Archival preparation
+
+- Added `ARCHIVE.md`: source archive, website archive, rebuild, serving a preserved copy and external dependencies.
+- Added the workflow `archive.yml`. It builds the website archive `sgb-documentation-archive.tar.gz` (`_site/` and `_freeze/`) and its checksum file in CI when a final release is published. It attaches both files to the release.
+- Added `scripts/generate_volumes.py.lock`.
+- Updated the long-term preservation page with the completed archive state, identifiers and citation advice.
+- Added `ACCESSIBILITY.md` and updated the accessibility statement.
+- Rewrote `README.md`, `CITATION.cff`, `CONTRIBUTING.md` and `SECURITY.md` for the archived state.
+- Removed repository actions that need maintenance.
+- Left the final release and the DOI to the release owner.
+
 ### Documentation
 
 - Docs for Zenodo added

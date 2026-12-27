@@ -3,7 +3,6 @@ title: Digitale Sammlungen mit FAIR-Daten und Open Source Software erstellen
 subtitle: Eine Einführung in CollectionBuilder
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel, Universität Bern
 date: 2024-12-03

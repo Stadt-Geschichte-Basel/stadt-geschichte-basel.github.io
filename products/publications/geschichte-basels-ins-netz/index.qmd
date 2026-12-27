@@ -4,7 +4,6 @@ subtitle: Beteiligung relevanter Anspruchsgruppen an der Entwicklung eines nachh
 categories: Publikation
 author: 
 - name: Moritz Mähr
-  email: moritz.maehr@unibas.ch
   affiliation: Universität Basel
   orcid: 0000-0002-1367-1618
 date: 2024-05-01

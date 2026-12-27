@@ -3,17 +3,16 @@ title: Forschungsdatenplattform
 subtitle: forschung.stadtgeschichtebasel.ch
 author:
   - name: Moritz Mähr
-    email: moritz.maehr@gmail.com
     orcid: 0000-0002-1367-1618
     affiliation: Universität Basel
   - name: Nico Görlich
     orcid: 0000-0003-3860-1488
     affiliation: Universität Basel
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified
+doi: 10.5281/zenodo.24995571
 lang: de
 format:
   sgb-theme-html:
@@ -30,15 +29,26 @@ code-links:
 tbl-colwidths: [10, 50, 10, 10, 10, 10]
 citation: true
 appendix-cite-as: display
+license: MIT
 ---
 
 ## Plattform
 
-Die [Forschungsdatenplattform von Stadt.Geschichte.Basel](https://forschung.stadtgeschichtebasel.ch/) ist eine öffentlich zugängliche digitale Ressource, die darauf abzielt, nachnutzbare Quellen und Daten zur Geschichte der Stadt Basel bereitzustellen. Sie ermöglicht es Forschenden, Studierenden und der interessierten Öffentlichkeit, auf eine Vielzahl von historischen Materialien zuzugreifen, darunter narrative Quellen, historische Texte, Bilder, Karten und audiovisuelle Medien. Diese Vielfalt fördert eine tiefere Auseinandersetzung mit den historischen Themen und unterstützt interdisziplinäre Forschung. Die Plattform befindet sich derzeit in der Testphase und wird kontinuierlich erweitert, mit einem geplanten Abschluss des Projekts Ende 2025. Die Datenaufbereitung erfolgt gemäss dem [Handbuch für diskriminierungsfreie Metadaten](/products/publications/handbuch/index.qmd), um eine inklusive und respektvolle Darstellung sicherzustellen.
+Die [Forschungsdatenplattform von Stadt.Geschichte.Basel](https://forschung.stadtgeschichtebasel.ch/) ist eine öffentlich zugängliche digitale Ressource, die darauf abzielt, nachnutzbare Quellen und Daten zur Geschichte der Stadt Basel bereitzustellen. Sie ermöglicht es Forschenden, Studierenden und der interessierten Öffentlichkeit, auf eine Vielzahl von historischen Materialien zuzugreifen, darunter narrative Quellen, historische Texte, Bilder, Karten und audiovisuelle Medien. Diese Vielfalt fördert eine tiefere Auseinandersetzung mit den historischen Themen und unterstützt interdisziplinäre Forschung. Das Projekt Stadt.Geschichte.Basel endet am 31. Dezember 2026. Danach findet keine aktive Pflege oder Weiterentwicklung der Plattform mehr statt. Die Datenaufbereitung erfolgt gemäss dem [Handbuch für diskriminierungsfreie Metadaten](/products/publications/handbuch/index.qmd), um eine inklusive und respektvolle Darstellung sicherzustellen.
 
 Das zugehörige [GitHub-Repository](https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch/) enthält den Quellcode der Plattform und bietet Einblicke in die technische Umsetzung. Es basiert auf dem "CollectionBuilder-CSV"-Framework und ist unter der MIT-Lizenz veröffentlicht, was die offene Weiterentwicklung und Anpassung durch die Community ermöglicht. Interessierte Entwickler\*innen und Forschende können hier den Code einsehen, Beiträge leisten oder die Struktur für eigene Projekte adaptieren.
 
 Insgesamt dient die Forschungsdatenplattform als wertvolles Werkzeug, um die reichhaltige Geschichte Basels zugänglich zu machen und den offenen Austausch von Wissen zu fördern.
+
+## Stand
+
+Die Plattform ist produktiv und wird nicht mehr in einer Testphase betrieben. Sie ist eine statische Website (CollectionBuilder-CSV, Jekyll) auf GitHub Pages. Die Sammlungsdaten liegen im [DaSCH-Projekt 0856](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data). Die Website liest sie beim Erzeugen über die öffentliche Schnittstelle von DaSCH (DSP-API). Bilder und Dateien lädt der Browser direkt von DaSCH. Die Umstellung vom bisherigen Omeka-Backend auf DaSCH war am 11. Dezember 2026 abgeschlossen. Die Version `v0.9.0` ist die letzte Omeka-basierte Version. Die Concept-DOI führt zur neuesten Version mit DaSCH-Backend.
+
+Die Metadaten aller Objekte sind öffentlich. Nicht jedes Medienobjekt hat eine öffentliche Datei: Bei fast allen Medienobjekten ohne Dateilink lautet der Rechtehinweis «In Copyright». Rechte und Lizenz stehen auf der Seite jedes Objekts. Jede Objektseite hat einen festen Referenzlink (Muster: `items/<Identifikator>.html` auf forschung.stadtgeschichtebasel.ch, siehe [Identifikatoren](/products/research-data/datamodel/index.qmd#identifikatoren)). Dieser Link gilt, solange die Website ausgeliefert wird. Als zweite Referenz dienen die ARKs der DaSCH-Ressourcen. Eine Übersicht aller Fundorte steht in der [Langzeitarchivierung](/products/interna/langzeitarchivierung/index.qmd).
+
+### Archivierung
+
+Der Quellcode ist auf Zenodo archiviert. Die Concept-DOI [10.5281/zenodo.24995571](https://doi.org/10.5281/zenodo.24995571) steht für alle Versionen und führt zur neuesten. Die letzte Omeka-basierte Version `v0.9.0` hat die DOI [10.5281/zenodo.24995870](https://doi.org/10.5281/zenodo.24995870). Das Archiv enthält nur Quellcode, keine Forschungsdaten, keine Sammlungsmedien und keine Zugangsdaten. Die Forschungsdaten liegen bei DaSCH. Software Heritage bewahrt das Repository ebenfalls auf ([Archiv](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch)). Das Repository ist auf GitHub schreibgeschützt archiviert.
 
 ## Datenmodell
 
@@ -450,4 +460,4 @@ Die Forschungsdatenplattform wurde auf die Erfüllung des WCAG-Standards in der 
 
 [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview?hl=de) ist ein Werkzeug zur Prüfung von Webseiten auf Qualitätsmerkmale wie Geschwindigkeit und Barrierefreiheit. Die Forschungsdatenplattform von Stadt.Geschichte.Basel erzielt im Lighthouse-Audit Werte zwischen 95 und 100 von 100 Punkten.
 
-![Lighthouse Audit-Ergebnis](../../../assets/img/pagespeed-insights-plattform.svg)
+![Lighthouse Audit-Ergebnis](../../../assets/img/pagespeed-insights-plattform.svg){fig-alt="Lighthouse-Audit-Ergebnis (Screenshot der Messwerte)"}
