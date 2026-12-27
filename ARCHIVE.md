@@ -321,7 +321,7 @@ The tests ran in a copy of the repository, with the working tree of this branch 
 
 ### Not tested
 
-- The archive workflow on GitHub: the macOS runner, `r-lib/actions/setup-renv`, the render in CI and `gh release upload`. Only a published release starts it.
+- The archive workflow on GitHub: the Ubuntu runner, `r-lib/actions/setup-renv`, the render in CI and `gh release upload`. Only a published release starts it.
 - The re-run of a failed workflow run.
 - A restore of `renv.lock` on a laptop with R 4.4.
 - Screen readers.

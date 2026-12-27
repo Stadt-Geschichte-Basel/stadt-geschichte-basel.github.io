@@ -18,7 +18,7 @@ jobs:
   website-archive:
     name: Build and attach the website archive
     if: ${{ !github.event.release.prerelease }}
-    runs-on: macos-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
@@ -40,22 +40,17 @@ jobs:
         uses: r-lib/actions/setup-r@v2
         with:
           r-version: '4.4.3'
+          use-public-rspm: true
 
       - name: Configure R environment
         run: |
           # Prefer binary packages in R session
-          echo 'options(pkgType = "binary")' >> ~/.Rprofile
           echo 'options(pak.prefer_binary = TRUE)' >> ~/.Rprofile
 
           # Environment variables for renv/pak behavior
           echo "RENV_CONFIG_PAK_ENABLED=true" >> $GITHUB_ENV
           echo "RENV_CONFIG_PREFER_BINARY=true" >> $GITHUB_ENV
           echo "RENV_CONFIG_PACKAGE_CACHE=true" >> $GITHUB_ENV
-
-      - name: Select OpenSSL 3 for R packages
-        run: |
-          brew install openssl@3
-          echo "PKG_CONFIG_PATH=$(brew --prefix openssl@3)/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}" >> "$GITHUB_ENV"
 
       - uses: r-lib/actions/setup-renv@v2
         with:
