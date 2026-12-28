@@ -12,10 +12,8 @@ Stadt.Geschichte.Basel is a research project on the history of Basel. The offici
 
 - After 31 December 2026, nobody maintains this repository. The team gives no support.
 - After the final release is accepted, the repository is archived and read-only on GitHub. Acceptance means the website archive is attached and checked, and the central backup is confirmed.
-- The final release has its DOI on the Zenodo record that the GitHub release links. This file states no version and no DOI.
+- The final release is version 1.0.0 of 31 December 2026. The Concept DOI of this repository is [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389).
 - The [long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) states where each part of the legacy is stored and how to cite it. It started as a plan in December 2025 and describes the completed state since December 2026.
-
-<!-- Release owner: before the final tag, add the Concept DOI, the version and the release date to CITATION.cff (doi, version, date-released) and to the table in section 3.1 of the long-term preservation page. Zenodo copies the files at the tag, so update them before you tag. -->
 
 ## Archive contents
 
@@ -134,7 +132,7 @@ uv run --with pytest --with httpx --with beautifulsoup4 --with lxml --with pyyam
 
 ## Citation
 
-- **Content:** cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository". The DOI is on the Zenodo record of the final release. The GitHub release links it.
+- **Content:** cite the documentation corpus with `CITATION.cff`. GitHub shows it under "Cite this repository". The Concept DOI is [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389). The Zenodo record of each release states its version DOI.
 - **Software:** cite each software product with its own Concept DOI. The product pages state them. The Quarto implementation of this site has no separate software citation. Cite the corpus.
 - **Single pages:** each product page has its own citation block at the end.
 

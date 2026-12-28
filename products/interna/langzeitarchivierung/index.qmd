@@ -6,7 +6,7 @@ author:
       affiliation: Universität Basel
       orcid: 0000-0002-1367-1618
 date: 2025-12-08
-date-modified: 2026-12-16
+date-modified: 2026-12-28
 lang: de-CH
 citation: true
 appendix-cite-as: display
@@ -69,7 +69,7 @@ Der Code wird über GitHub entwickelt. Bei jedem Release (z.B. Abschluss einer P
 | [SGB Figures](../../research-data/plots/index.qmd) | [10.5281/zenodo.24754082](https://doi.org/10.5281/zenodo.24754082) | [GitHub](https://github.com/Stadt-Geschichte-Basel/sgb-figures) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures) |
 | [Portal](../../coding/portal/index.qmd) | [10.5281/zenodo.25003657](https://doi.org/10.5281/zenodo.25003657) | [GitHub](https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadtgeschichtebasel.ch) |
 | [Forschungsplattform](../../coding/plattform/index.qmd) | [10.5281/zenodo.24995571](https://doi.org/10.5281/zenodo.24995571) | [GitHub](https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch) |
-| Dokumentation (diese Plattform) | [Zenodo-Community](https://zenodo.org/communities/stadt-geschichte-basel/) | [GitHub](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) |
+| Dokumentation (diese Plattform) | [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389) | [GitHub](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io) |
 
 Das Projekt führt insgesamt 18 Repositories in der GitHub-Organisation. Ältere Produkte, zum Beispiel die Iconclass-Klassifikation, sind auf ihren Produktseiten beschrieben.
 
