@@ -6,7 +6,7 @@ author:
       affiliation: Universität Basel
       orcid: 0000-0002-1367-1618
 date: 2025-12-08
-date-modified: 2026-12-28
+date-modified: 2027-01-01
 lang: de-CH
 citation: true
 appendix-cite-as: display
@@ -87,6 +87,7 @@ Während Daten und Code die Substanz sichern, bewahrt das "Web Harvesting" das v
 -   **Archiv:** **e-Helvetica** / Webarchiv Schweiz (Schweizerische Nationalbibliothek)
 -   **Methode:** Snapshots der Domains `stadtgeschichtebasel.ch` und Subdomains.
 -   **Abdeckung:** Portal, Forschungsdatenplattform, Dokumentation und Blog. [Siehe Detail-Dokumentation zu e-Helvetica](https://www.e-helvetica.nb.admin.ch/en/search?term=Stadt.Geschichte.Basel&rows=25)
+-   **Stand:** Die Anfrage für neue Aufnahmen nach den Abschlussbeiträgen ist ab dem 12. Januar 2027 vorgesehen. Die bisherigen Aufnahmen zeigen frühere Stände.
 -   **Hinweis:** Der Zugang zu den Aufnahmen richtet sich nach den Bedingungen der Nationalbibliothek. Interaktive Funktionen können fehlen ([FAQ zur Webarchivierung](https://www.nb.admin.ch/de/faq-zu-webarchivierung)).
 
 ## 5. Publikationen & Wissenschaftskommunikation
@@ -108,7 +109,7 @@ Der begleitende Blog, der den Arbeitsprozess öffentlich machte, läuft auf der 
 
 -   **Archiv:** **Hypotheses / OpenEdition**
 -   **Zugang:** [sgb.hypotheses.org](https://sgb.hypotheses.org/)
--   **Abschlussbeiträge:** [Basel digital: Stadtgeschichte entdecken und erforschen](https://sgb.hypotheses.org/8625) und [Was bleibt: Die Langzeitarchivierung von Stadt.Geschichte.Basel](https://sgb.hypotheses.org/8622)
+-   **Abschlussbeiträge:** [Stadt.Geschichte.Basel: Das Projekt endet, die Ergebnisse bleiben](https://sgb.hypotheses.org/8632), [Basel digital: Stadtgeschichte entdecken und erforschen](https://sgb.hypotheses.org/8625) und [Was bleibt: Die Langzeitarchivierung von Stadt.Geschichte.Basel](https://sgb.hypotheses.org/8622)
 -   **Intern:** Der Redaktionsprozess und CMS-Details sind [separat dokumentiert](/products/interna/blog-cms/index.qmd).
 
 ## 6. Projektdokumentation & Verwaltungsarchiv

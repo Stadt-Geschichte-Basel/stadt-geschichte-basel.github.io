@@ -12,7 +12,7 @@ Stadt.Geschichte.Basel is a research project on the history of Basel. The offici
 
 - After 31 December 2026, nobody maintains this repository. The team gives no support.
 - After the final release is accepted, the repository is archived and read-only on GitHub. Acceptance means the website archive is attached and checked, and the central backup is confirmed.
-- The final release is version 1.0.0 of 31 December 2026. The Concept DOI of this repository is [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389).
+- The final release is version 1.0.0 of 1 January 2027. The Concept DOI of this repository is [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389).
 - The [long-term preservation strategy](https://dokumentation.stadtgeschichtebasel.ch/products/interna/langzeitarchivierung/) states where each part of the legacy is stored and how to cite it. It started as a plan in December 2025 and describes the completed state since December 2026.
 
 ## Archive contents

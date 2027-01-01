@@ -38,7 +38,7 @@ Insgesamt trägt Stadt.Geschichte.Basel dazu bei, die reichhaltige Historie Base
 
 ## Stand
 
-Das Portal ist eine statische Website (SvelteKit) auf GitHub Pages. Sie nutzt den Blog auf [Hypotheses](https://sgb.hypotheses.org/) als Redaktionssystem und bezieht die Agenda von Agendabasel. Das Projekt endete am 31. Dezember 2026. Seither gibt es keine Pflege und keinen Support. Das Repository ist auf GitHub schreibgeschützt archiviert.
+Das Portal ist eine statische Website (SvelteKit) auf GitHub Pages. Sie nutzt den Blog auf [Hypotheses](https://sgb.hypotheses.org/) als Redaktionssystem. Bis Version 1.0.0 bezog sie die Agenda von Agendabasel. Das Projekt endete am 31. Dezember 2026. Seither gibt es keine Pflege und keinen Support. Das Repository ist auf GitHub schreibgeschützt archiviert.
 
 ### Archivierung
 
