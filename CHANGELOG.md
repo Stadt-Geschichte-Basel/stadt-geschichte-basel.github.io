@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/compare/...HEAD)
+## [1.0.0](https://github.com/Stadt-Geschichte-Basel/stadt-geschichte-basel.github.io/releases/tag/v1.0.0) - 2027-01-01
 
 ### Archival preparation
 
@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added `ACCESSIBILITY.md` and updated the accessibility statement.
 - Rewrote `README.md`, `CITATION.cff`, `CONTRIBUTING.md` and `SECURITY.md` for the archived state.
 - Removed repository actions that need maintenance.
-- Left the final release and the DOI to the release owner.
+- Added the Concept DOI [10.5281/zenodo.25724389](https://doi.org/10.5281/zenodo.25724389) to `CITATION.cff`, the README and the long-term preservation page.
 
 ### Documentation
 
